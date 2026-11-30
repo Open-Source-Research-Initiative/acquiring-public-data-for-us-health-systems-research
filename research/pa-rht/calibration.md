@@ -1,0 +1,22 @@
+# Payment evidence controls
+
+November 30, 2026. These development controls are outside the 179-project Pennsylvania RHT frame.
+
+| Historical project | Independently documented payment or receipt | Later cumulative state ledger |
+| --- | --- | ---: |
+| Alle-Kiski Hospital emergency department (0552-00) | Auditor General documents $1.99 million received by the medical center through September 30, 2010. | $2,500,000 |
+| Children’s Home of Pittsburgh (0443-00) | Auditor General documents $5.5 million received by the subgrantee through September 30, 2010. | $5,500,000 |
+| St. Mary’s Medical Center surgery (0412-00) | Auditor General documents $1.5 million received by the subgrantee through September 30, 2010. | $5,750,000 |
+| Lancaster General Hospital tower (1658-00) | Redevelopment authority audit reports a final $37,500 receipt in 2023. | $1,500,000 |
+| Phoenixville community center (1954-00) | Borough reports $1.5 million received at the November 28, 2023 finance meeting. | $1,500,000 |
+| Phoenixville fire station (2331-00) | Borough reports $1.75 million received at the same meeting. | $1,750,000 |
+
+[State RACP workbook page](https://www.pa.gov/agencies/budget/programs-and-services/for-people-doing-business-with-the-commonwealth/for-grantees-and-subrecipients/racp/project-submissions-and-awards) · [Auditor General, pp. 86–87](https://www.paauditor.gov/wp-content/uploads/audits-archive/Media/Default/Reports/speRACP062712.pdf#page=86) · [Lancaster audit, p. 15](https://lchra.com/wp-content/uploads/2025/10/2023-Redevelopment-Authority-audit.pdf#page=15) · [Phoenixville finance report](https://phoenixville.org/CivicSend/ViewMessage/message/216800)
+
+The workbook spans releases through October 29, 2026. Its cumulative payment field can apply to a combined agreement. The check selected the combined agreement from named scope and identity before reading payment values, then replayed the same selection with payment values hidden. The eight selected project rows produced zero verified payment observations with the payment values hidden. With published payment values restored, the check recovered all six known positives. A published release date remained an authority date. Port of Bucks demonstrates why vintage and stage matter. The Auditor General documented zero subgrantee receipt through September 30, 2010, and the later state ledger shows $700,000 paid. Aldan’s blank payment is unresolved in the workbook. [Auditor General, p. 87](https://www.paauditor.gov/wp-content/uploads/audits-archive/Media/Default/Reports/speRACP062712.pdf#page=87)
+
+Two Reading warrants each show $222,993.36 and the same payee. Distinct warrant and invoice references and dates establish distinct issues. A payee and equal amount cannot deduplicate those records. These are dated issuer controls. The historical RACP checks establish payment or receipt by date at their reported stage. A demonstrated end-to-end RHT award-to-issue control is still needed. [Reading warrant, November 3](https://www.patreasury.gov/openbookpa/data-contract-search-voucher.php?VK=50254) · [Reading warrant, November 12](https://www.patreasury.gov/openbookpa/data-contract-search-voucher.php?VK=50312)
+
+## Robert Packer Hospital worked case
+
+PennWATCH shows a **$1,000,000 October 9** RHT payment to the hospital. The selected project listing describes a **$1,000,000 cogeneration upgrade**. The payee detail assigns the payment to appropriation year **2026**. The October 31 Budget Office report shows **$30,391.42** in expenditures on the 2026 line for the program. The ledger uses budget posting dates and the payee view uses Treasury payment dates. The dollar discrepancy and lack of a transaction-specific reconciliation leave the project allocation unresolved. Reopen the grade if the issuer or DHS supplies an approval-to-issue reference and documents the applicable appropriation or correction. A later account balance, certificate or project announcement at a different scope does not settle the conflict. [PennWATCH](https://pennwatch.pa.gov/Spending/Payments) · [PennWATCH date definitions](https://www.pennwatch.pa.gov/FAQ) · [October 31 Budget Office report, p. 214](https://www.pa.gov/content/dam/copapwp-pagov/en/budget/documents/publications-and-reports/statusofappropriations/generalfund/2026-10-31-general-fund-status.pdf#page=214) · [DHS project register](https://www.pa.gov/agencies/dhs/programs-services/healthcare/rural-health/rural-health-eligible-projects)
