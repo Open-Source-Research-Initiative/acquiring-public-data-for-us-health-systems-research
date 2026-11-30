@@ -2,7 +2,10 @@
 
 An OSRI feasibility study of software that acquires public U.S. health data and the evidence needed to verify its outputs.
 
-**Human lead:** Cole Lyons / [@ajhcs](https://github.com/ajhcs). **State:** feasibility research in progress; main evaluation not approved. **Areas:** Healthcare, Informatics, Engineering. Research-directory ID: pending registration.
+- **Human lead** Cole Lyons / [@ajhcs](https://github.com/ajhcs)
+- **Research-directory ID** [OSRI-0002](https://open-source-research-initiative.github.io/research/osri-0002/)
+- **Public evidence stage** Exploratory feasibility pilot. The main evaluation remains unapproved.
+- **Areas** Healthcare, Informatics, Engineering
 
 We ask whether publicly inspectable acquisition workflows obtain their intended source release or current snapshot, and whether selected source facts are preserved in their outputs. Execution, source verification, reproduction of previous outputs, and suitability for a research question are separate claims.
 
@@ -24,6 +27,8 @@ Screening now proceeds through [open contributor issues](research/screening/READ
 - [Data and sharing policy](data/README.md).
 
 ## Current research package
+
+For a first read, start with the [protocol](protocol.md), [pilot findings](research/pilot-findings/README.md), and [separate diagnostics](research/pilot-findings/diagnostics-06-07.md). The protocol defines the claim and progression criteria. The pilot shows what ran and what evidence was retained. The diagnostics document recovery attempts under amended conditions.
 
 The [contribution assessment](research/contribution/ASSESSMENT.md) recommends an independent empirical evaluation using established methods. All eight selected workflows now have retained native-attempt records, including the interrupted case 01. The [pilot findings for review](research/pilot-findings/README.md) separate source-scope limitations, endpoint failures, proxy interference and unresolved verification. The main-study progression gate remains unmet.
 
