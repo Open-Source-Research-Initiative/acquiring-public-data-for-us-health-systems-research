@@ -28,4 +28,4 @@ The original two-of-ten result is retained. The later diagnostics answer specifi
 
 ## Work a reviewer can take
 
-Pick one case. Specify the client revision, publisher route, source vintage, input parameters and expected output scope before checking it. For missingness, identify whether the source field is absent, null, suppressed or represented by a mapped value. For a reference failure, report the exact query and status. Submit sources and a proposed disposition with the date and evidence vintage. A new reference or run belongs in a dated addendum.
+[Pick one case](https://github.com/Open-Source-Research-Initiative/acquiring-public-data-for-us-health-systems-research/issues/19). Specify the client revision, publisher route, source vintage, input parameters and expected output scope before checking it. For missingness, identify whether the source field is absent, null, suppressed or represented by a mapped value. For a reference failure, report the exact query and status. Submit sources and a proposed disposition with the date and evidence vintage. A new reference or run belongs in a dated addendum.

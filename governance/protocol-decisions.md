@@ -1,5 +1,9 @@
 # Research delegation and review boundaries
 
+## November 30, 2026 checkpoint
+
+Cole authorized the amended progression and execution of the ten-workflow acquisition comparison on November 29. The [published checkpoint](../research/checkpoints/2026-11-30/README.md) records its bounded results and the accepted feasibility disposition. The Pennsylvania v0.5 protocol, the 179-project audit and the held-out comparison remain at their separate review and preparation stages. Independent human scientific review is pending.
+
 ## 17 November 2026: final PI review workflow
 
 Cole directed a prospective change to the review sequence: complete the assigned model work and checks, or record typed blocks and disagreements, before presenting one consolidated packet for his final review of the assigned phase. Routine intermediate human review gates are superseded by this sequence. The packet and decision requirements are in [final PI review](final-pi-review.md). This direction does not itself accept a scientific claim or authorize the main evaluation. The evidence thresholds and technical prerequisites remain unchanged. Cole is the sole required human reviewer for the phase and for deciding progression. A second reviewer is optional if Cole requests one; independent human review must occur before it is claimed.
@@ -24,7 +28,7 @@ In the final packet, bring Cole concrete evidence and a recommendation for:
 
 Routine source interpretation and case preparation can proceed with agent assistance. Record uncertainty and collect the evidence needed for major claims instead of presenting each uncertainty as a permission question. Independent human review must actually occur before it is claimed; a second qualified reviewer remains unappointed and is optional if Cole requests one. Cole decides progression after reviewing the consolidated packet.
 
-## Current technical state
+## November 17 technical state
 
 The [contribution assessment](../research/contribution/ASSESSMENT.md) recommends an empirical application of established methods, not a first-study claim. The [eight cases](../protocol/pilot/README.md) and [manifest](../protocol/pilot/manifest.json) record the selected tasks and their corrections. The [assessment design](../protocol/pilot/assessment-design.md) defines bounded source checks without actual reference answers.
 
