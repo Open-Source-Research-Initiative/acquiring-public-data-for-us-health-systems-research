@@ -1,6 +1,6 @@
 # Contributor screening
 
-Start with the [screening tracker, issue #5](https://github.com/Open-Source-Research-Initiative/acquiring-public-data-for-us-health-systems-research/issues/5). All nine issues are open to contributors and labelled `help wanted`. Choose a batch, comment with the candidate IDs you intend to check, and contribute a PR or a source-linked issue comment. You can review an AI draft without installing candidate software.
+Start with the [screening tracker, issue #5](https://github.com/Open-Source-Research-Initiative/acquiring-public-data-for-us-health-systems-research/issues/5). The screening issues invite source corrections and follow-up checks. Choose a batch, comment with the candidate IDs you intend to check, and contribute a PR or a source-linked issue comment. You can review an AI draft without installing candidate software.
 
 The first round rechecks 33 historical leads under a [fixed contract](2026-11-17/CONTRACT.md). Separate model reviewers check the evidence; the coordinator retains disagreements and prepares one packet for Cole Lyons’s final PI review and sign-off. Model work is provisional. Routine screening needs no intermediate human approval.
 
@@ -17,4 +17,4 @@ The first round rechecks 33 historical leads under a [fixed contract](2026-11-17
 
 [Issue #13](https://github.com/Open-Source-Research-Initiative/acquiring-public-data-for-us-health-systems-research/issues/13) is the next open contributor batch for three newly discovered, unscreened leads. The [completed first-round packet](2026-11-17/PI-REVIEW-PACKET.md) awaits final PI review; its counts do not include those new leads.
 
-The [manifest](2026-11-17/manifest.json) fixes all 33 seed assignments. Historical inclusion is not acceptance. Candidate screening, execution and verified source fidelity are separate. The round preserves original pilot evidence and does not authorize a main evaluation.
+The [manifest](2026-11-17/manifest.json) fixes all 33 seed assignments. Historical inclusion is not acceptance. Candidate screening, execution and verified source fidelity are separate. The round preserves original pilot evidence. Its PI decision is separate from the [later acquisition comparison and Pennsylvania protocol review](../checkpoints/2026-11-30/README.md).

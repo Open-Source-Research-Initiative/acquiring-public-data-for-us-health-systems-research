@@ -15,3 +15,5 @@ Follow the guides for [writing](https://github.com/Open-Source-Research-Initiati
 Use [Q&A](https://github.com/Open-Source-Research-Initiative/.github/discussions/new?category=q-a) for help. Contact [Cole](mailto:cole.lyons@pennmedicine.upenn.edu) privately for confidential resource requests or concerns.
 
 Screening follows the [final PI review workflow](governance/final-pi-review.md): model work and cross-checks are completed and consolidated before Cole reviews and signs off the packet. Contributors can participate throughout; routine screening does not require intermediate PI approval. A model-complete issue is not scientific acceptance or merge authorization.
+
+For the Pennsylvania project, choose a public source check, protocol review, or timed manual-search role from the [research handoff](research/pa-rht/README.md#where-help-would-move-the-study-forward). The named development cases can be used for a dry run while the held-out work stays closed.

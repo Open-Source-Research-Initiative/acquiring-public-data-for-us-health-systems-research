@@ -1,6 +1,6 @@
 # Feasibility research log
 
-Current outcome: [all eight selected cases have native-attempt records](pilot-findings/README.md), with case 01 preserved. Source-scope limitations, proxy interference and endpoint-specific failures await the consolidated final PI review. The entries below retain their earlier preparation-time status.
+See the [November 30 checkpoint](checkpoints/2026-11-30/README.md) for the closed bounded feasibility phase, the separately authorized ten-workflow comparison and the draft Pennsylvania protocol. The entries below retain their earlier preparation and pilot status.
 
 ## 17 November 2026 UTC
 
