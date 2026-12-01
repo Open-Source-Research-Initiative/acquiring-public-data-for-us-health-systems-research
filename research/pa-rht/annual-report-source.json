@@ -1,0 +1,94 @@
+{
+  "observed_utc": "2026-12-01T21:48:17.589985+00:00",
+  "tracker": "https://kffhealthnews.org/rural-health/tracking-state-rural-health-transformation-plans/",
+  "tracker_displayed_update": "2026-11-30",
+  "table_edition": "https://datawrapper.dwcdn.net/ZMuS2/27/dataset.csv",
+  "table_sha256": "cd40bf70f2dc7bccfb12a99a6438b3d74e3631f0563b49b4a26704f73259e46f",
+  "public_url": "https://kffhealthnews.org/wp-content/uploads/sites/8/2026/11/PA.xlsx",
+  "media_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+  "bytes": 785757,
+  "sha256": "2e10e15bdf5bc831668ef48039352b76783cfd6b5535e8e3ff672e2f8f7c9b89",
+  "resource_label": "Pennsylvania FY2026 annual report",
+  "document_origin": "state submission to CMS",
+  "distribution_observed": "public copy indexed by KFF Health News; direct official hosting and how KFF received the Pennsylvania file have not been established",
+  "program_reporting_period": {
+    "from": "2025-12-29",
+    "through": "2026-07-31",
+    "basis": "https://www.medicaid.gov/resources-for-states/downloads/state-scorecard.pdf#page=40"
+  },
+  "tabs": [
+    "README",
+    "Checkpoint Guidance",
+    "Initiative 1",
+    "Initiative 2",
+    "Initiative 3",
+    "Initiative 4",
+    "Initiative 5",
+    "Initiative 6",
+    "State Policy Actions",
+    "Entity Type Guidance",
+    "First-Tier Entities",
+    "Use of Funds",
+    "Downstream Reporting",
+    "Additional Information",
+    "Config"
+  ],
+  "field_headers_only": {
+    "First-Tier Entities": {
+      "B3": "Entity ID",
+      "C3": "First-Tier Entity\n(Subrecipient or Contractor)",
+      "D3": "Entity Type",
+      "E3": "Obligated Funds",
+      "F3": "Uncategorized Funds",
+      "G3": "Total Disbursed Funds",
+      "H3": "Unliquidated Obligations",
+      "I3": "Sum of Downstream Disbursements",
+      "J3": "Retained Disbursed Funds",
+      "K3": "Sum of Unpaid Downstream Commitments",
+      "L3": "Net Available Unliquidated Obligations"
+    },
+    "Use of Funds": {
+      "B3": "Obligation\nID",
+      "C3": "Obligation Amount",
+      "D3": "Disbursed Amount",
+      "E3": "First-Tier Entity \n(Subrecipient or Contractor)",
+      "F3": "Description",
+      "G3": "Initiative Number",
+      "H3": "Use of Funds Category",
+      "I3": "Administrative  Costs",
+      "J3": "Capital Expenditures and Infrastructure",
+      "K3": "Provider Payments",
+      "L3": "EMR Replacement",
+      "M3": "Rural Tech Catalyst Fund",
+      "N3": "Confirmation: No Program-Specific Limitation Applies"
+    },
+    "Downstream Reporting": {
+      "B3": "Parent ID",
+      "C3": "Parent Entity",
+      "D3": "Entity ID",
+      "E3": "Downstream Entity\n(Subrecipient or Contractor)",
+      "F3": "Entity Type",
+      "G3": "RHTP $ Committed to Downstream Entity",
+      "H3": "Disbursed Funds Retained by Downstream Entity",
+      "I3": "Sum of Downstream Disbursements",
+      "J3": "Total Disbursed Funds Accounted For",
+      "K3": "Sum of Unpaid Downstream Commitments",
+      "L3": "Net Unpaid Committed Funds",
+      "M3": "First-Tier Entity"
+    }
+  },
+  "inspection": "Workbook identity and schema. The initial header inspection also displayed the first program-administration expense row. No listed project determination or held-out search was made. File timestamps are not release dates.",
+  "guidance_applicable_to_first_annual_return": {
+    "instrument_page": "https://www.reginfo.gov/public/do/PRAViewIC?icID=281344&ref_nbr=202608-0938-012",
+    "approval_record": "https://www.reginfo.gov/public/do/PRAViewICR?ref_nbr=202608-0938-012",
+    "approved": "2026-08-14",
+    "approved_guide": "https://www.reginfo.gov/public/do/DownloadDocument?objectID=171776201",
+    "sha256": "eda0198b0342765ecd893411bf35ccadfadd8e932a539d54fd023035e66d6fd6",
+    "pdf_pages": {
+      "5": "Expenditure recognition may use the applicable cash or accrual accounting basis.",
+      "7": "First-tier and use-of-funds tabs required for the first annual report. Downstream reporting required starting with the first quarterly report.",
+      "9": "Multiple agreements in the same budget period can be combined on a first-tier entity row.",
+      "11": "Preassigned obligation ID identifies a line item and is unused elsewhere in the Excel template. Certain obligations must be split by initiatives and use categories."
+    }
+  }
+}
