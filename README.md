@@ -4,7 +4,7 @@ An OSRI feasibility study of software that acquires public U.S. health data and 
 
 - **Human lead** Cole Lyons / [@ajhcs](https://github.com/ajhcs)
 - **Research-directory ID** [OSRI-0002](https://open-source-research-initiative.github.io/research/osri-0002/)
-- **Public evidence stage** Bounded acquisition results for review. Pennsylvania payment study in protocol development.
+- **Public evidence stage** Bounded acquisition results for review. The first paper studies Pennsylvania project payments under draft protocol v0.6.
 - **Areas** Healthcare, Informatics, Engineering
 
 We ask whether publicly inspectable acquisition workflows obtain their intended source release or current snapshot, and whether selected source facts are preserved in their outputs. Execution, source verification, reproduction of previous outputs, and suitability for a research question are separate claims.
@@ -13,10 +13,10 @@ The initial scope covers non-patient-level public U.S. data, including provider/
 
 ## Current work
 
-The [November 30 research checkpoint](research/checkpoints/2026-11-30/README.md) records the bounded feasibility findings, the ten-workflow acquisition results, and the draft design for the first Pennsylvania paper. Independent human scientific review is pending.
+The first paper asks what Pennsylvania’s program financial reports can establish about payment for 179 named rural health projects at two dates, and which conclusions change after checking other public records for the same period. The selected venue is *The Journal of Rural Health*, Original Article, standard subscription route, with a June 2027 submission target. Independent human scientific review is pending. [Draft protocol v0.6](research/pa-rht/protocol-v0.6.md) · [Why the paper matters and submission guidance](writing/README.md)
 
-- [Pennsylvania Rural Health Transformation](research/pa-rht/README.md) asks whether public records can verify that the state or an authorized intermediary paid for a named project. Start with the Cameron accounting gap, v0.5 protocol review, or the timed manual comparison roles. The 179-project audit and held-out comparison remain closed.
-- [Acquisition comparison](research/checkpoints/2026-11-30/acquisition-comparison.md) reports the separately authorized ten-workflow procedure. Two primary cases had verified acquisition. Later diagnostics address specific reference and source problems.
+- [Pennsylvania Rural Health Transformation](research/pa-rht/README.md) has open tasks for the Cameron accounting link, independent protocol review and a timed manual dry run. Start with the [annual return and its financial definitions](research/pa-rht/reporting-evidence.md). The 179-project audit and 48-project held-out comparison remain closed.
+- The [November 30 checkpoint](research/checkpoints/2026-11-30/README.md) preserves the bounded feasibility finding and the preceding draft. [Acquisition comparison](research/checkpoints/2026-11-30/acquisition-comparison.md) reports the separately authorized ten-workflow procedure. Two primary cases had verified acquisition. Later diagnostics address specific reference and source problems.
 - [Contributor screening](research/screening/README.md) holds the 33-lead packet awaiting its own PI decision. Three separate leads are available for screening. The original [eight-case pilot](research/pilot-findings/README.md) and [separate diagnostics](research/pilot-findings/diagnostics-06-07.md) preserve the earlier findings.
 - [Research log](research/README.md), [original protocol](protocol.md), [admission](governance/admission.md), [contribution assessment](research/contribution/ASSESSMENT.md), [contributions](contributions.md), and [data and sharing policy](data/README.md).
 

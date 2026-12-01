@@ -1,5 +1,7 @@
 # Feasibility research log
 
+**December 1, 2026.** The [Pennsylvania draft v0.6](pa-rht/protocol-v0.6.md) compares program financial reports with other public payment or receipt records at two snapshots. The lead selected *The Journal of Rural Health* for the first paper. The cohort and held-out searches remain closed. [Decision and publication plan](../writing/README.md)
+
 See the [November 30 checkpoint](checkpoints/2026-11-30/README.md) for the closed bounded feasibility phase, the separately authorized ten-workflow comparison and the draft Pennsylvania protocol. The entries below retain their earlier preparation and pilot status.
 
 ## 17 November 2026 UTC
