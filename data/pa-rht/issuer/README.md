@@ -4,6 +4,8 @@ The Pennsylvania Treasury reported **$37,377,018.38** in signed fiscal-year-to-d
 
 The [organization-name candidate queue](payee-candidates.md) identifies possible register projects for all 46 extracted PennWATCH payment rows and preserves payees without a candidate. The [recipient records](recipient-checks.md) document searches for independent evidence of the work.
 
+The subsequent [review of all 46 issues](payment-review.md) adds legal-name and site leads for all 13 original abstentions, records one disposition per issue, and identifies the source record needed in each case.
+
 ## Two fiscal series
 
 | Reporting month | Treasury 71175 payments, combining appropriation-year lines shown | Office of the Budget 71175 expenditures, combining appropriation-year lines shown |
