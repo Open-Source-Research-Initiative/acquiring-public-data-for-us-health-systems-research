@@ -1,0 +1,91 @@
+{
+  "O1": {
+    "database": "OpenAlex Works",
+    "retrieved_utc": "2026-12-02T21:04:20.640360+00:00",
+    "parameters": {
+      "filter": "title_and_abstract.search:\"rural health transformation program\",from_publication_date:2021-12-02,to_publication_date:2026-12-02",
+      "per_page": 100,
+      "select": "id,display_name,doi,ids,publication_date,abstract_inverted_index,open_access,primary_location,type"
+    },
+    "api_total": 39,
+    "retrieved_count": 39,
+    "ids": [
+      "https://openalex.org/W4415884936",
+      "https://openalex.org/W7154072048",
+      "https://openalex.org/W7130313838",
+      "https://openalex.org/W7163715109",
+      "https://openalex.org/W7128297417",
+      "https://openalex.org/W7133985271",
+      "https://openalex.org/W7140218824",
+      "https://openalex.org/W7204117417",
+      "https://openalex.org/W7163039271",
+      "https://openalex.org/W7202353038",
+      "https://openalex.org/W4416444536",
+      "https://openalex.org/W4412613424",
+      "https://openalex.org/W7238789695",
+      "https://openalex.org/W7149234124",
+      "https://openalex.org/W7241649620",
+      "https://openalex.org/W7171634642",
+      "https://openalex.org/W7133507312",
+      "https://openalex.org/W7168055722",
+      "https://openalex.org/W7139027197",
+      "https://openalex.org/W7225358738",
+      "https://openalex.org/W7222227389",
+      "https://openalex.org/W7222091219",
+      "https://openalex.org/W7241604214",
+      "https://openalex.org/W7216241260",
+      "https://openalex.org/W7126196594",
+      "https://openalex.org/W7223620171",
+      "https://openalex.org/W7202248977",
+      "https://openalex.org/W7151315649",
+      "https://openalex.org/W7160708346",
+      "https://openalex.org/W7163164919",
+      "https://openalex.org/W7212964906",
+      "https://openalex.org/W7205005874",
+      "https://openalex.org/W7233756038",
+      "https://openalex.org/W7154811843",
+      "https://openalex.org/W7220649037",
+      "https://openalex.org/W7160468752",
+      "https://openalex.org/W7213542036",
+      "https://openalex.org/W7216370809",
+      "https://openalex.org/W7154567894"
+    ]
+  },
+  "O2": {
+    "database": "OpenAlex Works",
+    "retrieved_utc": "2026-12-02T21:04:21.119684+00:00",
+    "parameters": {
+      "filter": "title_and_abstract.search:\"rural health transformation program\" AND Pennsylvania,from_publication_date:2021-12-02,to_publication_date:2026-12-02",
+      "per_page": 100,
+      "select": "id,display_name,doi,ids,publication_date,abstract_inverted_index,open_access,primary_location,type"
+    },
+    "api_total": 0,
+    "retrieved_count": 0,
+    "ids": []
+  },
+  "O3": {
+    "database": "OpenAlex Works",
+    "retrieved_utc": "2026-12-02T21:04:21.541756+00:00",
+    "parameters": {
+      "filter": "title_and_abstract.search:\"rural health transformation program\" AND Pennsylvania AND NOT Pennsylvania,from_publication_date:2021-12-02,to_publication_date:2026-12-02",
+      "per_page": 100,
+      "select": "id,display_name,doi,ids,publication_date,abstract_inverted_index,open_access,primary_location,type"
+    },
+    "api_total": 0,
+    "retrieved_count": 0,
+    "ids": []
+  },
+  "O4": {
+    "database": "OpenAlex Works",
+    "role": "Negative syntax control for O1 requiring and excluding the same exact phrase",
+    "retrieved_utc": "2026-12-02T21:05:37.654156+00:00",
+    "parameters": {
+      "filter": "title_and_abstract.search:\"rural health transformation program\" AND NOT \"rural health transformation program\",from_publication_date:2021-12-02,to_publication_date:2026-12-02",
+      "per_page": 100,
+      "select": "id,display_name,doi,ids,publication_date,abstract_inverted_index,open_access,primary_location,type"
+    },
+    "api_total": 0,
+    "retrieved_count": 0,
+    "ids": []
+  }
+}

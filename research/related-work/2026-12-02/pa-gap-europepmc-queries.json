@@ -1,0 +1,115 @@
+{
+  "E1": {
+    "database": "Europe PMC REST search",
+    "query": "TITLE_ABS:\"rural health transformation program\" AND FIRST_PDATE:[2021-12-02 TO 2026-12-02]",
+    "parameters": {
+      "query": "TITLE_ABS:\"rural health transformation program\" AND FIRST_PDATE:[2021-12-02 TO 2026-12-02]",
+      "format": "json",
+      "pageSize": 100,
+      "resultType": "lite"
+    },
+    "retrieved_utc": "2026-12-02T21:04:53.953829+00:00",
+    "api_total": 14,
+    "retrieved_count": 14,
+    "ids": [
+      {
+        "source": "MED",
+        "id": "42635307",
+        "title": "Managing through transformation: Organizational responses to financial precarity and the Rural Health Transformation Program.",
+        "doi": "10.1097/hmr.0000000000000507"
+      },
+      {
+        "source": "MED",
+        "id": "42246263",
+        "title": "Rural health transformation program: Implications for nurse practitioners.",
+        "doi": "10.1097/jxx.0000000000001280"
+      },
+      {
+        "source": "MED",
+        "id": "41972920",
+        "title": "School Nursing and the Rural Health Transformation Program.",
+        "doi": "10.1177/10598405261443006"
+      },
+      {
+        "source": "MED",
+        "id": "41784975",
+        "title": "Rural Health Transformation Program Allocations and Rural Health Needs in the US.",
+        "doi": "10.1001/jama.2026.1735"
+      },
+      {
+        "source": "MED",
+        "id": "41705975",
+        "title": "Rural health transformation program: Implications for nurse practitioners.",
+        "doi": "10.1097/jxx.0000000000001262"
+      },
+      {
+        "source": "MED",
+        "id": "41700681",
+        "title": "The Rural Health Transformation Program - An Avenue for Promoting Administrative Policies.",
+        "doi": "10.1056/nejmp2515454"
+      },
+      {
+        "source": "MED",
+        "id": "42222757",
+        "title": "The Rural Health Transformation Program: trends in projected scores and actual awards.",
+        "doi": "10.1093/haschl/qxag055"
+      },
+      {
+        "source": "MED",
+        "id": "43039231",
+        "title": "The time is now for pharmacists to lead in rural health transformation.",
+        "doi": "10.1016/j.japh.2026.103589"
+      },
+      {
+        "source": "MED",
+        "id": "42735861",
+        "title": "Expanding access to medications for opioid use disorder through pharmacist scope-of-practice flexibility.",
+        "doi": "10.1016/j.japh.2026.103522"
+      },
+      {
+        "source": "MED",
+        "id": "42729891",
+        "title": "Numerous overlapping programs add complexity, unpredictability to rural hospital finances.",
+        "doi": "10.1093/haschl/qxag228"
+      },
+      {
+        "source": "MED",
+        "id": "42228510",
+        "title": "Funding North Carolina's Rural Healthcare Workforce, Before and After OBBBA.",
+        "doi": "10.1097/hap.0000000000000250"
+      },
+      {
+        "source": "MED",
+        "id": "42205359",
+        "title": "The decentralized academic health center: a 21st-century model for rural health innovation.",
+        "doi": "10.1093/haschl/qxag107"
+      },
+      {
+        "source": "MED",
+        "id": "41971762",
+        "title": "Strategies for improving rural trauma health systems.",
+        "doi": "10.1136/tsaco-2025-002170"
+      },
+      {
+        "source": "MED",
+        "id": "42754819",
+        "title": "Certified Nurse-Midwife Practice Authority as a Structural Determinant of Maternal Health.",
+        "doi": "10.1111/1468-0009.70131"
+      }
+    ]
+  },
+  "E2": {
+    "database": "Europe PMC REST search",
+    "query": "(TITLE_ABS:\"rural health transformation\" OR TITLE_ABS:RHTP) AND TITLE_ABS:Pennsylvania AND FIRST_PDATE:[2021-12-02 TO 2026-12-02]",
+    "parameters": {
+      "query": "(TITLE_ABS:\"rural health transformation\" OR TITLE_ABS:RHTP) AND TITLE_ABS:Pennsylvania AND FIRST_PDATE:[2021-12-02 TO 2026-12-02]",
+      "format": "json",
+      "pageSize": 100,
+      "resultType": "lite"
+    },
+    "retrieved_utc": "2026-12-02T21:05:00.067270+00:00",
+    "api_total": 0,
+    "retrieved_count": 0,
+    "ids": []
+  }
+}
