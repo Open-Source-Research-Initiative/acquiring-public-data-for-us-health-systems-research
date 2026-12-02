@@ -1,0 +1,178 @@
+{
+  "P1": {
+    "database": "PubMed via NCBI E-utilities ESearch",
+    "retrieved_utc": "2026-12-02T21:03:12.320136+00:00",
+    "query": "(\"rural health transformation program\"[tiab]) AND (\"2021/12/02\"[dp] : \"2026/12/02\"[dp])",
+    "returned_count": 14,
+    "retrieved_count": 14,
+    "pmids": [
+      "43039231",
+      "42754819",
+      "42735861",
+      "42729891",
+      "42635307",
+      "42246263",
+      "42228510",
+      "42222757",
+      "42205359",
+      "41972920",
+      "41971762",
+      "41784975",
+      "41705975",
+      "41700681"
+    ],
+    "translated_query": "\"rural health transformation program\"[Title/Abstract] AND 2021/12/02:2026/12/02[Date - Publication]",
+    "warnings": {}
+  },
+  "P2": {
+    "database": "PubMed via NCBI E-utilities ESearch",
+    "retrieved_utc": "2026-12-02T21:03:13.018858+00:00",
+    "query": "((\"rural health transformation\"[tiab] OR RHTP[tiab] OR \"rural health transformation program\"[tiab] OR \"rural health transformation fund\"[tiab]) AND Pennsylvania[tiab]) AND (\"2021/12/02\"[dp] : \"2026/12/02\"[dp])",
+    "returned_count": 0,
+    "retrieved_count": 0,
+    "pmids": [],
+    "translated_query": "(\"rural health transformation\"[Title/Abstract] OR \"RHTP\"[Title/Abstract] OR \"rural health transformation program\"[Title/Abstract]) AND \"Pennsylvania\"[Title/Abstract] AND 2021/12/02:2026/12/02[Date - Publication]",
+    "warnings": {
+      "phrasesignored": [],
+      "quotedphrasesnotfound": [
+        "\"rural health transformation fund\"[tiab]"
+      ],
+      "outputmessages": [
+        "No items found."
+      ]
+    }
+  },
+  "P3": {
+    "database": "PubMed via NCBI E-utilities ESearch",
+    "retrieved_utc": "2026-12-02T21:03:13.731325+00:00",
+    "query": "((\"rural health transformation\"[tiab] OR RHTP[tiab] OR \"rural health transformation program\"[tiab] OR \"rural health transformation fund\"[tiab]) AND (pay*[tiab] OR disburs*[tiab] OR expenditur*[tiab] OR spend*[tiab] OR receipt*[tiab] OR outlay*[tiab] OR subrecipien*[tiab] OR reimburs*[tiab] OR obligat*[tiab] OR award*[tiab] OR funded[tiab] OR funding[tiab])) AND (\"2021/12/02\"[dp] : \"2026/12/02\"[dp])",
+    "returned_count": 7,
+    "retrieved_count": 7,
+    "pmids": [
+      "42873524",
+      "42754819",
+      "42729891",
+      "42228510",
+      "42222757",
+      "41971762",
+      "41784975"
+    ],
+    "translated_query": "(\"rural health transformation\"[Title/Abstract] OR \"RHTP\"[Title/Abstract] OR \"rural health transformation program\"[Title/Abstract]) AND (\"pay\"[Title/Abstract] OR \"disburs*\"[Title/Abstract] OR \"expenditur*\"[Title/Abstract] OR \"spend*\"[Title/Abstract] OR \"receipt*\"[Title/Abstract] OR \"outlay*\"[Title/Abstract] OR \"subrecipien*\"[Title/Abstract] OR \"reimburs*\"[Title/Abstract] OR \"obligat*\"[Title/Abstract] OR \"award*\"[Title/Abstract] OR \"funded\"[Title/Abstract] OR \"funding\"[Title/Abstract]) AND 2021/12/02:2026/12/02[Date - Publication]",
+    "warnings": {
+      "phrasesignored": [],
+      "quotedphrasesnotfound": [
+        "\"rural health transformation fund\"[tiab]"
+      ],
+      "outputmessages": []
+    }
+  },
+  "P4": {
+    "database": "PubMed via NCBI E-utilities ESearch",
+    "retrieved_utc": "2026-12-02T21:03:14.418119+00:00",
+    "query": "((\"rural health transformation\"[tiab] OR RHTP[tiab] OR \"rural health transformation program\"[tiab] OR \"rural health transformation fund\"[tiab]) AND (\"J Rural Health\"[journal] OR \"J Appalach Health\"[journal])) AND (\"2021/12/02\"[dp] : \"2026/12/02\"[dp])",
+    "returned_count": 0,
+    "retrieved_count": 0,
+    "pmids": [],
+    "translated_query": "(\"rural health transformation\"[Title/Abstract] OR \"RHTP\"[Title/Abstract] OR \"rural health transformation program\"[Title/Abstract]) AND (\"J Rural Health\"[Journal] OR \"J Appalach Health\"[Journal]) AND 2021/12/02:2026/12/02[Date - Publication]",
+    "warnings": {
+      "phrasesignored": [],
+      "quotedphrasesnotfound": [
+        "\"rural health transformation fund\"[tiab]"
+      ],
+      "outputmessages": [
+        "No items found."
+      ]
+    }
+  },
+  "P5": {
+    "database": "PubMed via NCBI E-utilities ESearch",
+    "retrieved_utc": "2026-12-02T21:03:15.120840+00:00",
+    "query": "((\"rural health transformation\"[tiab] OR \"rural health transformation program\"[tiab]) AND Pennsylvania[All Fields]) AND (\"2021/12/02\"[dp] : \"2026/12/02\"[dp])",
+    "returned_count": 2,
+    "retrieved_count": 2,
+    "pmids": [
+      "42222757",
+      "41784975"
+    ],
+    "translated_query": "(\"rural health transformation\"[Title/Abstract] OR \"rural health transformation program\"[Title/Abstract]) AND (\"pennsylvania\"[MeSH Terms] OR \"pennsylvania\"[All Fields] OR \"pennsylvania s\"[All Fields]) AND 2021/12/02:2026/12/02[Date - Publication]",
+    "warnings": {}
+  },
+  "P6": {
+    "database": "PubMed via NCBI E-utilities ESearch",
+    "retrieved_utc": "2026-12-02T21:03:15.820042+00:00",
+    "query": "((\"rural health\"[tiab] OR \"rural hospital\"[tiab] OR \"rural hospitals\"[tiab]) AND Pennsylvania[tiab] AND (disburs*[tiab] OR subrecipien*[tiab] OR \"project payment\"[tiab] OR \"project payments\"[tiab] OR \"grant payment\"[tiab] OR \"grant payments\"[tiab] OR \"grant expenditure\"[tiab] OR \"grant expenditures\"[tiab])) AND (\"2021/12/02\"[dp] : \"2026/12/02\"[dp])",
+    "returned_count": 0,
+    "retrieved_count": 0,
+    "pmids": [],
+    "translated_query": "(\"rural health\"[Title/Abstract] OR \"rural hospital\"[Title/Abstract] OR \"rural hospitals\"[Title/Abstract]) AND \"Pennsylvania\"[Title/Abstract] AND (\"disburs*\"[Title/Abstract] OR \"subrecipien*\"[Title/Abstract] OR \"grant payments\"[Title/Abstract] OR \"grant expenditure\"[Title/Abstract] OR \"grant expenditures\"[Title/Abstract]) AND 2021/12/02:2026/12/02[Date - Publication]",
+    "warnings": {
+      "phrasesignored": [],
+      "quotedphrasesnotfound": [
+        "\"project payment\"[tiab]",
+        "\"project payments\"[tiab]",
+        "\"grant payment\"[tiab]"
+      ],
+      "outputmessages": [
+        "No items found."
+      ]
+    }
+  },
+  "P7": {
+    "database": "PubMed via NCBI E-utilities ESearch",
+    "retrieved_utc": "2026-12-02T21:07:09.418193+00:00",
+    "query": "(Pennsylvania[tiab] AND rural[tiab] AND (health[tiab] OR hospital*[tiab]) AND (transformation[tiab] OR grant*[tiab] OR project*[tiab]) AND (disburs*[tiab] OR subrecipien*[tiab] OR fund*[tiab] OR pay*[tiab] OR expenditur*[tiab] OR reimburse*[tiab] OR outlay*[tiab] OR spend*[tiab])) AND (\"2021/12/02\"[dp] : \"2026/12/02\"[dp])",
+    "returned_count": 4,
+    "retrieved_count": 4,
+    "pmids": [
+      "38324244",
+      "37181525",
+      "40245207",
+      "35261348"
+    ],
+    "translated_query": "\"Pennsylvania\"[Title/Abstract] AND \"rural\"[Title/Abstract] AND (\"health\"[Title/Abstract] OR \"hospital*\"[Title/Abstract]) AND (\"transformation\"[Title/Abstract] OR \"grant*\"[Title/Abstract] OR \"project*\"[Title/Abstract]) AND (\"disburs*\"[Title/Abstract] OR \"subrecipien*\"[Title/Abstract] OR \"fund*\"[Title/Abstract] OR \"pay\"[Title/Abstract] OR \"expenditur*\"[Title/Abstract] OR \"reimburse*\"[Title/Abstract] OR \"outlay*\"[Title/Abstract] OR \"spend*\"[Title/Abstract]) AND 2021/12/02:2026/12/02[Date - Publication]",
+    "warnings": {}
+  },
+  "P8": {
+    "database": "PubMed via NCBI E-utilities ESearch",
+    "retrieved_utc": "2026-12-02T21:07:27.440729+00:00",
+    "query": "(Pennsylvania[tiab] AND rural[tiab] AND (health[tiab] OR hospital*[tiab]) AND (transformation[tiab] OR grant*[tiab] OR project*[tiab]) AND (disburs*[tiab] OR subrecipien*[tiab] OR fund*[tiab] OR payment*[tiab] OR paid[tiab] OR payer*[tiab] OR expenditur*[tiab] OR reimburse*[tiab] OR outlay*[tiab] OR spend*[tiab])) AND (\"2021/12/02\"[dp] : \"2026/12/02\"[dp])",
+    "returned_count": 7,
+    "retrieved_count": 7,
+    "pmids": [
+      "42065351",
+      "40623262",
+      "38324244",
+      "38313868",
+      "37181525",
+      "40245207",
+      "35261348"
+    ],
+    "translated_query": "\"Pennsylvania\"[Title/Abstract] AND \"rural\"[Title/Abstract] AND (\"health\"[Title/Abstract] OR \"hospital*\"[Title/Abstract]) AND (\"transformation\"[Title/Abstract] OR \"grant*\"[Title/Abstract] OR \"project*\"[Title/Abstract]) AND (\"disburs*\"[Title/Abstract] OR \"subrecipien*\"[Title/Abstract] OR \"fund*\"[Title/Abstract] OR \"payment*\"[Title/Abstract] OR \"paid\"[Title/Abstract] OR \"payer*\"[Title/Abstract] OR \"expenditur*\"[Title/Abstract] OR \"reimburse*\"[Title/Abstract] OR \"outlay*\"[Title/Abstract] OR \"spend*\"[Title/Abstract]) AND 2021/12/02:2026/12/02[Date - Publication]",
+    "warnings": {}
+  },
+  "P9": {
+    "database": "PubMed via NCBI E-utilities ESearch",
+    "retrieved_utc": "2026-12-02T21:07:51.286386+00:00",
+    "query": "((\"rural health transformation\"[tiab] OR RHTP[tiab] OR \"rural health transformation program\"[tiab] OR \"rural health transformation fund\"[tiab]) AND (payment*[tiab] OR paid[tiab] OR payer*[tiab] OR disburs*[tiab] OR expenditur*[tiab] OR spend*[tiab] OR receipt*[tiab] OR outlay*[tiab] OR subrecipien*[tiab] OR reimburs*[tiab] OR obligat*[tiab] OR award*[tiab] OR funded[tiab] OR funding[tiab])) AND (\"2021/12/02\"[dp] : \"2026/12/02\"[dp])",
+    "returned_count": 8,
+    "retrieved_count": 8,
+    "pmids": [
+      "42873524",
+      "42754819",
+      "42735861",
+      "42729891",
+      "42228510",
+      "42222757",
+      "41971762",
+      "41784975"
+    ],
+    "translated_query": "(\"rural health transformation\"[Title/Abstract] OR \"RHTP\"[Title/Abstract] OR \"rural health transformation program\"[Title/Abstract]) AND (\"payment*\"[Title/Abstract] OR \"paid\"[Title/Abstract] OR \"payer*\"[Title/Abstract] OR \"disburs*\"[Title/Abstract] OR \"expenditur*\"[Title/Abstract] OR \"spend*\"[Title/Abstract] OR \"receipt*\"[Title/Abstract] OR \"outlay*\"[Title/Abstract] OR \"subrecipien*\"[Title/Abstract] OR \"reimburs*\"[Title/Abstract] OR \"obligat*\"[Title/Abstract] OR \"award*\"[Title/Abstract] OR \"funded\"[Title/Abstract] OR \"funding\"[Title/Abstract]) AND 2021/12/02:2026/12/02[Date - Publication]",
+    "warnings": {
+      "phrasesignored": [],
+      "quotedphrasesnotfound": [
+        "\"rural health transformation fund\"[tiab]"
+      ],
+      "outputmessages": []
+    }
+  }
+}

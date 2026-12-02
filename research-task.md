@@ -1,3 +1,22 @@
-# Initial task
+# Pennsylvania study tasks
 
-Establish a feasible independent-source verification study. Responsible human: Cole Lyons. Work at inception included bounded related-work search, candidate revision inspection, protocol and separate packet preparation. See the [feasibility checkpoint](research/checkpoints/2026-11-30/README.md) for the subsequent pilot and acquisition findings. The first paper now follows the [Pennsylvania draft protocol](research/pa-rht/protocol-v0.6.md) and [journal plan](writing/README.md).
+Cole Lyons leads the study. The [protocol](research/pa-rht/protocol.md) defines which announcements and transfers count. The [literature and methods review](research/pa-rht/literature-and-methods.md) records the two full-text comparators and their implications for project-level payment evidence.
+
+## December collection completed
+
+- [x] Read the two supplied papers and check the Pennsylvania literature search. Record which methods can support a project-payment decision. [Literature and methods](research/pa-rht/literature-and-methods.md)
+- [x] Reproduce the DHS register, compare all 137 July obligation lines to its named work, and document additional announcement leads. [Announcement comparison](data/pa-rht/frame/README.md)
+- [x] Extract the July financial return, federal funding records, state fiscal controls and 46 PennWATCH payee rows. Preserve source dates, accounting basis, amounts and locators. [Source inventory](data/pa-rht/README.md)
+- [x] Run the 16-table snapshot in native MATLAB R2026b Update 1. Review all 46 PennWATCH issues, retain unresolved allocations, and check amount agreement against the selected project candidates. [Review and reproducibility](data/pa-rht/issuer/payment-review.md)
+
+## Remaining project data work, in order
+
+- [ ] Freeze an announcement register for the five-year window. Preserve the first announcement, revisions, named work, recipient and award amount for each project. Resolve additions and duplicates against the previous 179-project list. [Announcement register (#22)](https://github.com/Open-Source-Research-Initiative/acquiring-public-data-for-us-health-systems-research/issues/22)
+- [ ] Trace Meadville’s AHU-18 certification to its October 26 voucher, then seek the 46 voucher records, the all-category control and the first quarterly financial submission. [Draft records requests](data/pa-rht/issuer/payment-record-requests.md)
+- [ ] For each project, record the applicable financial report and public payment or receipt evidence. Retain the date, issuer, amount, exact source location and any missing link between the payee and the work. [Source qualification and adjudication (#23)](https://github.com/Open-Source-Research-Initiative/acquiring-public-data-for-us-health-systems-research/issues/23) · [Cameron development case (#16)](https://github.com/Open-Source-Research-Initiative/acquiring-public-data-for-us-health-systems-research/issues/16)
+- [ ] Independently review the payment rules. Apply them to conflicts, combined payments and refunds. Reconcile amounts within the same period, payer and reporting level. Freeze the reviewed tables with their evidence references. [Independent protocol review (#17)](https://github.com/Open-Source-Research-Initiative/acquiring-public-data-for-us-health-systems-research/issues/17)
+- [ ] Use the reviewed tables for MATLAB analysis of project counts, attributable cash and unresolved amounts. Use the results and their access limits in the paper. [MATLAB table preparation (#24)](https://github.com/Open-Source-Research-Initiative/acquiring-public-data-for-us-health-systems-research/issues/24)
+
+The [data guide](data/pa-rht/README.md) specifies the collection and analysis materials. The [contributor guide](CONTRIBUTING.md) explains how to submit source evidence and method corrections.
+
+The [manual comparison (#18)](https://github.com/Open-Source-Research-Initiative/acquiring-public-data-for-us-health-systems-research/issues/18) is deferred. The [November 30 checkpoint](research/checkpoints/2026-11-30/README.md) records the prior acquisition-software feasibility study.

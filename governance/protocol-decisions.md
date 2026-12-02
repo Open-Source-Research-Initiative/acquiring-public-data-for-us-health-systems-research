@@ -1,5 +1,11 @@
 # Research delegation and review boundaries
 
+## Pennsylvania study on December 2, 2026
+
+Cole Lyons directed the study to ask how many Pennsylvania Rural Health Transformation projects announced in the last five years have public evidence that the Commonwealth or an authorized intermediary paid for the named work. The study will describe the work that can be identified, the missing evidence, and the dollars that can be reconciled at the same reporting level. The [current protocol](../research/pa-rht/protocol.md) supersedes the December 1 draft as the study entry point.
+
+The lead asked for a review of Pennsylvania literature, existing other-state papers, public and unconventional data sources, and the analysis methods. The December exploratory collection can proceed across the full public frame. The protocol schedules follow-ups in January and April 2027. MATLAB analysis uses the adjudicated evidence tables, and manuscript authorship follows the analysis. [Literature and methods](../research/pa-rht/literature-and-methods.md) · [Data guide](../data/pa-rht/README.md)
+
 ## November 30, 2026 checkpoint
 
 Cole authorized the amended progression and execution of the ten-workflow acquisition comparison on November 29. The [published checkpoint](../research/checkpoints/2026-11-30/README.md) records its bounded results and the accepted feasibility disposition. The Pennsylvania v0.5 protocol, the 179-project audit and the held-out comparison remain at their separate review and preparation stages. Independent human scientific review is pending.

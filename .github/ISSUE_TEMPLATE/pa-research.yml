@@ -1,0 +1,29 @@
+name: Pennsylvania payment study source or method
+description: Suggest a source, identify missing evidence, or propose a method correction.
+title: "[PA payment study] "
+body:
+  - type: input
+    id: topic
+    attributes:
+      label: Project, dataset, paper, or protocol section
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Source and exact location
+      description: Provide a public link or DOI, issuer, date, and page, sheet, or field where available. For a failed search, give the system and filters used.
+    validations:
+      required: true
+  - type: textarea
+    id: interpretation
+    attributes:
+      label: What can be verified or corrected?
+      description: Describe the work the source identifies, the financial event it records, or the method change supported by it. Identify any missing link.
+    validations:
+      required: true
+  - type: textarea
+    id: checks
+    attributes:
+      label: Source checks and assistance
+      description: Record what you checked, any access limits, and material agent assistance. Share public source locators or permissible excerpts.

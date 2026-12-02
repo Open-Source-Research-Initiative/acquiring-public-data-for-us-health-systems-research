@@ -1,0 +1,66 @@
+{
+  "fain": "RHTCMS332052",
+  "award_identifier": "ASST_NON_RHTCMS332052_075",
+  "numerical_award_id": "354136773",
+  "request_utc": "2026-12-02T21:26:23.434127+00:00",
+  "request_method": "POST",
+  "request_url": "https://api.usaspending.gov/api/v2/download/assistance/",
+  "request_payload": {
+    "award_id": "ASST_NON_RHTCMS332052_075",
+    "file_format": "csv"
+  },
+  "finished_observed_utc": "2026-12-02T21:26:45.685242+00:00",
+  "download_url": "https://files.usaspending.gov/generated_downloads/ASST_RHTCMS332052_2026-12-02_H21M26S23226774.zip",
+  "zip_bytes": 122889,
+  "zip_sha256": "8f18ac5c4cc44195be3e6e82567468590ab9f176c7055c39b2e35d862bd1fbca",
+  "sources": {
+    "subawards": {
+      "source_member": "Assistance_RHTCMS332052_Sub-Awards_1.csv",
+      "member_sha256": "889c71cbf2cf97c9d86eeb8f53ba16a01eaed960e537b44022fd4a7dad3dbc77",
+      "file": "subawards.csv",
+      "file_sha256": "cd9e4089c6dccc5db8c5a8bd9aa9bf3b51d975a5fd2df8e90965dc6a04af91d1",
+      "records": 28
+    },
+    "federal_actions": {
+      "source_member": "Assistance_RHTCMS332052_TransactionHistory_1.csv",
+      "member_sha256": "efd3073aec04ce670a42ed7d84a08edf97fffc2a51b477136e25ebd450cbf066",
+      "file": "federal_actions.csv",
+      "file_sha256": "3d58697d77d683812e9bb585132325b476dced202acdcea2778317bd3bb3612b",
+      "records": 5
+    },
+    "federal_accounts": {
+      "source_member": "Assistance_RHTCMS332052_FederalAccountFunding_1.csv",
+      "member_sha256": "1c452bc969547b96a5619ff6855498a5effb3139e5431f1277f96e4587dd3b51",
+      "file": "federal_accounts.csv",
+      "file_sha256": "7d4619f3b348012e7d63d548e900f8af4d2d4aa96d5556d1347fa473f587dac9",
+      "records": 2
+    }
+  },
+  "controls": {
+    "subaward_count": {
+      "url": "https://api.usaspending.gov/api/v2/awards/count/subaward/354136773/",
+      "retrieved_utc": "2026-12-02T21:28:15.010692+00:00",
+      "response_sha256": "7354553ffca6d86b86d0961fc70e88247f366f406f9595e1bd1d30d7baf9aec8",
+      "value": 28
+    },
+    "award_funding": {
+      "url": "https://api.usaspending.gov/api/v2/awards/funding/",
+      "retrieved_utc": "2026-12-02T21:29:48.330212+00:00",
+      "payload": {
+        "award_id": 354136773,
+        "limit": 100,
+        "page": 1
+      },
+      "response_sha256": "3a297cc21999ae49b7b9cbd782f71668a139b264bfc27bd20e91dc7c63bcb2df",
+      "rows": 2,
+      "has_next_page": false,
+      "matched_fields": [
+        "submission period",
+        "obligation amount",
+        "gross outlay FYB to period end"
+      ]
+    },
+    "subaward_amount_total_cents": 5142535000,
+    "prime_obligation_deltas_total_cents": 38402454599
+  }
+}

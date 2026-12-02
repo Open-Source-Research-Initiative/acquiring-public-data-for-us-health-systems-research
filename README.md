@@ -1,29 +1,25 @@
-# Acquiring Public Data for U.S. Health-Systems Research
+# Verifying payments for Pennsylvania’s rural health projects
 
-An OSRI feasibility study of software that acquires public U.S. health data and the evidence needed to verify its outputs.
+For how many of Pennsylvania’s Rural Health Transformation projects announced from December 3, 2021, through December 2, 2026, can public records verify that the Commonwealth or an authorized intermediary paid at least some money for the named work?
 
-- **Human lead** Cole Lyons / [@ajhcs](https://github.com/ajhcs)
-- **Research-directory ID** [OSRI-0002](https://open-source-research-initiative.github.io/research/osri-0002/)
-- **Public evidence stage** Bounded acquisition results for review. The first paper studies Pennsylvania project payments under draft protocol v0.6.
-- **Areas** Healthcare, Informatics, Engineering
+This study follows the official project announcements to financial records. For each project it will identify the work, the record that verifies payment or the missing piece of evidence, and the amount that can be attributed to the work. A payment to an organization with several projects leaves the project allocation open until another record identifies which work it covered. [Study overview and worked example](research/pa-rht/README.md)
 
-We ask whether publicly inspectable acquisition workflows obtain their intended source release or current snapshot, and whether selected source facts are preserved in their outputs. Execution, source verification, reproduction of previous outputs, and suitability for a research question are separate claims.
+Congress authorized the program in 2025. Pennsylvania’s published register provides a starting list of 179 projects and $120,106,760.67 in announced awards. The December 2026 collection checks the full announcement window and records additions or revisions alongside the original list. The protocol sets follow-ups in January and April 2027. Statewide payment counts and attributable dollar totals depend on project-level adjudication. [CMS program history](https://www.medicaid.gov/resources-for-states/rural-health) · [Pennsylvania DHS project register](https://www.pa.gov/agencies/dhs/programs-services/healthcare/rural-health/rural-health-eligible-projects) · [Prior study frame](research/pa-rht/protocol-v0.6.md)
 
-The initial scope covers non-patient-level public U.S. data, including provider/facility records, finances, prices, utilization, quality and population aggregates. Patient-level records are excluded. Portals, standards and validators are supporting resources rather than interchangeable acquisition systems.
+Pennsylvania’s July return lists 137 uses of funds. Its only positive reported disbursement was for general administration. It also names work outside the DHS register, including a rural technology audit. A later PennWATCH search recovered 46 issues to 44 payees. The review found a named-work lead for each issue and verified zero project allocations among those 46. [Annual return](data/pa-rht/reports/README.md) · [Announcement comparison](data/pa-rht/frame/README.md) · [Review and outstanding evidence](data/pa-rht/issuer/payment-review.md)
 
-## Current work
+The [December 2 MATLAB package](downloads/pa-rht-2026-12-02-matlab.zip) contains the 16 tables verified in MATLAB R2026b Update 1. The subsequent [46-row review ledger](data/pa-rht/issuer/pennwatch-payment-review.csv) records the strongest lead and decisive record for each payment.
 
-The first paper asks what Pennsylvania’s program financial reports can establish about payment for 179 named rural health projects at two dates, and which conclusions change after checking other public records for the same period. The selected venue is *The Journal of Rural Health*, Original Article, standard subscription route, with a June 2027 submission target. Independent human scientific review is pending. [Draft protocol v0.6](research/pa-rht/protocol-v0.6.md) · [Why the paper matters and submission guidance](writing/README.md)
+## Study materials
 
-- [Pennsylvania Rural Health Transformation](research/pa-rht/README.md) has open tasks for the Cameron accounting link, independent protocol review and a timed manual dry run. Start with the [annual return and its financial definitions](research/pa-rht/reporting-evidence.md). The 179-project audit and 48-project held-out comparison remain closed.
-- The [November 30 checkpoint](research/checkpoints/2026-11-30/README.md) preserves the bounded feasibility finding and the preceding draft. [Acquisition comparison](research/checkpoints/2026-11-30/acquisition-comparison.md) reports the separately authorized ten-workflow procedure. Two primary cases had verified acquisition. Later diagnostics address specific reference and source problems.
-- [Contributor screening](research/screening/README.md) holds the 33-lead packet awaiting its own PI decision. Three separate leads are available for screening. The original [eight-case pilot](research/pilot-findings/README.md) and [separate diagnostics](research/pilot-findings/diagnostics-06-07.md) preserve the earlier findings.
-- [Research log](research/README.md), [original protocol](protocol.md), [admission](governance/admission.md), [contribution assessment](research/contribution/ASSESSMENT.md), [contributions](contributions.md), and [data and sharing policy](data/README.md).
+| To examine | Start here |
+| --- | --- |
+| Which projects count, what qualifies as a payment, and how to report unresolved dollars | [Study protocol](research/pa-rht/protocol.md) |
+| Whether earlier research answered the Pennsylvania question and which other-state methods transfer | [Literature and methods](research/pa-rht/literature-and-methods.md) |
+| Source tables, field definitions, and instructions for loading them in MATLAB | [Pennsylvania data guide](data/pa-rht/README.md) |
+| Upcoming collection, adjudication, and analysis tasks | [Study task list](research-task.md) |
+| Ways to contribute a source, check a method, or review the study | [Contributor guide](CONTRIBUTING.md) |
 
-See [open issues](https://github.com/Open-Source-Research-Initiative/acquiring-public-data-for-us-health-systems-research/issues) to claim a bounded task or suggest a source correction.
+Cole Lyons ([@ajhcs](https://github.com/ajhcs)) leads this Open Source Research Initiative study. [OSRI-0002 project directory](https://open-source-research-initiative.github.io/research/osri-0002/) · [Publication plan](writing/README.md) · [Research history](research/README.md)
 
-## Standards and reuse
-
-This feasibility project follows [OSRI-0.1.0 at commit 8c39a0a](https://github.com/Open-Source-Research-Initiative/osri/blob/8c39a0a36c0e962060659b1d51f666c367f9464a/governance/contribution-standards.md). The lead remains responsible for scientific decisions. Agent checks are not independent human reviews. USHSO motivated the work; team-authored workflows are excluded from the proposed primary evaluation.
-
-Original text/data documentation uses CC BY 4.0 and original code uses MIT as specified in [LICENSE.md](LICENSE.md); third-party source and data terms remain separate. No patient records or secret credentials belong here. Publication of this feasibility repository is not peer review or acceptance of scientific conclusions.
+The project follows [OSRI-0.1.0](https://github.com/Open-Source-Research-Initiative/osri/blob/8c39a0a36c0e962060659b1d51f666c367f9464a/governance/contribution-standards.md). Original documentation and research metadata use CC BY 4.0 and original code uses MIT. Source records retain their own terms. [License](LICENSE.md) · [Data and sharing policy](data/README.md)

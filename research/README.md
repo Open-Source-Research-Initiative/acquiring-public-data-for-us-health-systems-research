@@ -1,8 +1,13 @@
-# Feasibility research log
+# Research record
 
-**December 1, 2026.** The [Pennsylvania draft v0.6](pa-rht/protocol-v0.6.md) compares program financial reports with other public payment or receipt records at two snapshots. The lead selected *The Journal of Rural Health* for the first paper. The cohort and held-out searches remain closed. [Decision and publication plan](../writing/README.md)
+The active study follows Pennsylvania’s named Rural Health Transformation projects from public announcement to evidence of payment. The [protocol](pa-rht/protocol.md) defines the five-year announcement window and project-level outcome. The [literature and methods review](pa-rht/literature-and-methods.md) and [public data guide](../data/pa-rht/README.md) document the records available for the planned collection and analysis.
 
-See the [November 30 checkpoint](checkpoints/2026-11-30/README.md) for the closed bounded feasibility phase, the separately authorized ten-workflow comparison and the draft Pennsylvania protocol. The entries below retain their earlier preparation and pilot status.
+## Earlier research
+
+The [December 1 Pennsylvania draft](pa-rht/protocol-v0.6.md) defined the initial 179-project frame and a two-snapshot comparison. The [November 30 checkpoint](checkpoints/2026-11-30/README.md) preserves the preceding draft, the public data-acquisition feasibility findings and their limits. The [decision record](../governance/protocol-decisions.md) dates subsequent changes in scope.
+
+<details>
+<summary>November 17 acquisition feasibility log, pilot and contributor screening</summary>
 
 ## 17 November 2026 UTC
 
@@ -42,3 +47,5 @@ The [review package](pilot-findings/README.md) proposes the major claims and nex
 ## Issue-based screening and final PI review
 
 Cole authorized a [contributor issue series](screening/README.md) and one final PI review after assigned model work. The first round rechecks 33 fixed historical leads, records separate source cross-checks and lineage, and performs a separately bounded gap search. Active policy is in [final PI review](../governance/final-pi-review.md); earlier dated review requirements above are historical. Original pilot findings remain unchanged.
+
+</details>
