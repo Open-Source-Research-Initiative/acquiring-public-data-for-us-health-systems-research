@@ -1,0 +1,4 @@
+case_id,payee,agency,fund_source,appropriation_title,appropriation_year,payment_date,displayed_dollars,authorized_cents,matched_project_payment_cents,status,source_id
+cameron,CAMERON COUNTY AMBULANCE,Human Services,Federal,Rural Health Transformation,2026,2026-10-07,88069,8806872,,payee_paid_project_allocation_unresolved,pennwatch-category-details.html
+packer,ROBERT PACKER HOSPITAL ROBERT,Human Services,Federal,Rural Health Transformation,2026,2026-10-09,1000000,100000000,,payee_paid_project_allocation_unresolved,pennwatch-category-details.html
+birth-care,BIRTH CARE & FAM HEALTH SERVICE,Human Services,Federal,Rural Health Transformation,2025,2026-10-23,467410,46741000,,payee_paid_project_allocation_unresolved,pennwatch-category-details.html

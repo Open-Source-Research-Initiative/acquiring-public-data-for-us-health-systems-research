@@ -1,6 +1,8 @@
 # Data and evidence
 
-Only research metadata, source pointers, original notes and permitted small evidence records belong in this repository. No patient-level payloads, credentials, private conversations or copyrighted full texts are included. Public access does not grant blanket redistribution rights.
+The active Pennsylvania study publishes its collection tables, source editions, field definitions and MATLAB import instructions in the [Pennsylvania data guide](pa-rht/README.md). The public package contains derived tables, source pointers, original notes and permitted evidence records. No patient-level payloads, credentials, private conversations or copyrighted full texts are included. Public access does not grant blanket redistribution rights.
+
+## Archived acquisition study
 
 `sources.csv` imports source-level observations from the November 16 proposal reconnaissance. Evidence may be a full-text section, abstract, documentation, code or an inaccessible lead; preserve that distinction. New feasibility observations live under research/ with their own dates and exact versions. A public commit identifies software inspected, not operational success.
 

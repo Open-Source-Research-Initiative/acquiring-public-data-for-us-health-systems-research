@@ -1,0 +1,131 @@
+{
+  "status": "All rows in two category extracts for the published filter. Statewide coverage unestablished.",
+  "query_program": "Rural Health Transformation",
+  "report_fiscal_year": "2026-27",
+  "files": {
+    "pennwatch-category-details.html": {
+      "category": "Federal Payments - Institution Higher Ed-Non-State",
+      "agency": "Human Services",
+      "fund_source": "Federal",
+      "reporting_caption": [
+        "Fiscal Year to Date Through Nov 2026"
+      ],
+      "sha256": "40e7ab895deb03441bc28a2751f08aa47afdf2526abd74776a1235dead90cc0e",
+      "bytes": 523535,
+      "http_trace": [
+        {
+          "stage": "entry",
+          "status": 200,
+          "url": "https://pennwatch.pa.gov/Spending/ExpenditureSubCategory",
+          "bytes": 30482,
+          "sha256": "6aba949206f950180ca1e0b7494a97c500fd0f62bfba11f992b4c9326f70ff6c",
+          "retrieved_at": "2026-12-02T21:31:16+00:00"
+        },
+        {
+          "stage": "summary",
+          "status": 200,
+          "url": "https://pennwatch.pa.gov/Spending/ExpenditureSubCategory?handler=ExecuteSearch",
+          "bytes": 365433,
+          "sha256": "391348e67766d78357f7ad093934fdf67c99959628a99893739ba6bcaeff9afe",
+          "retrieved_at": "2026-12-02T21:31:16+00:00"
+        },
+        {
+          "stage": "agency_details",
+          "status": 200,
+          "url": "https://pennwatch.pa.gov/Spending/ExpenditureSubCategory?handler=AgencyDetails&expenditureSubCategory=Federal+Payments+-+Institution+Higher+Ed-Non-State&fundSource=Federal",
+          "bytes": 11428,
+          "sha256": "c444da7c2c875d6e45779f4b81ace4e45c8fb5e651f0e604536f66f17402eaf1",
+          "retrieved_at": "2026-12-02T21:31:17+00:00"
+        },
+        {
+          "stage": "payee_details",
+          "status": 200,
+          "url": "https://pennwatch.pa.gov/Spending/ExpenditureSubCategory?handler=PayeeDetails&agency=Human+Services",
+          "bytes": 523535,
+          "sha256": "40e7ab895deb03441bc28a2751f08aa47afdf2526abd74776a1235dead90cc0e",
+          "retrieved_at": "2026-12-02T21:31:17+00:00"
+        }
+      ],
+      "visible_data_rows": 926
+    },
+    "pennwatch-category-specialized.html": {
+      "category": "Other Specialized Services",
+      "agency": "Human Services",
+      "fund_source": "Federal",
+      "reporting_caption": [
+        "Fiscal Year to Date Through Nov 2026"
+      ],
+      "sha256": "26d1635399fcfbde2e93219574026cce26c1f53f92dc11b732141b95f865419b",
+      "bytes": 309373,
+      "http_trace": [
+        {
+          "stage": "entry",
+          "status": 200,
+          "url": "https://pennwatch.pa.gov/Spending/ExpenditureSubCategory",
+          "bytes": 30482,
+          "sha256": "cf63c13461ed9eeace5a957b004eba2b269cf413f97e5df2c1a5071c9374f72b",
+          "retrieved_at": "2026-12-02T21:31:16+00:00"
+        },
+        {
+          "stage": "summary",
+          "status": 200,
+          "url": "https://pennwatch.pa.gov/Spending/ExpenditureSubCategory?handler=ExecuteSearch",
+          "bytes": 365433,
+          "sha256": "796c4fe1ddb45b966bf6cb41841791e61a750bc8fa5d33a0a79c770f839a3627",
+          "retrieved_at": "2026-12-02T21:31:16+00:00"
+        },
+        {
+          "stage": "agency_details",
+          "status": 200,
+          "url": "https://pennwatch.pa.gov/Spending/ExpenditureSubCategory?handler=AgencyDetails&expenditureSubCategory=Other+Specialized+Services&fundSource=Federal",
+          "bytes": 14489,
+          "sha256": "e8cfc1c175c34a38650b735a1e258aa59f82afad7d2362e778d6f9214b9708dd",
+          "retrieved_at": "2026-12-02T21:31:17+00:00"
+        },
+        {
+          "stage": "payee_details",
+          "status": 200,
+          "url": "https://pennwatch.pa.gov/Spending/ExpenditureSubCategory?handler=PayeeDetails&agency=Human+Services",
+          "bytes": 309373,
+          "sha256": "26d1635399fcfbde2e93219574026cce26c1f53f92dc11b732141b95f865419b",
+          "retrieved_at": "2026-12-02T21:31:35+00:00"
+        }
+      ],
+      "visible_data_rows": 561
+    }
+  },
+  "appropriation_summary": {
+    "label": "current-rht",
+    "query_year": "2026-27",
+    "appropriation": "Rural Health Transformation",
+    "observations": [
+      {
+        "stage": "entry",
+        "status": 200,
+        "url": "https://pennwatch.pa.gov/Spending/PaymentAgencyAppropriation",
+        "bytes": 36390,
+        "sha256": "3e259108ea906d01f0401e6d8e1fbd0025eb1950f8ab71e0f2a2913064367d55",
+        "retrieved_at": "2026-12-02T21:29:21+00:00"
+      },
+      {
+        "stage": "fiscal_year_search",
+        "status": 200,
+        "url": "https://pennwatch.pa.gov/Spending/PaymentAgencyAppropriation?handler=ExecuteSearch",
+        "bytes": 1083859,
+        "sha256": "e3005915239eda7cddf53fcdbe04fb657a5ca9098bba66c7f31de60616893a05",
+        "retrieved_at": "2026-12-02T21:29:21+00:00"
+      },
+      {
+        "stage": "details",
+        "status": 500,
+        "url": "https://pennwatch.pa.gov/Spending/PaymentAgencyAppropriation?handler=PaymentDetails&appropriation=Rural+Health+Transformation&fundSource=Federal&agency=Human+Services",
+        "bytes": 13259,
+        "sha256": "f108de348ab547611fe11e00c8c6ddb05a8e2106ed61338db6d09c90bd89d52d",
+        "retrieved_at": "2026-12-02T21:29:51+00:00"
+      }
+    ],
+    "matching_summary_links": 1,
+    "summary_payment_usd": "25250185"
+  },
+  "csv_sha256": "7d5b5de12cd71e7c9f04672b5d053e6596ad08d7ce77832d8b3f48e0cd900565"
+}

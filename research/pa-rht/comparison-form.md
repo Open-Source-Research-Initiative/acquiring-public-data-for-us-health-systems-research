@@ -1,26 +1,27 @@
-# Payment-verification decision form
+# Project payment decision form
 
-**Draft v0.6 instrument for development practice.** The custodian provides a neutral case ID, financial cutoff, evidence cutoff, permitted source set and time window. Record each decision before receiving another arm’s results. Use the same §2 evidence rules in both columns. Lock the program-report column before inspecting the additional financial records. [Evidence rules](protocol-v0.6.md#2-evidence-rules) · [Manual comparison](protocol-v0.6.md#5-manual-comparison-and-analysis)
+Complete one form per project and observation. Use the project key, financial cutoff, evidence cutoff, source edition and reviewer identity for both columns. Label the December collection exploratory. For subsequent observations, record any prior exposure and save the report-only judgment before inspecting additional evidence. [Payment rules](protocol.md#payment-decisions) · [Observation dates](protocol.md#observation-dates-and-sources)
 
-| Case information | Entry |
+| Case and record identifiers | Entry |
 | --- | --- |
-| Case ID, payee group, role ID, protocol version, prior exposure | |
-| Financial cutoff, evidence cutoff, packet or archive version | |
-| Opened and stopped, with time zone and stop reason | |
-| Active minutes, elapsed minutes, waits, interruptions and unfinished searches | |
-| Workflow runtime and shared setup time, where applicable | |
+| Project key, source wording, recipient, payee group, site and funding route | |
+| Reviewer, observation, protocol edition, prior exposure, date reviewed | |
+| Financial cutoff, evidence cutoff and comparable reporting period | |
+| Authority, effective intermediary delegation if applicable, competing awards | |
 
-| Finding | Public program reports alone | After adding eligible public records |
+| Finding | Public program reports alone | With other eligible public records |
 | --- | --- | --- |
-| Actual payment or receipt for the project by the financial cutoff | | |
-| Identifiable dated Pennsylvania issue allocated to this project | | |
-| Program, named project, payer, payee or recipient, and transfer stage | | |
-| Actual issue date or supported paid-by date or interval, with amount and precision | | |
-| Source locator and documentary link or allocation. Record issue identifier where required. | | |
-| Affirmative zero or nonreceipt, including party, stage and dates covered | | |
-| Unresolved reason, material conflict, corrections, returns or reissues | | |
-| Report coverage through the common date, availability and access failures | | |
+| Verified positive, affirmatively absent across all qualifying routes, or unresolved | | |
+| Identifiable dated Commonwealth issue allocated to the named work | | |
+| Payer, payee or recipient, funded work, transfer stage and project link | | |
+| Transfer identifier, issue date or paid-by interval, amount and display precision | | |
+| Source IDs and exact page, row or query supporting the decision | | |
+| Affirmative stage-specific zero, coverage through-date and scope | | |
+| Return, void, correction, replacement, conflict or unallocated positive share | | |
+| Missing documentary link, access failure, next resolving record | | |
 
-For each endpoint use **verified**, **affirmatively absent within the stated scope**, or **unresolved**. Mark missing or inapplicable source coverage separately. Give each evidence item an ID and record its origin, distributor, edition, query or page/row, event date or interval, public-release evidence, first qualifying capture and coverage-through date. Mark copies of the same originating record. For each changed decision, identify the extra document and whether it covers a later financial period.
+Record the amount as unknown when only a positive share is documented. Link canonical transfer and allocation records before summing money. A dated receipt may establish payment while the issue date remains unknown. Separate project-level payment from evidence for each work component, delivery and acceptance. Mark an unassessable source period separately from the decision. Attribute republications to their original source. For each changed decision, identify the additional document, its first public capture and the financial period it covers. [Data guide](../../data/pa-rht/README.md)
 
-A receipt with a supported paid-by date can establish the first endpoint without an issue date. A dated issue to a legal payee can leave both project endpoints unresolved. An exact match on amount, name and program supplies a search lead. A stage-specific zero can coexist with a transfer at another stage. Dry-run these distinctions on designated development or historical material before the held-out exercise. Record custody and lock times separately from analyst time.
+## Secondary analyst exercise
+
+Use neutral case and role IDs, supplied archive version and custody timestamps. Each arm works independently. Open and stop times include time zone, active minutes, elapsed minutes, waits and the reason for stopping. Record workflow runtime and shared setup time separately. Stop at a disposition, 20 active minutes or 45 elapsed minutes per case, whichever comes first. Include unfinished searches and timeouts. The custodian locks all arm decisions and the separate reference before comparison. Practice on designated development or historical material. [Original analyst comparison](protocol-v0.6.md#5-manual-comparison-and-analysis)

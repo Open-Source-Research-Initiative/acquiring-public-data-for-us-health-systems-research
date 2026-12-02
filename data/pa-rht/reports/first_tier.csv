@@ -1,0 +1,104 @@
+workbook_row,entity_id,first_tier_entity,entity_type,obligated_cents,uncategorized_cents,total_disbursed_cents,unliquidated_cents,downstream_disbursed_cents,retained_disbursed_cents,unpaid_downstream_commitments_cents,net_available_unliquidated_cents
+5,1,PA Dept of Human Services,   State Health and Human Services Agency,58523676,0,38967809,19555867,0,38967809,0,19555867
+6,2,Indiana University of Pennsylvania,   University/Medical School/Post-Secondary Institution,3023919833,0,0,3023919833,0,0,0,3023919833
+7,3,PA Dept of Health,   State Health and Human Services Agency,1999128500,0,0,1999128500,0,0,0,1999128500
+8,4,University of Pittsburgh,   University/Medical School/Post-Secondary Institution,1168824701,0,0,1168824701,0,0,0,1168824701
+9,5,Temple University Kornberg School of Dentistry (TUKSOD),   University/Medical School/Post-Secondary Institution,326588300,0,0,326588300,0,0,0,326588300
+10,6,Guthrie,   Health System,296357700,0,0,296357700,0,0,0,296357700
+11,7,The University of Pennsylvania,   University/Medical School/Post-Secondary Institution,109782120,0,0,109782120,0,0,0,109782120
+12,8,University of Pittsburgh Medical Center,   Health System,71801002,0,0,71801002,0,0,0,71801002
+13,9,Center for Community Resources,   Rural Behavioral Health Provider,74420975,0,0,74420975,0,0,0,74420975
+14,10,On Drugs Inc. Centre Helps,   Rural Behavioral Health Provider,10934154,0,0,10934154,0,0,0,10934154
+15,11,Chestnut Ridge Counseling Services Inc.,   Rural Behavioral Health Provider,2550000,0,0,2550000,0,0,0,2550000
+16,12,Keystone Rural Health Center,   Rural Community Health Center,2550000,0,0,2550000,0,0,0,2550000
+17,13,Lancaster County Commissioners,   Other Local Government,2751355,0,0,2751355,0,0,0,2751355
+18,14,Lehigh County Chief Executive Officer,   Other Local Government,3000000,0,0,3000000,0,0,0,3000000
+19,15,Lenape Valley Foundation,   Non-Rural Healthcare Provider,3000000,0,0,3000000,0,0,0,3000000
+20,16,Montgomery Co Emergency Services Inc DBA Montgomery Co MHMR Emergency,   Non-Rural Healthcare Provider,5890992,0,0,5890992,0,0,0,5890992
+21,17,Resources for Human Development Inc.,   Rural Behavioral Health Provider,10957078,0,0,10957078,0,0,0,10957078
+22,18,"Philadelphia City Treasurer, Dept of Behavioral Health & Intellectual Disabilities ",   Other Local Government,16141967,0,0,16141967,0,0,0,16141967
+23,19,Holy Spirit Medical Center ,   Health System,3941206,0,0,3941206,0,0,0,3941206
+24,20,UPMC Presbyterian Shadyside Western Psychiatric Inst & Clinic,   Health System,58762273,0,0,58762273,0,0,0,58762273
+25,21,Safe Harbor Behavioral Health of UPMC Hamot,   Health System,2550000,0,0,2550000,0,0,0,2550000
+26,22,Holcomb Associates Inc DBA Holcomb Behavioral Health,   Non-Rural Healthcare Provider,2550000,0,0,2550000,0,0,0,2550000
+27,23,PA Dept of General Services,   Other State Agency,200000000,0,0,200000000,0,0,0,200000000
+28,24,"LIFE Northwestern PA, LLC",   Other Rural Provider,196569267,0,0,196569267,0,0,0,196569267
+29,25,PA Dept of Aging,   Other State Agency,85013500,0,0,85013500,0,0,0,85013500
+30,26,Penn State College of Medicine,   University/Medical School/Post-Secondary Institution,109612600,0,0,109612600,0,0,0,109612600
+31,27,Patients R Waiting,   Community-Based Organization,52734000,0,0,52734000,0,0,0,52734000
+32,28,Hospital Association of Pennsylvania,   Other,6059500,0,0,6059500,0,0,0,6059500
+33,29,SEDA-COG,   Other,10000000,0,0,10000000,0,0,0,10000000
+34,30,NEPA Alliance ,   Other,10000000,0,0,10000000,0,0,0,10000000
+35,31,Northwest Commission ,   Other,10000000,0,0,10000000,0,0,0,10000000
+36,32,North Central Pennsylvania Regional Planning and Development Commission ,   Other,10000000,0,0,10000000,0,0,0,10000000
+37,33,Northern Tier Regional Planning & Development Commission,   Other,10000000,0,0,10000000,0,0,0,10000000
+38,34,Southwestern Pennsylvania Commission,   Other,10000000,0,0,10000000,0,0,0,10000000
+39,35,Southern Alleghenies Planning and Development Commission ,   Other,10000000,0,0,10000000,0,0,0,10000000
+40,36,Harrisburg Regional Chamber & CREDC ,   Other,10000000,0,0,10000000,0,0,0,10000000
+41,37,For People LLC,   Other Health IT Vendors or Health IT Consultant,103397880,0,0,103397880,0,0,0,103397880
+42,38,Armstrong County Memorial Hospital (ACMH),   Critical Access Hospital,98728400,0,0,98728400,0,0,0,98728400
+43,39,Barnes-Kasson County Hospital,   Critical Access Hospital,100000000,0,0,100000000,0,0,0,100000000
+44,40,Bucktail Medical Center,   Critical Access Hospital,7889500,0,0,7889500,0,0,0,7889500
+45,41,"Carbon Schuylkill Community Hospital dba St. Luke's Miner's Memorial Hospital, St. Luke's Hospital-Miners Campus",   Critical Access Hospital,90923100,0,0,90923100,0,0,0,90923100
+46,42,"Center for Behavioral Health-HA, LLC dba Farrell Comprehensive Treatment Center",   Rural Behavioral Health Provider,22087000,0,0,22087000,0,0,0,22087000
+47,43,"Center for Behavioral Health-PA, LLC dba Cranberry Township Comprehensive Treatment Center",   Rural Behavioral Health Provider,18516600,0,0,18516600,0,0,0,18516600
+48,44,Clarion Psychiatric Center,   Rural Behavioral Health Provider,99828700,0,0,99828700,0,0,0,99828700
+49,45,"Cornerstone Care, Inc. dba Cornerstone Care Greensboro Health Center",   Rural Community Health Center,95199800,0,0,95199800,0,0,0,95199800
+50,46,"Cornerstone Care, Inc. Mt Morris",   Rural Community Health Center,44968600,0,0,44968600,0,0,0,44968600
+51,47,"Cornerstone Care, Inc. Rogersville",   Rural Community Health Center,38484000,0,0,38484000,0,0,0,38484000
+52,48,Counselling Services of Southeastern Erie County dba Corry Counseling of LECOM Health,   Rural Behavioral Health Provider,54820000,0,0,54820000,0,0,0,54820000
+53,49,Darway Rehabilitation and Healthcare LLC dba Darway Rehabilitation and Healthcare,   Rural SNF/Long-Term Care Facility,100000000,0,0,100000000,0,0,0,100000000
+54,50,"Discovery House, LLC dba New Castle Comprehensive Treatment Center",   Rural Behavioral Health Provider,32194500,0,0,32194500,0,0,0,32194500
+55,51,"Discovery House-BC, LLC dba Duncansville Comprehensive Treatment Center",   Rural Behavioral Health Provider,41523200,0,0,41523200,0,0,0,41523200
+56,52,Epworth Rehabilitation and Healthcare LLC dba Cedarwood Rehabilitation & Healthcare Center,   Rural SNF/Long-Term Care Facility,100000000,0,0,100000000,0,0,0,100000000
+57,53,Fulton County Medical Center,   Critical Access Hospital,87289100,0,0,87289100,0,0,0,87289100
+58,54,Gaughn's Drug Store Inc,   Rural Pharmacy,50989500,0,0,50989500,0,0,0,50989500
+59,55,Geisinger Medical Center,   Critical Access Hospital,100000000,0,0,100000000,0,0,0,100000000
+60,56,"Jeffco Health Services, Inc.",   Health System,90729600,0,0,90729600,0,0,0,90729600
+61,57,LaFayette Manor Inc.,   Rural SNF/Long-Term Care Facility,99999500,0,0,99999500,0,0,0,99999500
+62,58,Lehigh Valley Hospital - Pocono,   Critical Access Hospital,99632800,0,0,99632800,0,0,0,99632800
+63,59,Mainstream Counseling,   Rural Behavioral Health Provider,45280000,0,0,45280000,0,0,0,45280000
+64,60,Meadow View Rehabilitation and Healthcare LLC dba Meadowview Rehabilitation and Healthcare Center,   Rural SNF/Long-Term Care Facility,100000000,0,0,100000000,0,0,0,100000000
+65,61,Meadville Medical Center dba Meadville Medical Center Health Services (MMCHS),   Critical Access Hospital,99790000,0,0,99790000,0,0,0,99790000
+66,62,"Punxsutawney Area Hospital, Inc.",   Critical Access Hospital,60572100,0,0,60572100,0,0,0,60572100
+67,63,Robert Packer Hospital,   Critical Access Hospital,100000000,0,0,100000000,0,0,0,100000000
+68,64,Somerset Care Inc dba Meadow View Nursing Center,   Rural SNF/Long-Term Care Facility,80353900,0,0,80353900,0,0,0,80353900
+69,65,St. Luke's Hospital - Carbon Campus,   Critical Access Hospital,99651900,0,0,99651900,0,0,0,99651900
+70,66,"St. Luke's Hospital of Bethlehem, Pennsylvania dba St. Luke's Hospital - Lehighton Campus, formerly Blue Mountain Hospital ",   Critical Access Hospital,100000000,0,0,100000000,0,0,0,100000000
+71,67,Wayne Memorial Community Health Centers,   Rural Community Health Center,99742300,0,0,99742300,0,0,0,99742300
+72,68,Weatherwood Rehabilitation and Healthcare LLC dba Forest Hills Rehabilitation & Healthcare Center,   Rural SNF/Long-Term Care Facility,100000000,0,0,100000000,0,0,0,100000000
+73,69,WellSpan Evangelical Community Hospital,   Critical Access Hospital,100000000,0,0,100000000,0,0,0,100000000
+74,70,Wellspan Waynesboro Hospital ,   Critical Access Hospital,88198900,0,0,88198900,0,0,0,88198900
+75,71,"Windber Hospital, Inc. dba Chan Soon-Shiong Medical Center at Windber ",   Critical Access Hospital,98510000,0,0,98510000,0,0,0,98510000
+76,72,WRC Pennsylvania Memorial Home,   Rural SNF/Long-Term Care Facility,82140900,0,0,82140900,0,0,0,82140900
+77,73,WVU Medicine - Uniontown Hospital,   Critical Access Hospital,67845600,0,0,67845600,0,0,0,67845600
+78,74,Wyoming County Healthcare Center II dba Wyoming County Healthcare Center,   Rural Community Health Center,87975000,0,0,87975000,0,0,0,87975000
+79,75,Board of Directors of the Rouse Estate dba Warren County Rouse Home,   Rural SNF/Long-Term Care Facility,37088600,0,0,37088600,0,0,0,37088600
+80,76,Clarion Hospital,   Critical Access Hospital,75110700,0,0,75110700,0,0,0,75110700
+81,77,CMSU Behavioral Health and Developmental Services,   Critical Access Hospital,16644300,0,0,16644300,0,0,0,16644300
+82,78,Corry Memorial Hospital dba LECOM Health Corry Memorial Hospital,   Critical Access Hospital,100000000,0,0,100000000,0,0,0,100000000
+83,79,DLP Conemaugh Memorial Medical Center LLC dba Conemaugh Memorial Medical Center,   Critical Access Hospital,99984500,0,0,99984500,0,0,0,99984500
+84,80,Geisinger Bloomsburg Hospital,   Critical Access Hospital,70000000,0,0,70000000,0,0,0,70000000
+85,81,Geisinger Jersey Shore Hospital,   Critical Access Hospital,100000000,0,0,100000000,0,0,0,100000000
+86,82,Geisinger Lewistown Hospital,   Critical Access Hospital,100000000,0,0,100000000,0,0,0,100000000
+87,83,GSL Hospital dba Geisinger St. Luke's Hospital,   Critical Access Hospital,94892700,0,0,94892700,0,0,0,94892700
+88,84,Lehigh Valley Hospital Schuylkill,   Critical Access Hospital,99742800,0,0,99742800,0,0,0,99742800
+89,85,"Nulton Diagnostic and Treatment Center, P.C dba NDTC",   Rural Behavioral Health Provider,49945000,0,0,49945000,0,0,0,49945000
+90,86,St. Luke's Hospital - Monroe Campus ,   Critical Access Hospital,82305000,0,0,82305000,0,0,0,82305000
+91,87,"Transitions Healthcare Allens Cove, LLC",   Rural Behavioral Health Provider,19852400,0,0,19852400,0,0,0,19852400
+92,88,Wellspan Chambersburg Hospital,   Critical Access Hospital,94015300,0,0,94015300,0,0,0,94015300
+93,89,VieCare Beaver LLC dba LIFE Lawrence County,   Other Rural Provider,12270400,0,0,12270400,0,0,0,12270400
+94,90,Birth Care and Family Health Services,   Rural Health Clinic,46741000,0,0,46741000,0,0,0,46741000
+95,91,Cameron County Ambulance Service,   Rural EMS Provider,8806872,0,0,8806872,0,0,0,8806872
+96,92,"Center for Behavioral Health-HA, LLC dba Lewistown Comprehensive Treatment Center",   Rural Behavioral Health Provider,4755100,0,0,4755100,0,0,0,4755100
+97,93,"Discovery House CU, LLC dba Clearfield Comprehensive Treatment Center",   Rural Behavioral Health Provider,4755054,0,0,4755054,0,0,0,4755054
+98,94,Habit Opco LLC dba Watsontown Comprehensive Treatment Center ,   Rural Behavioral Health Provider,4755054,0,0,4755054,0,0,0,4755054
+99,95,Human Services Center,   Rural Behavioral Health Provider,58845100,0,0,58845100,0,0,0,58845100
+100,96,"Hyndman Area Health Center, Inc.",   Rural Health Clinic,6357900,0,0,6357900,0,0,0,6357900
+101,97,"Quality Life Services - Mercer, LLC",   Rural SNF/Long-Term Care Facility,62050000,0,0,62050000,0,0,0,62050000
+102,98,The Guidance Center,   Rural Behavioral Health Provider,18393700,0,0,18393700,0,0,0,18393700
+103,99,The Lutheran Home at Kane Pennsylvania,   Rural SNF/Long-Term Care Facility,9295600,0,0,9295600,0,0,0,9295600
+104,100,"Transitions Healthcare Gettysburg, LLC",   Rural Behavioral Health Provider,7728600,0,0,7728600,0,0,0,7728600
+105,101,VieCare Armstrong LLC dba LIFE Armstrong County,   Other Rural Provider,12270400,0,0,12270400,0,0,0,12270400
+106,102,VieCare Butler LLC dba LIFE Butler County,   Other Rural Provider,12270400,0,0,12270400,0,0,0,12270400
+107,103,Wakefield Ambulance Association,   Rural EMS Provider,27090000,0,0,27090000,0,0,0,27090000

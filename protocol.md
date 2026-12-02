@@ -1,6 +1,6 @@
-# Feasibility protocol: acquiring public data for U.S. health-systems research
+# Public data acquisition feasibility protocol
 
-The current first-paper protocol for the Pennsylvania Rural Health Transformation study is [draft v0.6](research/pa-rht/protocol-v0.6.md). This file records the acquisition feasibility protocol.
+The active study uses the [Pennsylvania payment protocol](research/pa-rht/protocol.md). The methods below governed the earlier acquisition-software feasibility study. Its [November 30 checkpoint](research/checkpoints/2026-11-30/README.md) records what was executed and the resulting findings.
 
 **Status:** Feasibility work and routine implementation decisions are delegated to the research coordinator; major scientific claims and material design changes remain subject to Cole Lyons's review. Repository setup and publication of these feasibility materials were requested by the lead. Pilot attempts require documented technical qualification and packet lock. The main evaluation, scientific conclusions and independent human review are not approved or established by this delegation. Human lead: **Cole Lyons**. Independent qualified human reviewer: **not yet appointed**. Standards: [OSRI-0.1.0](https://github.com/Open-Source-Research-Initiative/osri/blob/8c39a0a36c0e962060659b1d51f666c367f9464a/governance/contribution-standards.md). The [admission record](governance/admission.md) and [six-point disposition](governance/setup-review.md) document the historical scope and requested revisions. Their earlier mandatory second-human review requirements are superseded prospectively by the final PI workflow below.
 

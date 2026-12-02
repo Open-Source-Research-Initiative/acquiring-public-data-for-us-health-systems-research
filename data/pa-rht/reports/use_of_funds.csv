@@ -1,0 +1,138 @@
+workbook_row,obligation_id,obligation_cents,disbursed_cents,first_tier_entity,work_label,initiative_number,use_of_funds_category,administrative_costs_cents,capital_expenditures_cents,provider_payments_cents,emr_replacement_cents,rural_tech_catalyst_cents,no_limitation_confirmation
+4,PA1,58523676,38967809,PA Dept of Human Services,"DHS program staffing, benefits, supplies and travel",All,N/A (Program Administration Expense),58523676,,,,,
+5,PA2,487285233,0,Indiana University of Pennsylvania,Osteopathic medical school administration,6,N/A (Program Administration Expense),487285233,,,,,
+6,PA3,100000000,0,Indiana University of Pennsylvania,Osteopathic medical school building retrofit,6,Capital Expenditures and Infrastructure,,100000000,,,,
+7,PA4,2436634600,0,Indiana University of Pennsylvania,Osteopathic medical student financial awards,6,Workforce,,,,,,No limitation applicable
+8,PA5,30524200,0,PA Dept of Health,Department of Health program administration,All,N/A (Program Administration Expense),30524200,,,,,
+9,PA6,1312843000,0,PA Dept of Health,Equipment for rural ambulance crews,4,Appropriate Care Availability,,,,,,No limitation applicable
+10,PA7,274854000,0,PA Dept of Health,Long-term care Quality Investment Program,3,IT Advances,,,,,,No limitation applicable
+11,PA8,213420800,0,PA Dept of Health,Home follow-up visits by paramedics after hospitalization,3,Appropriate Care Availability,,,,,,No limitation applicable
+12,PA9,149493200,0,PA Dept of Health,Peripartum depression screening and patient support,1,Prevention and Chronic Disease,,,,,,No limitation applicable
+13,PA10,17993300,0,PA Dept of Health,Expansion of perinatal TiPS consultation and referral services,1,Prevention and Chronic Disease,,,,,,No limitation applicable
+14,PA11,49299850,0,University of Pittsburgh,University program administration,All,N/A (Program Administration Expense),49299850,,,,,
+15,PA12,515000000,0,University of Pittsburgh,Facility retrofits for regional dental training,6,Capital Expenditures and Infrastructure,,515000000,,,,
+16,PA13,412804201,0,University of Pittsburgh,Regional dental training center operations,6,Workforce,,,,,,No limitation applicable
+17,PA14,134120250,0,University of Pittsburgh,Integration of rural behavioral health services,2,Behavioral Health,,,,,,No limitation applicable
+18,PA15,57600400,0,University of Pittsburgh,Evaluation of the state transformation program,All,N/A (Program Administration Expense),57600400,,,,,
+19,PA16,326588300,0,Temple University Kornberg School of Dentistry (TUKSOD),Tamaqua dental education and patient care,6,Workforce,,,,,,No limitation applicable
+20,PA17,38655362,0,Guthrie,Guthrie Pulse Center pilot administration,5,N/A (Program Administration Expense),38655362,,,,,
+21,PA18,257702338,0,Guthrie,Guthrie Pulse Center pilot operations,5,Training and Technical Assistance,,,,,,No limitation applicable
+22,PA19,109782120,0,The University of Pennsylvania,Statewide bridge clinic operations for substance use treatment,2,Behavioral Health,,,,,,No limitation applicable
+23,PA20,71801002,0,University of Pittsburgh Medical Center,Statewide bridge clinic operations for substance use treatment,2,Behavioral Health,,,,,,No limitation applicable
+24,PA21,74420975,0,Center for Community Resources,Rural 988 crisis line operations,2,Behavioral Health,,,,,,No limitation applicable
+25,PA22,10934154,0,On Drugs Inc. Centre Helps,Rural 988 crisis line operations,2,Behavioral Health,,,,,,No limitation applicable
+26,PA23,2550000,0,Chestnut Ridge Counseling Services Inc.,Rural 988 crisis line operations,2,Behavioral Health,,,,,,No limitation applicable
+27,PA24,2550000,0,Keystone Rural Health Center,Rural 988 crisis line operations,2,Behavioral Health,,,,,,No limitation applicable
+28,PA25,2751355,0,Lancaster County Commissioners,Rural 988 crisis line operations,2,Behavioral Health,,,,,,No limitation applicable
+29,PA26,3000000,0,Lehigh County Chief Executive Officer,Rural 988 crisis line operations,2,Behavioral Health,,,,,,No limitation applicable
+30,PA27,3000000,0,Lenape Valley Foundation,Rural 988 crisis line operations,2,Behavioral Health,,,,,,No limitation applicable
+31,PA28,5890992,0,Montgomery Co Emergency Services Inc DBA Montgomery Co MHMR Emergency,Rural 988 crisis line operations,2,Behavioral Health,,,,,,No limitation applicable
+32,PA29,10957078,0,Resources for Human Development Inc.,Rural 988 crisis line operations,2,Behavioral Health,,,,,,No limitation applicable
+33,PA30,16141967,0,"Philadelphia City Treasurer, Dept of Behavioral Health & Intellectual Disabilities ",Rural 988 crisis line operations,2,Behavioral Health,,,,,,No limitation applicable
+34,PA31,3941206,0,Holy Spirit Medical Center ,Rural 988 crisis line operations,2,Behavioral Health,,,,,,No limitation applicable
+35,PA32,58762273,0,UPMC Presbyterian Shadyside Western Psychiatric Inst & Clinic,Rural 988 crisis line operations,2,Behavioral Health,,,,,,No limitation applicable
+36,PA33,2550000,0,Safe Harbor Behavioral Health of UPMC Hamot,Rural 988 crisis line operations,2,Behavioral Health,,,,,,No limitation applicable
+37,PA34,2550000,0,Holcomb Associates Inc DBA Holcomb Behavioral Health,Rural 988 crisis line operations,2,Behavioral Health,,,,,,No limitation applicable
+38,PA35,200000000,0,PA Dept of General Services,Rural outreach for the 988 crisis line,2,Behavioral Health,,,,,,No limitation applicable
+39,PA36,23000000,0,"LIFE Northwestern PA, LLC",Facility alterations for rural LIFE/PACE expansion,3,Capital Expenditures and Infrastructure,,23000000,,,,
+40,PA37,173569267,0,"LIFE Northwestern PA, LLC",Behavioral care integration in rural LIFE/PACE services,3,Behavioral Health,,,,,,No limitation applicable
+41,PA38,85013500,0,PA Dept of Aging,Redesign of the aging and disability resource center,3,Consumer Tech Solutions,,,,,,No limitation applicable
+42,PA39,109612600,0,Penn State College of Medicine,"IT systems for PC Medic training, field and telehealth workflows",3,Training and Technical Assistance,,,,,,No limitation applicable
+43,PA40,52734000,0,Patients R Waiting,Doula apprenticeship training,1,Appropriate Care Availability,,,,,,No limitation applicable
+44,PA41,6059500,0,Hospital Association of Pennsylvania,Virtual health career exploration for students,6,Workforce,,,,,,No limitation applicable
+45,PA42,10000000,0,SEDA-COG,Central region Rural Care Collaborative administration,All,Fostering Collaboration,,,,,,No limitation applicable
+46,PA43,10000000,0,NEPA Alliance ,Northeast region Rural Care Collaborative administration,All,Fostering Collaboration,,,,,,No limitation applicable
+47,PA44,10000000,0,Northwest Commission ,Northwest region Rural Care Collaborative administration,All,Fostering Collaboration,,,,,,No limitation applicable
+48,PA45,10000000,0,North Central Pennsylvania Regional Planning and Development Commission ,North Central region Rural Care Collaborative administration,All,Fostering Collaboration,,,,,,No limitation applicable
+49,PA46,10000000,0,Northern Tier Regional Planning & Development Commission,Northern Tier Rural Care Collaborative administration,All,Fostering Collaboration,,,,,,No limitation applicable
+50,PA47,10000000,0,Southwestern Pennsylvania Commission,Southwest region Rural Care Collaborative administration,All,Fostering Collaboration,,,,,,No limitation applicable
+51,PA48,10000000,0,Southern Alleghenies Planning and Development Commission ,Southern Alleghenies Rural Care Collaborative administration,All,Fostering Collaboration,,,,,,No limitation applicable
+52,PA49,10000000,0,Harrisburg Regional Chamber & CREDC ,South Central region Rural Care Collaborative administration,All,Fostering Collaboration,,,,,,No limitation applicable
+53,PA50,103397880,0,For People LLC,Review of rural health information systems and data flows,5,IT Advances,,,,,,No limitation applicable
+54,PA51,31809600,0,Armstrong County Memorial Hospital (ACMH),"Mammography, breast ultrasound and medical vacuum equipment",5,Capital Expenditures and Infrastructure,,31809600,,,,
+55,PA52,66918800,0,Armstrong County Memorial Hospital (ACMH),"Mammography, breast ultrasound and medical vacuum equipment",5,Appropriate Care Availability,,,,,,No limitation applicable
+56,PA53,100000000,0,Barnes-Kasson County Hospital,Operating room ventilation replacement,5,Capital Expenditures and Infrastructure,,100000000,,,,
+57,PA54,35000000,0,"Carbon Schuylkill Community Hospital dba St. Luke's Miner's Memorial Hospital, St. Luke's Hospital-Miners Campus",Replacement fluoroscopy equipment,5,Capital Expenditures and Infrastructure,,35000000,,,,
+58,PA55,55923100,0,"Carbon Schuylkill Community Hospital dba St. Luke's Miner's Memorial Hospital, St. Luke's Hospital-Miners Campus",Replacement fluoroscopy equipment,5,Appropriate Care Availability,,,,,,No limitation applicable
+59,PA56,17331900,0,"Center for Behavioral Health-HA, LLC dba Farrell Comprehensive Treatment Center","Farrell treatment center van, flooring and painting",5,Capital Expenditures and Infrastructure,,17331900,,,,
+60,PA57,4755100,0,"Center for Behavioral Health-HA, LLC dba Farrell Comprehensive Treatment Center","Farrell treatment center van, flooring and painting",5,Behavioral Health,,,,,,No limitation applicable
+61,PA58,13761500,0,"Center for Behavioral Health-PA, LLC dba Cranberry Township Comprehensive Treatment Center",Cranberry Township treatment center van and security cameras,5,Capital Expenditures and Infrastructure,,13761500,,,,
+62,PA59,4755100,0,"Center for Behavioral Health-PA, LLC dba Cranberry Township Comprehensive Treatment Center",Cranberry Township treatment center van and security cameras,5,Behavioral Health,,,,,,No limitation applicable
+63,PA60,72353100,0,"Cornerstone Care, Inc. dba Cornerstone Care Greensboro Health Center",Greensboro health center dental operatory and floor plan,5,Capital Expenditures and Infrastructure,,72353100,,,,
+64,PA61,22846700,0,"Cornerstone Care, Inc. dba Cornerstone Care Greensboro Health Center",Greensboro health center dental operatory and floor plan,5,Appropriate Care Availability,,,,,,No limitation applicable
+65,PA62,24137400,0,"Cornerstone Care, Inc. Mt Morris",Mount Morris pharmacy dispensing and vending equipment,5,Capital Expenditures and Infrastructure,,24137400,,,,
+66,PA63,20831200,0,"Cornerstone Care, Inc. Mt Morris",Mount Morris pharmacy dispensing and vending equipment,5,Appropriate Care Availability,,,,,,No limitation applicable
+67,PA64,24875000,0,"Cornerstone Care, Inc. Rogersville","Rogersville health center building, access and equipment upgrades",5,Capital Expenditures and Infrastructure,,24875000,,,,
+68,PA65,13609000,0,"Cornerstone Care, Inc. Rogersville","Rogersville health center building, access and equipment upgrades",5,Appropriate Care Availability,,,,,,No limitation applicable
+69,PA66,42200000,0,Counselling Services of Southeastern Erie County dba Corry Counseling of LECOM Health,"Corry counseling facilities, video calls and clinical documentation",5,Capital Expenditures and Infrastructure,,42200000,,,,
+70,PA67,12620000,0,Counselling Services of Southeastern Erie County dba Corry Counseling of LECOM Health,"Corry counseling facilities, video calls and clinical documentation",5,IT Advances,,,,,,No limitation applicable
+71,PA68,27439400,0,"Discovery House, LLC dba New Castle Comprehensive Treatment Center",New Castle treatment center van and facility improvements,5,Capital Expenditures and Infrastructure,,27439400,,,,
+72,PA69,4755100,0,"Discovery House, LLC dba New Castle Comprehensive Treatment Center",New Castle treatment center van and facility improvements,5,Behavioral Health,,,,,,No limitation applicable
+73,PA70,36768100,0,"Discovery House-BC, LLC dba Duncansville Comprehensive Treatment Center",Duncansville treatment center van and interior renovation,5,Capital Expenditures and Infrastructure,,36768100,,,,
+74,PA71,4755100,0,"Discovery House-BC, LLC dba Duncansville Comprehensive Treatment Center",Duncansville treatment center van and interior renovation,5,Behavioral Health,,,,,,No limitation applicable
+75,PA72,26900000,0,Gaughn's Drug Store Inc,"Pharmacy renovation, telehealth and prescription packaging",5,Capital Expenditures and Infrastructure,,26900000,,,,
+76,PA73,24089500,0,Gaughn's Drug Store Inc,"Pharmacy renovation, telehealth and prescription packaging",5,Appropriate Care Availability,,,,,,No limitation applicable
+77,PA74,51659300,0,LaFayette Manor Inc.,"Parking, concrete and boiler upgrades at LaFayette Manor",5,Capital Expenditures and Infrastructure,,51659300,,,,
+78,PA75,48340200,0,LaFayette Manor Inc.,"Parking, concrete and boiler upgrades at LaFayette Manor",5,Appropriate Care Availability,,,,,,No limitation applicable
+79,PA76,10766400,0,Lehigh Valley Hospital - Pocono,Pocono behavioral unit and clinical imaging and telehealth equipment,5,Capital Expenditures and Infrastructure,,10766400,,,,
+80,PA77,88866400,0,Lehigh Valley Hospital - Pocono,Pocono behavioral unit and clinical imaging and telehealth equipment,5,Appropriate Care Availability,,,,,,No limitation applicable
+81,PA78,32503100,0,"Punxsutawney Area Hospital, Inc.",Hospital sewer repair and network paging system,5,Capital Expenditures and Infrastructure,,32503100,,,,
+82,PA79,28069000,0,"Punxsutawney Area Hospital, Inc.",Hospital sewer repair and network paging system,5,IT Advances,,,,,,No limitation applicable
+83,PA80,55307800,0,Somerset Care Inc dba Meadow View Nursing Center,"Nursing facility lighting, floors, laundry, security and vehicles",5,Capital Expenditures and Infrastructure,,55307800,,,,
+84,PA81,25046100,0,Somerset Care Inc dba Meadow View Nursing Center,"Nursing facility lighting, floors, laundry, security and vehicles",5,Appropriate Care Availability,,,,,,No limitation applicable
+85,PA82,19000000,0,St. Luke's Hospital - Carbon Campus,Carbon Campus surgical equipment and sterile storage,5,Capital Expenditures and Infrastructure,,19000000,,,,
+86,PA83,80651900,0,St. Luke's Hospital - Carbon Campus,Carbon Campus surgical equipment and sterile storage,5,Appropriate Care Availability,,,,,,No limitation applicable
+87,PA84,24754700,0,Wayne Memorial Community Health Centers,Pike and Wayne County clinic renovations and digital technology,5,Capital Expenditures and Infrastructure,,24754700,,,,
+88,PA85,74987600,0,Wayne Memorial Community Health Centers,Pike and Wayne County clinic renovations and digital technology,5,IT Advances,,,,,,No limitation applicable
+89,PA86,12938400,0,Wellspan Waynesboro Hospital ,Shared wound and infusion clinic space and replacement imaging equipment,5,Capital Expenditures and Infrastructure,,12938400,,,,
+90,PA87,75260500,0,Wellspan Waynesboro Hospital ,Shared wound and infusion clinic space and replacement imaging equipment,5,Appropriate Care Availability,,,,,,No limitation applicable
+91,PA88,75251600,0,WRC Pennsylvania Memorial Home,"Care home roof, flooring, cooling and communications systems",5,Capital Expenditures and Infrastructure,,75251600,,,,
+92,PA89,6889300,0,WRC Pennsylvania Memorial Home,"Care home roof, flooring, cooling and communications systems",5,IT Advances,,,,,,No limitation applicable
+93,PA90,7889500,0,Bucktail Medical Center,Mini-split cooling at Bucktail Medical Center,5,Capital Expenditures and Infrastructure,,7889500,,,,
+94,PA91,99828700,0,Clarion Psychiatric Center,Behavioral health patient bathrooms and other facility upgrades,5,Capital Expenditures and Infrastructure,,99828700,,,,
+95,PA92,100000000,0,Darway Rehabilitation and Healthcare LLC dba Darway Rehabilitation and Healthcare,"Darway resident, therapy and common-area renovations",5,Capital Expenditures and Infrastructure,,100000000,,,,
+96,PA93,100000000,0,Epworth Rehabilitation and Healthcare LLC dba Cedarwood Rehabilitation & Healthcare Center,Epworth resident care area renovations,5,Capital Expenditures and Infrastructure,,100000000,,,,
+97,PA94,87289100,0,Fulton County Medical Center,Medical center heating and cooling replacement,5,Capital Expenditures and Infrastructure,,87289100,,,,
+98,PA95,100000000,0,Geisinger Medical Center,Pharmacy compounding suite and related upgrades,5,Capital Expenditures and Infrastructure,,100000000,,,,
+99,PA96,90729600,0,"Jeffco Health Services, Inc.","Air handling, refrigeration, elevator and chiller replacements",5,Capital Expenditures and Infrastructure,,90729600,,,,
+100,PA97,45280000,0,Mainstream Counseling,Accessible entrance route for behavioral health treatment,5,Capital Expenditures and Infrastructure,,45280000,,,,
+101,PA98,100000000,0,Meadow View Rehabilitation and Healthcare LLC dba Meadowview Rehabilitation and Healthcare Center,Meadow View resident care area renovations,5,Capital Expenditures and Infrastructure,,100000000,,,,
+102,PA99,99790000,0,Meadville Medical Center dba Meadville Medical Center Health Services (MMCHS),Rooftop air handling unit and supporting systems,5,Capital Expenditures and Infrastructure,,99790000,,,,
+103,PA100,100000000,0,Robert Packer Hospital,Hospital cogeneration engine upgrade,5,Capital Expenditures and Infrastructure,,100000000,,,,
+104,PA101,100000000,0,"St. Luke's Hospital of Bethlehem, Pennsylvania dba St. Luke's Hospital - Lehighton Campus, formerly Blue Mountain Hospital ",Lehighton hospital roof replacement,5,Capital Expenditures and Infrastructure,,100000000,,,,
+105,PA102,100000000,0,Weatherwood Rehabilitation and Healthcare LLC dba Forest Hills Rehabilitation & Healthcare Center,Weatherwood resident care area renovations,5,Capital Expenditures and Infrastructure,,100000000,,,,
+106,PA103,100000000,0,WellSpan Evangelical Community Hospital,Ten electrical transfer switches for backup generation,5,Capital Expenditures and Infrastructure,,100000000,,,,
+107,PA104,98510000,0,"Windber Hospital, Inc. dba Chan Soon-Shiong Medical Center at Windber ",Hospital elevator repairs and modernization,5,Capital Expenditures and Infrastructure,,98510000,,,,
+108,PA105,67845600,0,WVU Medicine - Uniontown Hospital,Uniontown hospital roof replacement,5,Capital Expenditures and Infrastructure,,67845600,,,,
+109,PA106,87975000,0,Wyoming County Healthcare Center II dba Wyoming County Healthcare Center,Wyoming County healthcare center electrical upgrades,5,Capital Expenditures and Infrastructure,,87975000,,,,
+110,PA107,37088600,0,Board of Directors of the Rouse Estate dba Warren County Rouse Home,Low-profile beds for skilled nursing residents,5,Appropriate Care Availability,,,,,,No limitation applicable
+111,PA108,75110700,0,Clarion Hospital,Clarion hospital CT scanner replacement,5,Appropriate Care Availability,,,,,,No limitation applicable
+112,PA109,16644300,0,CMSU Behavioral Health and Developmental Services,Replacement IT equipment for field staff,5,Appropriate Care Availability,,,,,,No limitation applicable
+113,PA110,100000000,0,Corry Memorial Hospital dba LECOM Health Corry Memorial Hospital,Radiology and intensive care equipment upgrades,5,Appropriate Care Availability,,,,,,No limitation applicable
+114,PA111,99984500,0,DLP Conemaugh Memorial Medical Center LLC dba Conemaugh Memorial Medical Center,Hospital and rural clinic telecommunications replacement,5,IT Advances,,,,,,No limitation applicable
+115,PA112,70000000,0,Geisinger Bloomsburg Hospital,Bloomsburg hospital X-ray replacement,5,Appropriate Care Availability,,,,,,No limitation applicable
+116,PA113,100000000,0,Geisinger Jersey Shore Hospital,Portable CT imaging at Jersey Shore hospital,5,Appropriate Care Availability,,,,,,No limitation applicable
+117,PA114,100000000,0,Geisinger Lewistown Hospital,CT imaging installation at Lewistown hospital,5,Appropriate Care Availability,,,,,,No limitation applicable
+118,PA115,94892700,0,GSL Hospital dba Geisinger St. Luke's Hospital,Equipment for a fourth operating room at Geisinger St. Luke's,5,Appropriate Care Availability,,,,,,No limitation applicable
+119,PA116,99742800,0,Lehigh Valley Hospital Schuylkill,"Ultrasound, telehealth, retinal screening and inpatient equipment",5,Appropriate Care Availability,,,,,,No limitation applicable
+120,PA117,49945000,0,"Nulton Diagnostic and Treatment Center, P.C dba NDTC",Digital platform for rapid psychiatric and community treatment,5,IT Advances,,,,,,No limitation applicable
+121,PA118,82305000,0,St. Luke's Hospital - Monroe Campus ,Equipment for a sixth operating room at Monroe Campus,5,Appropriate Care Availability,,,,,,No limitation applicable
+122,PA119,19852400,0,"Transitions Healthcare Allens Cove, LLC",VoIP telephone installation for the nursing facility,5,IT Advances,,,,,,No limitation applicable
+123,PA120,94015300,0,Wellspan Chambersburg Hospital,Neurosurgical navigation and 3D imaging equipment,5,Appropriate Care Availability,,,,,,No limitation applicable
+124,PA121,12270400,0,VieCare Beaver LLC dba LIFE Lawrence County,Lawrence County LIFE transportation bus,4,Appropriate Care Availability,,,,,,No limitation applicable
+125,PA122,9000000,0,Birth Care and Family Health Services,"Prenatal imaging, diagnostics, home monitoring and IV infusion",1,Capital Expenditures and Infrastructure,,9000000,,,,
+126,PA123,37741000,0,Birth Care and Family Health Services,"Prenatal imaging, diagnostics, home monitoring and IV infusion",1,Consumer Tech Solutions,,,,,,No limitation applicable
+127,PA124,8806872,0,Cameron County Ambulance Service,Ambulance service training and conference space expansion,4,Capital Expenditures and Infrastructure,,8806872,,,,
+128,PA125,4755100,0,"Center for Behavioral Health-HA, LLC dba Lewistown Comprehensive Treatment Center",Lewistown treatment center passenger van,4,Appropriate Care Availability,,,,,,No limitation applicable
+129,PA126,4755054,0,"Discovery House CU, LLC dba Clearfield Comprehensive Treatment Center",Clearfield treatment center passenger van,4,Appropriate Care Availability,,,,,,No limitation applicable
+130,PA127,4755054,0,Habit Opco LLC dba Watsontown Comprehensive Treatment Center ,Watsontown treatment center passenger van,4,Appropriate Care Availability,,,,,,No limitation applicable
+131,PA128,36532400,0,Human Services Center,"Generator, brain stimulation equipment, flooring and computers",2,Capital Expenditures and Infrastructure,,36532400,,,,
+132,PA129,22312700,0,Human Services Center,"Generator, brain stimulation equipment, flooring and computers",2,Appropriate Care Availability,,,,,,No limitation applicable
+133,PA130,6357900,0,"Hyndman Area Health Center, Inc.",Wheelchair-accessible patient transportation van,4,Appropriate Care Availability,,,,,,No limitation applicable
+134,PA131,62050000,0,"Quality Life Services - Mercer, LLC",Fire sprinkler expansion into assisted living,3,Capital Expenditures and Infrastructure,,62050000,,,,
+135,PA132,18393700,0,The Guidance Center,Four vehicles for patient transportation,4,Appropriate Care Availability,,,,,,No limitation applicable
+136,PA133,9295600,0,The Lutheran Home at Kane Pennsylvania,Nurse aide training facility,3,Appropriate Care Availability,,,,,,No limitation applicable
+137,PA134,7728600,0,"Transitions Healthcare Gettysburg, LLC",Nonemergency transport van with a stretcher chair,4,Appropriate Care Availability,,,,,,No limitation applicable
+138,PA135,12270400,0,VieCare Armstrong LLC dba LIFE Armstrong County,Armstrong County LIFE transportation bus,4,Appropriate Care Availability,,,,,,No limitation applicable
+139,PA136,12270400,0,VieCare Butler LLC dba LIFE Butler County,Butler County LIFE transportation bus,4,Appropriate Care Availability,,,,,,No limitation applicable
+140,PA137,27090000,0,Wakefield Ambulance Association,Ambulance purchase,4,Appropriate Care Availability,,,,,,No limitation applicable

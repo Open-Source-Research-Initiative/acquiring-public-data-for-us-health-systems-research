@@ -1,0 +1,25 @@
+{
+  "source_id": "PA-DHS-REGISTER-20261202",
+  "publisher": "Pennsylvania Department of Human Services",
+  "source_url": "https://www.pa.gov/agencies/dhs/programs-services/healthcare/rural-health/rural-health-eligible-projects",
+  "final_url": "https://www.pa.gov/agencies/dhs/programs-services/healthcare/rural-health/rural-health-eligible-projects",
+  "http_status": 200,
+  "retrieved_utc": "2026-12-02T21:25:43+00:00",
+  "last_modified": "Wed, 02 Dec 2026 13:21:50 GMT",
+  "etag": "\"a9252-661a6869a6da5\"",
+  "bytes": 692818,
+  "sha256": "d1fe84ef57f1669830d7783e2d61853fc46ecc05d4154c8c2996f62daa7eb133",
+  "raw_file": "pa_rht_projects.html",
+  "prior_freeze": {
+    "bytes": 692818,
+    "content_type": "text/html;charset=utf-8",
+    "etag": "\"a9252-661220bedd661\"",
+    "http_status": 200,
+    "last_modified": "Wed, 25 Nov 2026 23:18:37 GMT",
+    "name": "pa_rht_projects.html",
+    "requested_url": "https://www.pa.gov/agencies/dhs/programs-services/healthcare/rural-health/rural-health-eligible-projects",
+    "retrieved_at_utc": "2026-11-25T23:25:50+00:00",
+    "returned_url": "https://www.pa.gov/agencies/dhs/programs-services/healthcare/rural-health/rural-health-eligible-projects",
+    "sha256": "d1fe84ef57f1669830d7783e2d61853fc46ecc05d4154c8c2996f62daa7eb133"
+  }
+}

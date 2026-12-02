@@ -1,0 +1,26 @@
+snapshot_month,snapshot_date,agency,fund_symbol,appropriation_year,account_title,appropriation_cents,estimated_augmentation_cents,actual_augmentation_revenue_cents,lapses_cents,commitments_cents,expenditure_cents,available_cents,source_id,pdf_page
+2026-06,2026-06-30,Human Services,71180,2025,Rural Health Transformation Program RA-Admin,1000000000,,,,,,1000000000,2026-06-30-general-fund-status.pdf,225
+2026-06,2026-06-30,Human Services,71175,2025,Rural Health Transformation,18400000000,,,,,,18400000000,2026-06-30-general-fund-status.pdf,231
+2026-07,,Human Services,71180,2026,Rural Health Transformation Program RA-Admin,1000000000,,,,,,1000000000,2026-07-30-general-fund-status.pdf,206
+2026-07,,Human Services,71175,2026,Rural Health Transformation,20000000000,,,,161258280,,19838741720,2026-07-30-general-fund-status.pdf,212
+2026-07,,Health,80940,2026,Rural Health Transformation Program Restricted Account,4031700000,,,,,,4031700000,2026-07-30-general-fund-status.pdf,220
+2026-07,,Human Services,71180,2025,Rural Health Transformation Program RA-Admin,1000000000,,,,,,1000000000,2026-07-30-general-fund-status.pdf,271
+2026-07,,Human Services,71175,2025,Rural Health Transformation,18400000000,,,,,,18400000000,2026-07-30-general-fund-status.pdf,281
+2026-08,2026-08-31,Human Services,71180,2026,Rural Health Transformation Program RA-Admin,1000000000,,,,,,1000000000,2026-08-31-general-fund-status.pdf,209
+2026-08,2026-08-31,Human Services,71175,2026,Rural Health Transformation,20000000000,,,,101897880,3969135380,15928966740,2026-08-31-general-fund-status.pdf,214
+2026-08,2026-08-31,Aging,80941,2026,Rural Health Transformation Program Restricted Account,230700000,,,,,,230700000,2026-08-31-general-fund-status.pdf,217
+2026-08,2026-08-31,Health,80940,2026,Rural Health Transformation Program Restricted Account,4031700000,,,,,,4031700000,2026-08-31-general-fund-status.pdf,222
+2026-08,2026-08-31,Human Services,71180,2025,Rural Health Transformation Program RA-Admin,1000000000,,,,,,1000000000,2026-08-31-general-fund-status.pdf,274
+2026-08,2026-08-31,Human Services,71175,2025,Rural Health Transformation,18400000000,,,,106448831,2892569,18290658600,2026-08-31-general-fund-status.pdf,284
+2026-09,2026-09-30,Human Services,71180,2026,Rural Health Transformation Program RA-Admin,1000000000,,2963000,,,2995452,997004548,2026-09-30-general-fund-status.pdf,209
+2026-09,2026-09-30,Human Services,71175,2026,Rural Health Transformation,20000000000,,-3414411987,,120065380,41523154,19838411466,2026-09-30-general-fund-status.pdf,214
+2026-09,2026-09-30,Aging,80941,2026,Rural Health Transformation Program Restricted Account,230700000,,,,,,230700000,2026-09-30-general-fund-status.pdf,217
+2026-09,2026-09-30,Health,80940,2026,Rural Health Transformation Program Restricted Account,4031700000,,,,175000,,4031525000,2026-09-30-general-fund-status.pdf,223
+2026-09,2026-09-30,Human Services,71180,2025,Rural Health Transformation Program RA-Admin,1000000000,,,,,,1000000000,2026-09-30-general-fund-status.pdf,276
+2026-09,2026-09-30,Human Services,71175,2025,Rural Health Transformation,18400000000,,3417304556,,99730815,4087918183,14212351002,2026-09-30-general-fund-status.pdf,286
+2026-10,2026-10-31,Human Services,71180,2026,Rural Health Transformation Program RA-Admin,1000000000,,26708815,,,32895751,967104249,2026-10-31-general-fund-status.pdf,209
+2026-10,2026-10-31,Human Services,71175,2026,Rural Health Transformation,20000000000,,-1396236216,,120277880,3039142,19876682978,2026-10-31-general-fund-status.pdf,214
+2026-10,2026-10-31,Aging,80941,2026,Rural Health Transformation Program Restricted Account,230700000,,,,,,230700000,2026-10-31-general-fund-status.pdf,217
+2026-10,2026-10-31,Health,80940,2026,Rural Health Transformation Program Restricted Account,4031700000,,,,175000,,4031525000,2026-10-31-general-fund-status.pdf,223
+2026-10,2026-10-31,Human Services,71180,2025,Rural Health Transformation Program RA-Admin,1000000000,,15905766,,,15905766,984094234,2026-10-31-general-fund-status.pdf,277
+2026-10,2026-10-31,Human Services,71175,2025,Rural Health Transformation,18400000000,,3743914083,,5238500583,6294190119,6867309298,2026-10-31-general-fund-status.pdf,288
