@@ -1,5 +1,9 @@
 # Research delegation and review boundaries
 
+## Public access on December 3, 2026
+
+Cole Lyons clarified that a record available only by request falls outside the public evidence used to verify payments. An openly posted copy can enter a later observation if it meets that observation’s evidence cutoff. The financial timing of the payment follows the dated evidence. [Current protocol](../research/pa-rht/protocol.md#observation-dates-and-sources)
+
 ## Pennsylvania study on December 2, 2026
 
 Cole Lyons directed the study to ask how many Pennsylvania Rural Health Transformation projects announced in the last five years have public evidence that the Commonwealth or an authorized intermediary paid for the named work. The study will describe the work that can be identified, the missing evidence, and the dollars that can be reconciled at the same reporting level. The [current protocol](../research/pa-rht/protocol.md) supersedes the December 1 draft as the study entry point.
