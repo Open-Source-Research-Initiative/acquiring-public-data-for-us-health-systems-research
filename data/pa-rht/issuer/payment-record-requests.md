@@ -1,6 +1,6 @@
 # Draft requests for Pennsylvania RHTP payment records
 
-Prepared for the project lead's review on December 2, 2026. Each draft seeks existing records. The public [PennWATCH extract](pennwatch-category-payees.csv) gives the 46 payment locators, displayed payees, dates, appropriation years and amounts. Use that extract as the schedule for the second request. The [project review](payment-review.md) explains which evidence is missing.
+Prepared for the project lead's review on December 2, 2026. Each draft seeks existing records. The public [PennWATCH extract](pennwatch-category-payees.csv) gives the 46 payment locators, displayed payees, dates, appropriation years and amounts. Use that extract as the schedule for the second request. The [project review](payment-review.md) explains which evidence is missing. The study can use request-only responses to check the findings. Public verification requires a copy anyone can access without filing a request. For every draft, an existing open link to the responsive record is sufficient. [Public access rule](../../../research/pa-rht/protocol.md#observation-dates-and-sources)
 
 ## 1. Meadville Medical Center · Department of Human Services
 

@@ -16,11 +16,12 @@ Complete one form per project and observation. Use the project key, financial cu
 | Payer, payee or recipient, funded work, transfer stage and project link | | |
 | Transfer identifier, issue date or paid-by interval, amount and display precision | | |
 | Source IDs and exact page, row or query supporting the decision | | |
+| Public access route and first qualifying capture by the evidence cutoff | | |
 | Affirmative stage-specific zero, coverage through-date and scope | | |
 | Return, void, correction, replacement, conflict or unallocated positive share | | |
 | Missing documentary link, access failure, next resolving record | | |
 
-Record the amount as unknown when only a positive share is documented. Link canonical transfer and allocation records before summing money. A dated receipt may establish payment while the issue date remains unknown. Separate project-level payment from evidence for each work component, delivery and acceptance. Mark an unassessable source period separately from the decision. Attribute republications to their original source. For each changed decision, identify the additional document, its first public capture and the financial period it covers. [Data guide](../../data/pa-rht/README.md)
+Record the amount as unknown when only a positive share is documented. Link canonical transfer and allocation records before summing money. A dated receipt may establish payment while the issue date remains unknown. Separate project-level payment from evidence for each work component, delivery and acceptance. Mark an unassessable source period separately from the decision. Attribute republications to their original source. Log request-only access as a public evidence gap. Keep any request response in the reference check until a qualifying public copy is available. For each changed decision, identify the additional document, its first public capture and the financial period it covers. [Data guide](../../data/pa-rht/README.md)
 
 ## Secondary analyst exercise
 
