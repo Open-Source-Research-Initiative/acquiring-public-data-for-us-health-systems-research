@@ -43,7 +43,6 @@ jobs:
             gh run download "$run_id" --name pa-rht-january-watch --dir "$RUNNER_TEMP/pa-rht-previous"
           fi
       - name: Check public sources
-        if: github.event_name != 'pull_request'
         id: sources
         run: |
           output="$RUNNER_TEMP/pa-rht-watch"
@@ -64,13 +63,13 @@ jobs:
         if: steps.sources.outputs.report == 'true'
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: pa-rht-january-watch
+          name: ${{ github.event_name == 'pull_request' && 'pa-rht-january-watch-preview' || 'pa-rht-january-watch' }}
           path: ${{ runner.temp }}/pa-rht-watch/
           retention-days: 90
           if-no-files-found: error
           overwrite: true
       - name: Flag sources that need review
-        if: steps.sources.outputs.review == 'true'
+        if: github.event_name != 'pull_request' && steps.sources.outputs.review == 'true'
         run: |
           echo "::error title=January evidence review needed::The run summary lists source changes, first captures, or new access gaps."
           exit 1
