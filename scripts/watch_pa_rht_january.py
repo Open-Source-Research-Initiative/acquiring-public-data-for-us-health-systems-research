@@ -36,6 +36,11 @@ SURVEYS = (
     "QAsurvey.asp?COUNTY=&FACID=197101&NAME=MEADVILLE+MEDICAL+CENTER&PAGE=1&SurveyType=L"
 )
 LIMIT = 25 * 1024 * 1024
+REPORT_PATTERN = r"quarterly (?:report|filing)|quarterly.report|obligated.funds|spent.funds|scorecard|rht[^ ]*\.xlsx"
+MEDICAID_KEY = "quarterly.cms"
+DOCUMENT_KEY = "quarterly.file."
+MEDICAID_HOST = "www.medicaid.gov"
+MEDICAID_PAYLOAD_LIMIT = 48_000
 
 
 def digest(content):
@@ -206,6 +211,65 @@ class Watch:
             ))
 
 
+def collect_medicaid():
+    watch = Watch()
+    urls = watch.page(MEDICAID_KEY, CMS, REPORT_PATTERN, r"rural health transformation")
+    watch.documents("quarterly", urls + list(CMS_FILES), {MEDICAID_HOST})
+    return watch.observations
+
+
+def read_medicaid_bundle(payload):
+    """Validate BuilderBob's capture before applying it to the shared watch state."""
+    if len(payload.encode()) > MEDICAID_PAYLOAD_LIMIT:
+        raise ValueError("Medicaid capture exceeds the workflow input limit")
+    bundle = json.loads(payload)
+    if not isinstance(bundle, dict) or not isinstance(bundle.get("observations"), dict):
+        raise ValueError("Medicaid capture is missing its observation mapping")
+    observations = bundle["observations"]
+    if bundle.get("collector") != "BuilderBob" or not observations:
+        raise ValueError("expected a BuilderBob Medicaid capture")
+    index = observations.get(MEDICAID_KEY, {})
+    if not isinstance(index, dict) or not isinstance(index.get("signals", []), list):
+        raise ValueError("invalid Medicaid index observation")
+    allowed_urls = {url for url, _ in CMS_FILES}
+    for link in index.get("signals", []):
+        if (not isinstance(link, list) or len(link) != 2 or not all(isinstance(x, str) for x in link)
+                or urlparse(link[0]).scheme != "https"):
+            raise ValueError("invalid Medicaid index link")
+        if urlparse(link[0]).netloc == MEDICAID_HOST:
+            allowed_urls.add(link[0])
+
+    valid = {}
+    for key, record in observations.items():
+        if not isinstance(record, dict) or not isinstance(record.get("url"), str):
+            raise ValueError("invalid Medicaid observation")
+        url = record["url"]
+        if key == MEDICAID_KEY:
+            if url != CMS:
+                raise ValueError("unexpected Medicaid index URL")
+        elif key != DOCUMENT_KEY + url or url not in allowed_urls:
+            raise ValueError("unexpected Medicaid document")
+        if record.keys() not in ({"url", "checked_at", "signals"}, {"url", "checked_at", "error"}):
+            raise ValueError("invalid Medicaid observation fields")
+        if not isinstance(record["checked_at"], str):
+            raise ValueError("invalid Medicaid capture timestamp")
+        checked_at = datetime.fromisoformat(record["checked_at"])
+        if checked_at.tzinfo is None or checked_at > datetime.now(timezone.utc):
+            raise ValueError("invalid Medicaid capture timestamp")
+        if checked_at > CUTOFF:
+            continue
+        if "error" in record and not isinstance(record["error"], str):
+            raise ValueError("invalid Medicaid access error")
+        if "signals" in record and key != MEDICAID_KEY:
+            signals = record["signals"]
+            if (not isinstance(signals, list) or len(signals) != 1 or not isinstance(signals[0], str)
+                    or not re.fullmatch(r"[0-9a-f]{64}", signals[0])):
+                raise ValueError("invalid Medicaid document hash")
+        valid[key] = {**record, "checked_at": checked_at.astimezone(timezone.utc).isoformat(timespec="seconds"),
+                      "collector": "BuilderBob"}
+    return valid
+
+
 def collect_sources():
     watch = Watch()
     watch.record("meadville.pennwatch", PENNWATCH, lambda _: meadville_payee())
@@ -236,17 +300,16 @@ def collect_sources():
             iup_docs.extend(watch.page(f"iup.packet.{address}", address, iup_pattern, r"trustees"))
     watch.documents("iup", iup_docs, {"www.iup.edu"})
 
-    pattern = r"quarterly (?:report|filing)|quarterly.report|obligated.funds|spent.funds|scorecard|rht[^ ]*\.xlsx"
-    dhs_docs = watch.page("quarterly.dhs", DHS, pattern, r"rural health")
-    cms_docs = watch.page("quarterly.cms", CMS, pattern, r"rural health transformation")
-    cms_docs += watch.page("quarterly.cms-fact-sheet", CMS_FACT_SHEET, pattern, r"rural health transformation")
+    dhs_docs = watch.page("quarterly.dhs", DHS, REPORT_PATTERN, r"rural health")
+    cms_docs = watch.page("quarterly.cms-fact-sheet", CMS_FACT_SHEET, REPORT_PATTERN,
+                          r"rural health transformation")
     dhs_docs += watch.page("quarterly.dhs-news", "https://www.pa.gov/agencies/dhs/newsroom",
                            r"rural.health.transformation|rhtp|obligated.funds|spent.funds",
                            r"newsroom|news")
-    watch.page("quarterly.kff-news", KFF, pattern, r"rural health transformation")
+    watch.page("quarterly.kff-news", KFF, REPORT_PATTERN, r"rural health transformation")
     report_links = watch.record("quarterly.kff-pa", CHART, pennsylvania_reports)
-    watch.documents("quarterly", dhs_docs + cms_docs + report_links + list(CMS_FILES),
-                    {"www.pa.gov", "www.medicaid.gov", "www.cms.gov", "kffhealthnews.org"})
+    watch.documents("quarterly", dhs_docs + cms_docs + report_links,
+                    {"www.pa.gov", "www.cms.gov", "kffhealthnews.org"})
     return watch.observations
 
 
@@ -256,6 +319,10 @@ def compare(observations, previous):
     results = []
     for key, record in observations.items():
         before = previous.get(key, {})
+        checked_at = record.get("checked_at")
+        if checked_at and before.get("checked_at", "") >= checked_at:
+            results.append({"source": key, "result": "Already captured", **record})
+            continue
         if "error" in record:
             reason = "Unavailable" if before.get("error") != record["error"] else "Still unavailable"
             current = {**before, "error": record["error"]}
@@ -265,6 +332,8 @@ def compare(observations, previous):
             if before.get("fingerprint") == fingerprint:
                 reason = "Access restored" if "error" in before else "Unchanged"
             current = {"fingerprint": fingerprint}
+        if checked_at:
+            current["checked_at"] = checked_at
         state[key] = current
         results.append({"source": key, "result": reason, **record})
     return results, state
@@ -277,7 +346,8 @@ def markdown(results):
     for item in results:
         key = escape(item["source"].split(".file.", 1)[0])
         url = escape(item["url"], quote=True)
-        lines.append(f'- **{item["result"]}** <a href="{url}">{key}</a> ({item["checked_at"]})')
+        collector = escape(item.get("collector", "GitHub Actions"))
+        lines.append(f'- **{item["result"]}** <a href="{url}">{key}</a> ({collector}, {item["checked_at"]})')
         if "error" in item:
             lines.append(f'  - Access or parsing: <code>{escape(item["error"])}</code>')
         elif item["result"] in {"Changed", "First capture"}:
@@ -291,14 +361,24 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--previous", type=Path)
     parser.add_argument("--output", type=Path, required=True)
+    event_input = parser.add_mutually_exclusive_group()
+    event_input.add_argument("--event", type=Path)
+    event_input.add_argument("--medicaid-capture", type=Path)
     args = parser.parse_args()
-    if datetime.now(EASTERN) > CUTOFF:
+    payload = None
+    if args.event:
+        event = json.loads(args.event.read_text(encoding="utf-8"))
+        payload = (event.get("inputs") or {}).get("medicaid_capture") or None
+    if args.medicaid_capture:
+        payload = args.medicaid_capture.read_text(encoding="utf-8")
+    if not payload and datetime.now(EASTERN) > CUTOFF:
         print(f"January monitoring window closed at {CUTOFF.isoformat()}.")
         return 0
     previous = {}
     if args.previous and args.previous.is_file():
         previous = json.loads(args.previous.read_text(encoding="utf-8"))
-    results, state = compare(collect_sources(), previous)
+    observations = read_medicaid_bundle(payload) if payload else collect_sources()
+    results, state = compare(observations, previous)
     args.output.mkdir(parents=True, exist_ok=True)
     for name, value in (("observations.json", results), ("state.json", state)):
         (args.output / name).write_text(json.dumps(value, indent=2) + "\n", encoding="utf-8")

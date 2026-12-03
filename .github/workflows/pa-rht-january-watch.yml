@@ -7,11 +7,18 @@ on:
     # Extra check at 3:47 p.m. Eastern on January 29.
     - cron: '47 20 29 1 *'
   workflow_dispatch:
+    inputs:
+      medicaid_capture:
+        description: BuilderBob Medicaid.gov observation JSON
+        required: false
+        type: string
   pull_request:
     paths:
       - '.github/workflows/pa-rht-january-watch.yml'
       - 'scripts/watch_pa_rht_january.py'
       - 'scripts/test_watch_pa_rht_january.py'
+      - 'scripts/dispatch_pa_rht_medicaid.py'
+      - 'scripts/systemd/pa-rht-medicaid-watch.*'
 
 permissions:
   contents: read
@@ -48,6 +55,7 @@ jobs:
           output="$RUNNER_TEMP/pa-rht-watch"
           result=0
           python3 scripts/watch_pa_rht_january.py \
+            --event "$GITHUB_EVENT_PATH" \
             --previous "$RUNNER_TEMP/pa-rht-previous/state.json" \
             --output "$output" || result=$?
           if [ -f "$output/summary.md" ]; then
