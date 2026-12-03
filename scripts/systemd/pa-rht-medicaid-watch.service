@@ -1,0 +1,15 @@
+[Unit]
+Description=Collect Pennsylvania RHT Medicaid.gov evidence from BuilderBob
+ConditionPathIsMountPoint=/workspace
+
+[Service]
+Type=oneshot
+WorkingDirectory=/workspace/worktrees/builderbob/osri-pa-rht-medicaid-live
+Environment=PATH=%h/.local/bin:/usr/bin:/bin
+Environment=GH_PROMPT_DISABLED=1
+Environment=PYTHONDONTWRITEBYTECODE=1
+UMask=0077
+NoNewPrivileges=yes
+TimeoutStartSec=10min
+ExecStartPre=/usr/local/sbin/bob-admin workspace-status
+ExecStart=/usr/bin/python3 scripts/dispatch_pa_rht_medicaid.py --output /workspace/build/builderbob/osri-pa-rht-medicaid/observations --publish

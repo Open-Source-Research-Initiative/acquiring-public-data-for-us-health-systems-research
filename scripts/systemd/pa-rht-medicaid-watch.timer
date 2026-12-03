@@ -1,0 +1,11 @@
+[Unit]
+Description=Check Pennsylvania RHT Medicaid.gov sources before the January 2027 snapshot
+
+[Timer]
+OnCalendar=2026-12-* 09,13:38:00 America/New_York
+OnCalendar=2027-01-* 09,13:38:00 America/New_York
+OnCalendar=2027-01-29 16:02:00 America/New_York
+Persistent=true
+
+[Install]
+WantedBy=timers.target
