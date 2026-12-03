@@ -1,0 +1,953 @@
+source_row,sector,nominal_cents
+2,Security & Security Sector Reform,3600
+3,Security & Security Sector Reform,3200
+4,Security & Security Sector Reform,2800
+5,Security & Security Sector Reform,2300
+6,Security & Security Sector Reform,7400
+7,Security & Security Sector Reform,4900
+8,Security & Security Sector Reform,161400
+9,Security & Security Sector Reform,5900
+10,Security & Security Sector Reform,10300
+11,Security & Security Sector Reform,132400
+12,Security & Security Sector Reform,494000
+13,Security & Security Sector Reform,864500
+14,Security & Security Sector Reform,3297000
+15,Security & Security Sector Reform,2811900
+16,Security & Security Sector Reform,-1648500
+17,Security & Security Sector Reform,1515100
+18,Security & Security Sector Reform,32000
+19,Security & Security Sector Reform,441900
+20,Security & Security Sector Reform,3823900
+21,Security & Security Sector Reform,256900
+22,Security & Security Sector Reform,140200
+23,Security & Security Sector Reform,20400
+24,Security & Security Sector Reform,4900
+25,Security & Security Sector Reform,905700
+26,Security & Security Sector Reform,615600
+27,Security & Security Sector Reform,240400
+28,Security & Security Sector Reform,-615600
+29,Security & Security Sector Reform,3173700
+30,Security & Security Sector Reform,1696900
+31,Security & Security Sector Reform,993500
+32,Security & Security Sector Reform,445400
+33,Security & Security Sector Reform,1438400
+34,Security & Security Sector Reform,1418500
+35,Security & Security Sector Reform,603600
+36,Security & Security Sector Reform,324100
+37,Security & Security Sector Reform,176800
+38,Security & Security Sector Reform,240600
+39,Security & Security Sector Reform,108600
+40,Security & Security Sector Reform,3526200
+41,Security & Security Sector Reform,3451900
+42,Security & Security Sector Reform,3234100
+43,Security & Security Sector Reform,1803800
+44,Humanitarian Assistance,17515000
+45,Security & Security Sector Reform,363614300
+46,Security & Security Sector Reform,943600
+47,Security & Security Sector Reform,227300
+48,Security & Security Sector Reform,73000
+49,Security & Security Sector Reform,438500
+50,Security & Security Sector Reform,2011600
+51,Security & Security Sector Reform,118400
+52,Security & Security Sector Reform,627300
+53,Security & Security Sector Reform,67400
+54,Security & Security Sector Reform,43200
+55,Security & Security Sector Reform,40700
+56,Security & Security Sector Reform,36400
+57,Security & Security Sector Reform,36300
+58,Security & Security Sector Reform,36100
+59,Security & Security Sector Reform,35600
+60,Security & Security Sector Reform,35300
+61,Security & Security Sector Reform,79900
+62,Security & Security Sector Reform,77600
+63,Security & Security Sector Reform,74000
+64,Security & Security Sector Reform,73400
+65,Security & Security Sector Reform,72300
+66,Security & Security Sector Reform,71300
+67,Security & Security Sector Reform,71000
+68,Security & Security Sector Reform,42700
+69,Security & Security Sector Reform,38700
+70,Security & Security Sector Reform,38200
+71,Security & Security Sector Reform,37200
+72,Security & Security Sector Reform,35900
+73,Security & Security Sector Reform,35600
+74,Security & Security Sector Reform,1096300
+75,"Democracy, Human Rights, & Governance",1621400
+76,"Democracy, Human Rights, & Governance",893400
+77,"Democracy, Human Rights, & Governance",39477900
+78,Security & Security Sector Reform,1365300
+79,Security & Security Sector Reform,3163400
+80,Security & Security Sector Reform,37200
+81,Security & Security Sector Reform,4590300
+82,Security & Security Sector Reform,5870800
+83,Security & Security Sector Reform,71900
+84,Security & Security Sector Reform,68500
+85,Security & Security Sector Reform,66800
+86,Security & Security Sector Reform,65600
+87,Security & Security Sector Reform,65000
+88,Security & Security Sector Reform,63700
+89,Security & Security Sector Reform,63000
+90,Security & Security Sector Reform,37200
+91,Security & Security Sector Reform,31100
+92,Security & Security Sector Reform,1143500
+93,Security & Security Sector Reform,5799900
+94,Security & Security Sector Reform,2826700
+95,Security & Security Sector Reform,2762000
+96,Security & Security Sector Reform,2399500
+97,Security & Security Sector Reform,585300
+98,Security & Security Sector Reform,564400
+99,Security & Security Sector Reform,3848600
+100,Security & Security Sector Reform,1983300
+101,Security & Security Sector Reform,1914600
+102,Security & Security Sector Reform,1778900
+103,Security & Security Sector Reform,75100
+104,Security & Security Sector Reform,71600
+105,Security & Security Sector Reform,5844200
+106,Security & Security Sector Reform,5622500
+107,Security & Security Sector Reform,1392900
+108,Security & Security Sector Reform,1125500
+109,Security & Security Sector Reform,500000
+110,Security & Security Sector Reform,-5622500
+111,Security & Security Sector Reform,1174500
+112,Security & Security Sector Reform,1136900
+113,Security & Security Sector Reform,487600
+114,Security & Security Sector Reform,438214200
+115,"Democracy, Human Rights, & Governance",10929300
+116,Program Support,11598800
+117,Economic Development,19641300
+118,Economic Development,16271200
+119,Economic Development,7166500
+120,Program Support,2229900
+121,Program Support,30400
+122,Program Support,-1096900
+123,Labor Policies & Markets,14210000
+124,Humanitarian Assistance,64498400
+125,Humanitarian Assistance,50857700
+126,Humanitarian Assistance,41304900
+127,Humanitarian Assistance,32854600
+128,Humanitarian Assistance,25519000
+129,Humanitarian Assistance,21887200
+130,Humanitarian Assistance,15948500
+131,Humanitarian Assistance,11676200
+132,Humanitarian Assistance,4522900
+133,Program Support,354700
+134,Education & Social Services,2798600
+135,Economic Development,79755800
+136,Economic Development,5368500
+137,Economic Development,4170800
+138,Economic Development,3600
+139,Environment,293100
+140,Environment,1270600
+141,Security & Security Sector Reform,33500
+142,Security & Security Sector Reform,256300
+143,Security & Security Sector Reform,202600
+144,Security & Security Sector Reform,98600
+145,Security & Security Sector Reform,25900
+146,Economic Development,470700
+147,Economic Development,123981700
+148,Economic Development,112537100
+149,Program Support,523865100
+150,Program Support,158591700
+151,Security & Security Sector Reform,23066700
+152,Security & Security Sector Reform,15826000
+153,Security & Security Sector Reform,4686000
+154,Environment,52499400
+155,Environment,8371100
+156,Economic Development,84686400
+157,Education & Social Services,36000000
+158,Program Support,40847600
+159,Education & Social Services,1282800
+160,Education & Social Services,59600
+161,Education & Social Services,-338300
+162,Peace,13703600
+163,Labor Policies & Markets,73334200
+164,Security & Security Sector Reform,19200000
+165,Security & Security Sector Reform,10900000
+166,Peace,47821800
+167,Security & Security Sector Reform,1500000
+168,Peace,36677900
+169,Peace,24019000
+170,Peace,21216600
+171,Peace,17957600
+172,Economic Development,38622800
+173,Humanitarian Assistance,53142000
+174,Humanitarian Assistance,41224400
+175,Humanitarian Assistance,35953200
+176,Humanitarian Assistance,26317800
+177,Humanitarian Assistance,23413600
+178,Humanitarian Assistance,18235500
+179,Humanitarian Assistance,17968100
+180,Humanitarian Assistance,17954700
+181,Humanitarian Assistance,13818500
+182,Humanitarian Assistance,11902600
+183,Humanitarian Assistance,9707900
+184,Humanitarian Assistance,8148500
+185,Humanitarian Assistance,286200
+186,Humanitarian Assistance,4000
+187,Humanitarian Assistance,2055900
+188,Humanitarian Assistance,-3399000
+189,Humanitarian Assistance,-4081200
+190,Humanitarian Assistance,35190900
+191,Humanitarian Assistance,34022900
+192,Humanitarian Assistance,29599100
+193,Humanitarian Assistance,25437300
+194,Humanitarian Assistance,25226100
+195,Humanitarian Assistance,25094500
+196,Humanitarian Assistance,21981500
+197,Humanitarian Assistance,21970800
+198,Humanitarian Assistance,19778900
+199,Humanitarian Assistance,12862700
+200,Humanitarian Assistance,11481700
+201,Security & Security Sector Reform,4000600
+202,Security & Security Sector Reform,3997700
+203,Security & Security Sector Reform,3867800
+204,Security & Security Sector Reform,3811500
+205,Security & Security Sector Reform,3476000
+206,Security & Security Sector Reform,3097900
+207,Security & Security Sector Reform,1804300
+208,Security & Security Sector Reform,1773500
+209,Security & Security Sector Reform,1704500
+210,Security & Security Sector Reform,1515100
+211,Security & Security Sector Reform,18586300
+212,Security & Security Sector Reform,14625000
+213,Security & Security Sector Reform,14625000
+214,Security & Security Sector Reform,9762100
+215,Security & Security Sector Reform,9495000
+216,Security & Security Sector Reform,8532800
+217,Security & Security Sector Reform,7916000
+218,Security & Security Sector Reform,6976800
+219,Security & Security Sector Reform,-14625000
+220,Security & Security Sector Reform,18338700
+221,Security & Security Sector Reform,9757000
+222,Security & Security Sector Reform,7010500
+223,Security & Security Sector Reform,3108800
+224,Security & Security Sector Reform,2167300
+225,Security & Security Sector Reform,297400
+226,Peace,140742900
+227,Security & Security Sector Reform,3984600
+228,Labor Policies & Markets,33082300
+229,Labor Policies & Markets,2429000
+230,Security & Security Sector Reform,163127000
+231,Security & Security Sector Reform,106418100
+232,Security & Security Sector Reform,94329000
+233,Security & Security Sector Reform,86321600
+234,Security & Security Sector Reform,83604900
+235,Security & Security Sector Reform,81306800
+236,Security & Security Sector Reform,70368000
+237,Security & Security Sector Reform,63564200
+238,Security & Security Sector Reform,43827700
+239,Security & Security Sector Reform,43687200
+240,Security & Security Sector Reform,41708800
+241,Security & Security Sector Reform,17715900
+242,Security & Security Sector Reform,15874000
+243,Security & Security Sector Reform,14576500
+244,Security & Security Sector Reform,11682500
+245,Security & Security Sector Reform,8256100
+246,Security & Security Sector Reform,5878300
+247,Security & Security Sector Reform,2950300
+248,Security & Security Sector Reform,2525700
+249,Security & Security Sector Reform,2441100
+250,Security & Security Sector Reform,2222200
+251,Security & Security Sector Reform,2149000
+252,Security & Security Sector Reform,1664100
+253,Security & Security Sector Reform,1325600
+254,Security & Security Sector Reform,1152400
+255,Security & Security Sector Reform,1118500
+256,Security & Security Sector Reform,1037600
+257,Security & Security Sector Reform,791100
+258,Security & Security Sector Reform,740800
+259,Security & Security Sector Reform,471100
+260,Security & Security Sector Reform,168900
+261,Security & Security Sector Reform,64600
+262,Security & Security Sector Reform,37700
+263,Humanitarian Assistance,700000000
+264,Humanitarian Assistance,461165800
+265,Humanitarian Assistance,666632100
+266,Humanitarian Assistance,5488831200
+267,Humanitarian Assistance,1450000000
+268,Humanitarian Assistance,170717200
+269,Security & Security Sector Reform,314976000
+270,Security & Security Sector Reform,256836000
+271,Security & Security Sector Reform,252892000
+272,Security & Security Sector Reform,224400000
+273,Security & Security Sector Reform,182852000
+274,Security & Security Sector Reform,174692000
+275,Humanitarian Assistance,651428300
+276,Environment,716400
+277,Humanitarian Assistance,74370300
+278,Security & Security Sector Reform,9668600
+279,Security & Security Sector Reform,4195700
+280,Security & Security Sector Reform,2642300
+281,Peace,36608900
+282,Peace,586224500
+283,Peace,233775500
+284,Peace,43036700
+285,Peace,93158300
+286,Peace,46841300
+287,Environment,-486800
+288,Peace,485300
+289,Peace,-360200
+290,Education & Social Services,9259000
+291,Environment,4500000
+292,Environment,4000000
+293,Environment,3500000
+294,Security & Security Sector Reform,9227200
+295,Security & Security Sector Reform,5122300
+296,Security & Security Sector Reform,4151000
+297,Humanitarian Assistance,625000
+298,Economic Development,14852200
+299,Environment,-352800
+300,Environment,6325600
+301,Environment,17090700
+302,Environment,-1464700
+303,Environment,-3310100
+304,Program Support,14665300
+305,Security & Security Sector Reform,9802500
+306,Security & Security Sector Reform,8736800
+307,Security & Security Sector Reform,7858100
+308,Security & Security Sector Reform,7182700
+309,Security & Security Sector Reform,4391600
+310,Security & Security Sector Reform,3162300
+311,Security & Security Sector Reform,3029600
+312,Security & Security Sector Reform,2558400
+313,Security & Security Sector Reform,2537800
+314,Security & Security Sector Reform,2054400
+315,Security & Security Sector Reform,515900
+316,Security & Security Sector Reform,493400
+317,Security & Security Sector Reform,339100
+318,Security & Security Sector Reform,60400
+319,Security & Security Sector Reform,50400
+320,Security & Security Sector Reform,-100
+321,Security & Security Sector Reform,-2600
+322,Security & Security Sector Reform,-515900
+323,Security & Security Sector Reform,-678200
+324,Security & Security Sector Reform,-2385500
+325,Security & Security Sector Reform,-3183900
+326,Security & Security Sector Reform,-9132200
+327,Humanitarian Assistance,43601300
+328,Humanitarian Assistance,37877500
+329,Humanitarian Assistance,37874900
+330,Humanitarian Assistance,16378900
+331,Humanitarian Assistance,13207400
+332,Security & Security Sector Reform,3852500000
+333,Security & Security Sector Reform,63878700
+334,Program Support,85665600
+335,Program Support,1199607600
+336,Program Support,1849450600
+337,Program Support,5417551400
+338,Program Support,2122900
+339,Program Support,92210500
+340,Program Support,3256200
+341,Humanitarian Assistance,185699500
+342,Humanitarian Assistance,208423400
+343,Humanitarian Assistance,237802100
+344,Humanitarian Assistance,178260000
+345,Humanitarian Assistance,201298700
+346,Humanitarian Assistance,3178103800
+347,Humanitarian Assistance,2468681700
+348,Environment,4864800
+349,"Democracy, Human Rights, & Governance",11807000
+350,"Democracy, Human Rights, & Governance",11339200
+351,Peace,101771800
+352,Peace,30447100
+353,Economic Development,60810700
+354,Economic Development,40000100
+355,Economic Development,-4526200
+356,Environment,56919200
+357,Environment,30798400
+358,Environment,13695100
+359,Environment,1230000
+360,Labor Policies & Markets,63498900
+361,Security & Security Sector Reform,2030800
+362,Security & Security Sector Reform,103070000
+363,Security & Security Sector Reform,14403500
+364,Security & Security Sector Reform,-14403500
+365,"Democracy, Human Rights, & Governance",53697100
+366,Humanitarian Assistance,139304400
+367,Humanitarian Assistance,28137000
+368,Humanitarian Assistance,148579400
+369,Humanitarian Assistance,1429922000
+370,Environment,41766700
+371,Peace,1281606000
+372,Peace,130610200
+373,Peace,50000000
+374,Health,10500000
+375,Health,7428300
+376,Education & Social Services,-19100
+377,Peace,64992100
+378,Peace,56000
+379,Humanitarian Assistance,26802500
+380,Economic Development,7369700
+381,Peace,2090900
+382,Peace,1182400
+383,Education & Social Services,4637600
+384,Education & Social Services,1480400
+385,Health,99749900
+386,Security & Security Sector Reform,8100
+387,Security & Security Sector Reform,75500
+388,Security & Security Sector Reform,1300
+389,Security & Security Sector Reform,26200
+390,Security & Security Sector Reform,500
+391,Security & Security Sector Reform,16600
+392,Security & Security Sector Reform,40700
+393,Security & Security Sector Reform,32200
+394,Security & Security Sector Reform,600
+395,Security & Security Sector Reform,49600
+396,Security & Security Sector Reform,900
+397,Security & Security Sector Reform,14200
+398,Security & Security Sector Reform,300
+399,Security & Security Sector Reform,28000
+400,Security & Security Sector Reform,14300
+401,Security & Security Sector Reform,16700
+402,Security & Security Sector Reform,5300
+403,Security & Security Sector Reform,1400
+404,Peace,148700
+405,Security & Security Sector Reform,110927900
+406,Environment,9997500
+407,Environment,-999300
+408,Environment,-9997500
+409,"Democracy, Human Rights, & Governance",341949500
+410,"Democracy, Human Rights, & Governance",91785700
+411,"Democracy, Human Rights, & Governance",7083400
+412,"Democracy, Human Rights, & Governance",-43200
+413,"Democracy, Human Rights, & Governance",360000000
+414,"Democracy, Human Rights, & Governance",-129800
+415,Humanitarian Assistance,70000000
+416,Humanitarian Assistance,145810000
+417,Humanitarian Assistance,70265000
+418,Humanitarian Assistance,70906600
+419,Peace,18070000
+420,Peace,18070000
+421,Peace,7807200
+422,Peace,65892800
+423,Peace,58796700
+424,Peace,41462000
+425,Peace,31499600
+426,Peace,27185900
+427,Peace,81516700
+428,Peace,61853800
+429,Peace,-2673600
+430,Peace,3920500
+431,Peace,305700
+432,Peace,42500
+433,Peace,-13900
+434,Peace,26191500
+435,Peace,20992800
+436,Peace,12781500
+437,Peace,8917300
+438,Security & Security Sector Reform,447881600
+439,Program Support,186800
+440,Program Support,141737700
+441,Humanitarian Assistance,54746800
+442,Humanitarian Assistance,41562500
+443,Humanitarian Assistance,18939400
+444,Economic Development,3907100
+445,Economic Development,1887200
+446,Economic Development,11198100
+447,Security & Security Sector Reform,256900
+448,Humanitarian Assistance,9103700
+449,Humanitarian Assistance,8604200
+450,Humanitarian Assistance,8279200
+451,Humanitarian Assistance,7461400
+452,Humanitarian Assistance,6586300
+453,Humanitarian Assistance,5806100
+454,Security & Security Sector Reform,682345000
+455,Security & Security Sector Reform,192773400
+456,Security & Security Sector Reform,13700
+457,Program Support,11000
+458,Program Support,6500
+459,Program Support,1500
+460,Security & Security Sector Reform,3900
+461,Security & Security Sector Reform,15100
+462,Security & Security Sector Reform,12200
+463,Security & Security Sector Reform,23400
+464,Security & Security Sector Reform,2300
+465,Security & Security Sector Reform,2200
+466,Security & Security Sector Reform,-2300
+467,Security & Security Sector Reform,689769300
+468,Security & Security Sector Reform,519496500
+469,Security & Security Sector Reform,338637200
+470,Security & Security Sector Reform,276147200
+471,Security & Security Sector Reform,262909500
+472,Security & Security Sector Reform,251234700
+473,Security & Security Sector Reform,208770600
+474,Security & Security Sector Reform,200741600
+475,Security & Security Sector Reform,198965900
+476,Security & Security Sector Reform,195533600
+477,Security & Security Sector Reform,174102800
+478,Security & Security Sector Reform,170227400
+479,Security & Security Sector Reform,129087200
+480,Security & Security Sector Reform,119882200
+481,Security & Security Sector Reform,114621800
+482,Program Support,31300
+483,Program Support,28000
+484,Program Support,3100
+485,Program Support,100
+486,Program Support,2500
+487,Security & Security Sector Reform,10041100
+488,Security & Security Sector Reform,9788200
+489,Security & Security Sector Reform,7672100
+490,Security & Security Sector Reform,4881800
+491,Security & Security Sector Reform,4850800
+492,Security & Security Sector Reform,3695400
+493,Security & Security Sector Reform,2816100
+494,Security & Security Sector Reform,1633600
+495,Security & Security Sector Reform,1633600
+496,Security & Security Sector Reform,1538100
+497,Security & Security Sector Reform,-1633600
+498,Security & Security Sector Reform,331802400
+499,Humanitarian Assistance,39979700
+500,Humanitarian Assistance,83655300
+501,Humanitarian Assistance,43504600
+502,Humanitarian Assistance,24693000
+503,Humanitarian Assistance,-323600
+504,Environment,28332700
+505,Security & Security Sector Reform,13200
+506,Security & Security Sector Reform,12400
+507,Security & Security Sector Reform,12300
+508,Humanitarian Assistance,727686000
+509,Economic Development,60695500
+510,Peace,27911600
+511,Peace,6258800
+512,Security & Security Sector Reform,21400
+513,Security & Security Sector Reform,21200
+514,Security & Security Sector Reform,20900
+515,Security & Security Sector Reform,20700
+516,Security & Security Sector Reform,20200
+517,Security & Security Sector Reform,20100
+518,Security & Security Sector Reform,19800
+519,Security & Security Sector Reform,19600
+520,Security & Security Sector Reform,19300
+521,Economic Development,4519900
+522,Education & Social Services,134900000
+523,Peace,717184200
+524,Peace,153860800
+525,Peace,112813700
+526,"Democracy, Human Rights, & Governance",53171900
+527,Program Support,73597000
+528,Education & Social Services,7256300
+529,Education & Social Services,1714700
+530,Peace,-73600
+531,Peace,60000000
+532,Peace,40000000
+533,Peace,30000000
+534,Peace,30000000
+535,Peace,25000000
+536,Peace,20000000
+537,"Democracy, Human Rights, & Governance",129913500
+538,"Democracy, Human Rights, & Governance",107881700
+539,"Democracy, Human Rights, & Governance",38413700
+540,"Democracy, Human Rights, & Governance",4200
+541,Education & Social Services,9340700
+542,Health,400000000
+543,Health,320107900
+544,Health,146600000
+545,Health,137745100
+546,Health,20000000
+547,Health,15000000
+548,Peace,101470600
+549,Peace,49970700
+550,Education & Social Services,11122300
+551,Education & Social Services,3577100
+552,Environment,10412000
+553,Environment,7636800
+554,Humanitarian Assistance,-1249100
+555,Humanitarian Assistance,-3665800
+556,Security & Security Sector Reform,22050800
+557,Security & Security Sector Reform,12888900
+558,Security & Security Sector Reform,7332600
+559,Program Support,312500
+560,Peace,35505800
+561,Peace,20915000
+562,Peace,16183000
+563,Peace,14460700
+564,Program Support,117478700
+565,Peace,94855800
+566,Humanitarian Assistance,46208900
+567,Peace,30000000
+568,Peace,30000000
+569,Peace,20000000
+570,Peace,20000000
+571,Peace,20000000
+572,Peace,20000000
+573,Peace,20000000
+574,Peace,10000000
+575,Peace,54851700
+576,Peace,52307700
+577,Peace,51545300
+578,Peace,45863700
+579,Peace,52493100
+580,Peace,42713000
+581,Peace,34933100
+582,Peace,2930500
+583,Peace,15615800
+584,Peace,15251300
+585,Peace,14219500
+586,Peace,13596000
+587,Peace,1386078200
+588,Peace,200000000
+589,Peace,167161800
+590,Peace,77039800
+591,Labor Policies & Markets,94018100
+592,Labor Policies & Markets,80222300
+593,Humanitarian Assistance,-120900
+594,Security & Security Sector Reform,339100600
+595,Security & Security Sector Reform,94853500
+596,Security & Security Sector Reform,35702400
+597,Peace,503959000
+598,Peace,371791000
+599,Humanitarian Assistance,66531300
+600,Humanitarian Assistance,38404200
+601,Humanitarian Assistance,34873500
+602,Humanitarian Assistance,33043200
+603,Humanitarian Assistance,27249600
+604,Humanitarian Assistance,23857300
+605,Humanitarian Assistance,14900000
+606,Humanitarian Assistance,14181700
+607,Humanitarian Assistance,4000000
+608,Security & Security Sector Reform,4100
+609,Peace,3255800
+610,Peace,216900
+611,Peace,826700
+612,Program Support,12952500
+613,Program Support,6919500
+614,Security & Security Sector Reform,1049700
+615,Security & Security Sector Reform,250000
+616,Security & Security Sector Reform,11184200
+617,Security & Security Sector Reform,8858000
+618,Security & Security Sector Reform,6771800
+619,Security & Security Sector Reform,3480900
+620,Security & Security Sector Reform,3480900
+621,Security & Security Sector Reform,2086100
+622,Security & Security Sector Reform,3500
+623,Security & Security Sector Reform,-3480900
+624,Security & Security Sector Reform,-8858000
+625,Security & Security Sector Reform,11389800
+626,Security & Security Sector Reform,3759700
+627,Security & Security Sector Reform,400
+628,Security & Security Sector Reform,5525300
+629,Security & Security Sector Reform,5525300
+630,Security & Security Sector Reform,4381600
+631,Security & Security Sector Reform,4381600
+632,Security & Security Sector Reform,3440500
+633,Security & Security Sector Reform,3440500
+634,Security & Security Sector Reform,2926800
+635,Security & Security Sector Reform,2158600
+636,Security & Security Sector Reform,1938400
+637,Security & Security Sector Reform,1938400
+638,Security & Security Sector Reform,1513700
+639,Security & Security Sector Reform,1513700
+640,Economic Development,5918000
+641,Program Support,7781800
+642,"Democracy, Human Rights, & Governance",30352200
+643,Environment,29252000
+644,Economic Development,1384150100
+645,Program Support,50887600
+646,Program Support,9719500
+647,Program Support,4686900
+648,Program Support,-8900
+649,Environment,-1742600
+650,Environment,-5001400
+651,Humanitarian Assistance,29738200
+652,Humanitarian Assistance,21545800
+653,Humanitarian Assistance,1745400
+654,Humanitarian Assistance,11700
+655,Humanitarian Assistance,-1514100
+656,Humanitarian Assistance,105082500
+657,Humanitarian Assistance,107393500
+658,Humanitarian Assistance,40000000
+659,Humanitarian Assistance,38666600
+660,Humanitarian Assistance,28172900
+661,Humanitarian Assistance,26471300
+662,Humanitarian Assistance,25000000
+663,Humanitarian Assistance,4154400
+664,Humanitarian Assistance,1724400
+665,Humanitarian Assistance,-118900
+666,Humanitarian Assistance,-6223500
+667,Humanitarian Assistance,179128900
+668,Humanitarian Assistance,64505800
+669,Humanitarian Assistance,49840400
+670,Humanitarian Assistance,47309200
+671,Humanitarian Assistance,38263100
+672,Humanitarian Assistance,35612000
+673,Humanitarian Assistance,33192900
+674,Humanitarian Assistance,23377500
+675,Humanitarian Assistance,21112900
+676,Humanitarian Assistance,18461300
+677,Humanitarian Assistance,17219700
+678,Humanitarian Assistance,13926300
+679,Humanitarian Assistance,9989700
+680,"Democracy, Human Rights, & Governance",30705700
+681,"Democracy, Human Rights, & Governance",30285000
+682,"Democracy, Human Rights, & Governance",5000000
+683,"Democracy, Human Rights, & Governance",-5000000
+684,Peace,65705300
+685,Peace,46965900
+686,Peace,46299000
+687,Peace,29574400
+688,Peace,14755600
+689,Peace,785528700
+690,Peace,636684400
+691,Peace,12749000
+692,Peace,10000000
+693,Peace,6853300
+694,Peace,134900
+695,Peace,25882500
+696,"Democracy, Human Rights, & Governance",7537500
+697,"Democracy, Human Rights, & Governance",6064200
+698,Labor Policies & Markets,29550700
+699,Environment,5906800
+700,Environment,1100200
+701,Program Support,12824600
+702,Peace,445961600
+703,Peace,142675000
+704,Peace,5377700
+705,Peace,46885700
+706,Humanitarian Assistance,67450400
+707,Humanitarian Assistance,35635500
+708,Humanitarian Assistance,29798300
+709,Humanitarian Assistance,27082600
+710,Humanitarian Assistance,24719600
+711,Humanitarian Assistance,22100000
+712,Humanitarian Assistance,20000000
+713,Humanitarian Assistance,19157600
+714,Humanitarian Assistance,17118800
+715,"Democracy, Human Rights, & Governance",121255900
+716,"Democracy, Human Rights, & Governance",82695500
+717,"Democracy, Human Rights, & Governance",78126900
+718,"Democracy, Human Rights, & Governance",4039600
+719,Humanitarian Assistance,46500000
+720,Peace,182305800
+721,Peace,78249100
+722,"Democracy, Human Rights, & Governance",5908400
+723,Peace,42540900
+724,Peace,2006100
+725,Security & Security Sector Reform,7693100
+726,Security & Security Sector Reform,7289900
+727,Security & Security Sector Reform,6318300
+728,Security & Security Sector Reform,5656000
+729,Security & Security Sector Reform,4991500
+730,Environment,-1974100
+731,Environment,-2702000
+732,Environment,-3995600
+733,Economic Development,32373900
+734,Economic Development,26925600
+735,Economic Development,108952700
+736,Economic Development,3501400
+737,Economic Development,2566700
+738,Security & Security Sector Reform,48600
+739,Security & Security Sector Reform,12900
+740,Peace,7078100
+741,Peace,6000000
+742,Peace,6000000
+743,Peace,4000000
+744,Peace,4000000
+745,Security & Security Sector Reform,35659600
+746,Security & Security Sector Reform,37789100
+747,Security & Security Sector Reform,730900
+748,Security & Security Sector Reform,1953400
+749,Economic Development,1286800
+750,Economic Development,574200
+751,Humanitarian Assistance,70748900
+752,Humanitarian Assistance,66493200
+753,Humanitarian Assistance,48007000
+754,Humanitarian Assistance,47165900
+755,Humanitarian Assistance,42458900
+756,Humanitarian Assistance,35284600
+757,Security & Security Sector Reform,63988000
+758,Security & Security Sector Reform,30157900
+759,Peace,3524500
+760,Peace,1877441900
+761,Peace,8407800
+762,Peace,55949100
+763,Program Support,4550000
+764,"Democracy, Human Rights, & Governance",72562600
+765,Health,13059100
+766,Health,10753500
+767,Humanitarian Assistance,62241900
+768,Humanitarian Assistance,58769100
+769,Humanitarian Assistance,54679700
+770,Humanitarian Assistance,37088700
+771,Peace,28280000
+772,Peace,25359600
+773,Peace,14414900
+774,Humanitarian Assistance,951100
+775,Security & Security Sector Reform,17698900
+776,Program Support,7400
+777,Program Support,5500
+778,Peace,5242400
+779,Health,58840200
+780,Economic Development,10054700
+781,Economic Development,8247900
+782,Economic Development,2160100
+783,Economic Development,741000
+784,Economic Development,407200
+785,Economic Development,1500
+786,Economic Development,259000
+787,Economic Development,153600
+788,Economic Development,777500
+789,Economic Development,255200
+790,Economic Development,18200
+791,Economic Development,34752600
+792,Economic Development,-3163600
+793,Humanitarian Assistance,886995600
+794,Humanitarian Assistance,13515100
+795,Peace,7800300
+796,Peace,3733100
+797,Health,861100
+798,"Democracy, Human Rights, & Governance",12960200
+799,Peace,165000000
+800,Security & Security Sector Reform,7508700
+801,Security & Security Sector Reform,7019500
+802,Security & Security Sector Reform,5451900
+803,Security & Security Sector Reform,3493600
+804,Security & Security Sector Reform,2886600
+805,Security & Security Sector Reform,2151300
+806,Security & Security Sector Reform,2019400
+807,Security & Security Sector Reform,2005600
+808,Security & Security Sector Reform,30000000
+809,Security & Security Sector Reform,20000000
+810,Security & Security Sector Reform,12500000
+811,Security & Security Sector Reform,9100000
+812,Education & Social Services,4746000
+813,Security & Security Sector Reform,13456000
+814,Security & Security Sector Reform,12269400
+815,Security & Security Sector Reform,5383700
+816,Security & Security Sector Reform,4816700
+817,Security & Security Sector Reform,4020700
+818,Security & Security Sector Reform,3977900
+819,Security & Security Sector Reform,1478500
+820,Security & Security Sector Reform,1411800
+821,Security & Security Sector Reform,176500
+822,Security & Security Sector Reform,88200
+823,Health,15784700
+824,Health,1125700
+825,Labor Policies & Markets,103000
+826,Program Support,-649400
+827,Education & Social Services,105236200
+828,Education & Social Services,1400
+829,Education & Social Services,23002200
+830,Education & Social Services,15580200
+831,Education & Social Services,9549200
+832,Humanitarian Assistance,10487700
+833,Environment,-6255800
+834,Program Support,2251900
+835,Program Support,2023000
+836,Program Support,1368100
+837,Program Support,581500
+838,Program Support,302700
+839,Program Support,211000
+840,Peace,83300
+841,Peace,-87400
+842,Program Support,5818200
+843,Program Support,438200
+844,Program Support,100
+845,Program Support,81800
+846,Program Support,45000
+847,Program Support,99865000
+848,Program Support,35621600
+849,Program Support,5945500
+850,Program Support,4722500
+851,Program Support,2235700
+852,Program Support,2029300
+853,Program Support,874000
+854,Program Support,728800
+855,Program Support,48800
+856,Program Support,5900
+857,Program Support,1000
+858,Environment,966185200
+859,Environment,39683500
+860,Environment,585900
+861,Program Support,421064900
+862,Program Support,218428600
+863,Program Support,156836600
+864,Program Support,123404600
+865,Program Support,42019800
+866,Program Support,20999900
+867,Program Support,16257300
+868,Program Support,8098900
+869,Program Support,2322200
+870,Program Support,381200
+871,Program Support,121091900
+872,Humanitarian Assistance,48460500
+873,Program Support,21857100
+874,Program Support,21677500
+875,Program Support,14140800
+876,Program Support,12965200
+877,Program Support,11509400
+878,Program Support,11218200
+879,Program Support,10375100
+880,Program Support,10204100
+881,Program Support,10155800
+882,Program Support,9765200
+883,Program Support,7499900
+884,Program Support,7218300
+885,Program Support,6666000
+886,Program Support,5000000
+887,Program Support,4553600
+888,Program Support,4049000
+889,Program Support,3788200
+890,Program Support,3456400
+891,Program Support,3223800
+892,Program Support,2847800
+893,Program Support,2742900
+894,Program Support,2713200
+895,Program Support,2427600
+896,Program Support,2364700
+897,Humanitarian Assistance,2353700
+898,Program Support,2250000
+899,Program Support,2215700
+900,Program Support,2018300
+901,Program Support,1645400
+902,Program Support,1472500
+903,Humanitarian Assistance,1148900
+904,Humanitarian Assistance,1073500
+905,Humanitarian Assistance,925300
+906,Program Support,835600
+907,Program Support,802600
+908,Program Support,703200
+909,Program Support,272900
+910,Program Support,230700
+911,Program Support,219900
+912,Program Support,153300
+913,Program Support,150700
+914,Education & Social Services,72400
+915,Program Support,70000
+916,Program Support,42300
+917,Program Support,10100
+918,Humanitarian Assistance,-39300
+919,Humanitarian Assistance,-39900
+920,Program Support,32027400
+921,Program Support,4122100
+922,Program Support,438500
+923,Program Support,279100
+924,Program Support,46100
+925,Humanitarian Assistance,-63400
+926,Program Support,-594400
+927,Peace,1469384600
+928,Peace,6470600
+929,"Democracy, Human Rights, & Governance",347906400
+930,Humanitarian Assistance,186188500
+931,Humanitarian Assistance,10019100
+932,Humanitarian Assistance,256138500
+933,Humanitarian Assistance,-5830100
+934,Humanitarian Assistance,33000000
+935,Security & Security Sector Reform,7939600
+936,Security & Security Sector Reform,5246000
+937,Security & Security Sector Reform,4065300
+938,Security & Security Sector Reform,3289100
+939,Security & Security Sector Reform,2484600
+940,Security & Security Sector Reform,14900
+941,Security & Security Sector Reform,1100
+942,"Democracy, Human Rights, & Governance",33303000
+943,"Democracy, Human Rights, & Governance",23278800
+944,"Democracy, Human Rights, & Governance",20593800
+945,"Democracy, Human Rights, & Governance",7303900
+946,"Democracy, Human Rights, & Governance",5239800
+947,"Democracy, Human Rights, & Governance",4886300
+948,"Democracy, Human Rights, & Governance",1464300
+949,"Democracy, Human Rights, & Governance",1010300
+950,Labor Policies & Markets,73925200
+951,Peace,336757100
+952,Peace,10096500
+953,Peace,10096300

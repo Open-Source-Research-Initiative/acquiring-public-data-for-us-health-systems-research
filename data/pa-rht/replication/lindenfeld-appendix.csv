@@ -1,0 +1,22 @@
+state,interest,other_use_separate,named_activity,sub_county,entity_report,state_tracker,recent_period,local_report_unavailable
+Arizona,1,1,1,1,1,0,1,0
+California,1,1,1,1,1,0,0,0
+Colorado,0,0,1,1,1,1,1,0
+Connecticut,0,1,0,1,1,0,1,0
+Florida,0,1,0,0,1,1,1,0
+Idaho,0,1,0,0,0,0,1,0
+Indiana,0,1,1,1,1,1,1,0
+Iowa,0,1,0,0,0,0,0,1
+Massachusetts,0,0,0,1,1,1,1,0
+Minnesota,0,1,1,1,1,1,1,0
+Missouri,0,1,1,1,1,1,1,0
+New Hampshire,0,0,0,1,1,0,1,0
+New Jersey,1,1,1,1,1,0,1,0
+North Carolina,1,1,1,1,1,1,1,0
+Oregon,0,1,1,1,1,1,1,0
+Pennsylvania,0,1,1,1,1,1,0,0
+South Carolina,0,1,1,1,1,1,1,0
+Utah,0,1,0,0,0,0,0,1
+Washington,0,1,0,1,0,0,0,0
+West Virginia,0,0,1,1,1,1,1,0
+Wisconsin,1,1,0,1,1,1,1,0

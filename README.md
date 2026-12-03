@@ -16,7 +16,9 @@ The [December 2 MATLAB package](downloads/pa-rht-2026-12-02-matlab.zip) contains
 | --- | --- |
 | Which projects count, what qualifies as a payment, and how to report unresolved dollars | [Study protocol](research/pa-rht/protocol.md) |
 | Whether earlier research answered the Pennsylvania question and which other-state methods transfer | [Literature and methods](research/pa-rht/literature-and-methods.md) |
+| Dated project payments in other states and reproductions of related papers | [State cases](research/pa-rht/cross-state-payments-2026-12-03.md) · [Four-state data audit](research/pa-rht/four-state-payment-audit-2026-12-03.md) · [MATLAB replication methods](research/pa-rht/replication-methods-2026-12-03.md) |
 | Source tables, field definitions, and instructions for loading them in MATLAB | [Pennsylvania data guide](data/pa-rht/README.md) |
+| Compare project decisions from program reports and added public records over the same financial period | [Native-tested MATLAB download](downloads/pa-rht-payment-comparison-matlab.zip) · [MATLAB guide](analysis/matlab/README.md) · [Payment rule stress test](research/pa-rht/payment-rule-stress-test-2026-12-03.md) |
 | Reconciled public frame and evidence capture at each cutoff | [Announcement reconciliation](research/pa-rht/announcement-reconciliation-2026-12-03.md) · [Snapshot procedure](research/pa-rht/snapshot-runbook.md) |
 | Upcoming collection, adjudication, and analysis tasks | [Study task list](research-task.md) |
 | Ways to contribute a source, check a method, or review the study | [Contributor guide](CONTRIBUTING.md) |
