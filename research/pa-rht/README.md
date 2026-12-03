@@ -6,6 +6,8 @@ The starting point is **179 DHS-listed projects and $120,106,760.67 in listed aw
 
 The December 3 reconciliation identified 197 distinct projects for the planned observations. The 179 frozen DHS selections remain a comparison. Project-level evidence will be adjudicated for each snapshot. [Announcement reconciliation](announcement-reconciliation-2026-12-03.md) · [January and April procedure](snapshot-runbook.md)
 
+The January kickoff includes a [human review packet](january-human-review-packet.md) and an [unscored decision worksheet](../../data/pa-rht/snapshots/README.md) for the 197 projects.
+
 ## What we can track
 
 | Question | What the study will report |
