@@ -1,0 +1,76 @@
+name: Pennsylvania January evidence watch
+
+on:
+  schedule:
+    # 9:23 a.m. and 1:23 p.m. Eastern during December and January.
+    - cron: '23 14,18 * 12,1 *'
+    # Extra check at 3:47 p.m. Eastern on January 29.
+    - cron: '47 20 29 1 *'
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - '.github/workflows/pa-rht-january-watch.yml'
+      - 'scripts/watch_pa_rht_january.py'
+      - 'scripts/test_watch_pa_rht_january.py'
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: pa-rht-january-watch-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      - name: Check monitor behavior
+        run: python3 -m unittest discover -s scripts -p test_watch_pa_rht_january.py
+      - name: Restore last public source fingerprints
+        if: github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          run_id=$(gh api --method GET "repos/$GITHUB_REPOSITORY/actions/artifacts" \
+            -f name=pa-rht-january-watch -f per_page=100 \
+            --jq "[.artifacts[] | select(.expired == false and .workflow_run.head_branch == \"main\" and .workflow_run.id != $GITHUB_RUN_ID)] | max_by(.created_at) | .workflow_run.id // empty")
+          if [ -n "$run_id" ]; then
+            gh run download "$run_id" --name pa-rht-january-watch --dir "$RUNNER_TEMP/pa-rht-previous"
+          fi
+      - name: Check public sources
+        if: github.event_name != 'pull_request'
+        id: sources
+        run: |
+          output="$RUNNER_TEMP/pa-rht-watch"
+          result=0
+          python3 scripts/watch_pa_rht_january.py \
+            --previous "$RUNNER_TEMP/pa-rht-previous/state.json" \
+            --output "$output" || result=$?
+          if [ -f "$output/summary.md" ]; then
+            cat "$output/summary.md" >> "$GITHUB_STEP_SUMMARY"
+            echo "report=true" >> "$GITHUB_OUTPUT"
+          fi
+          if [ "$result" -eq 2 ]; then
+            echo "review=true" >> "$GITHUB_OUTPUT"
+          else
+            exit "$result"
+          fi
+      - name: Retain observation log and fingerprints
+        if: steps.sources.outputs.report == 'true'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: pa-rht-january-watch
+          path: ${{ runner.temp }}/pa-rht-watch/
+          retention-days: 90
+          if-no-files-found: error
+          overwrite: true
+      - name: Flag sources that need review
+        if: steps.sources.outputs.review == 'true'
+        run: |
+          echo "::error title=January evidence review needed::The run summary lists source changes, first captures, or new access gaps."
+          exit 1
