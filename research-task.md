@@ -12,6 +12,8 @@ Cole Lyons leads the study. The [protocol](research/pa-rht/protocol.md) defines 
 - [x] Conduct two independent agent reviews of the payment and financial rules. Define the January and April decision sets and repeatable source checks. [Snapshot procedure](research/pa-rht/snapshot-runbook.md)
 - [x] Check public quarterly, issuer and recipient sources on December 3. [Quarterly return](research/pa-rht/public-quarterly-search-2026-12-03.md) · [Issuer evidence](research/pa-rht/public-issuer-search-2026-12-03.md) · [Core recipient cases](research/pa-rht/public-recipient-core-2026-12-03.md) · [Additional recipient cases](research/pa-rht/public-recipient-extended-2026-12-03.md)
 
+- [x] Record the lead’s three January scoring decisions following Astra’s methods review. [Sign-off](governance/protocol-decisions.md#january-scoring-rules-on-december-3-2026)
+
 ## Remaining project data work, in order
 
 - [ ] Confirm the pre-January reconciliation, adjudicate any newly documented pre-cutoff authorizations and sign off on the frame and evidence rules for scoring. [Announcement register (#22)](https://github.com/Open-Source-Research-Initiative/acquiring-public-data-for-us-health-systems-research/issues/22)
