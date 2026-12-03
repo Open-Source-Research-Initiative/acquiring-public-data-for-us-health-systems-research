@@ -4,7 +4,7 @@ The [January decision worksheet](january-2027-decisions.csv) has one row for eac
 
 The January financial cutoff is January 24, 2027, through the end of the local day. The public evidence cutoff is January 29 at 5 p.m. Eastern. The project’s `public_by_date` comes from the announcement frame. It dates public evidence of authority or scope, independently of any payment or receipt.
 
-The [December case review](../../../research/pa-rht/december-case-review-2026-12-03.md) is available alongside the [197-row source context](december-2026-project-context.csv) and [targeted search ledger](december-2026-case-search.csv). Its public-source leads retain their December vintage.
+The [December case review](../../../research/pa-rht/december-case-review-2026-12-03.md) is available alongside the [197-row source context](december-2026-project-context.csv) and [targeted search ledger](december-2026-case-search.csv). The [December scoring report](../../../research/pa-rht/december-score-2026-12-03.md) explains the resulting case-level decisions and the July coverage comparison. These sources retain their December vintage.
 
 ## Record three decisions for each project
 
