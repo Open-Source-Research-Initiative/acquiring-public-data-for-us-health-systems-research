@@ -1,0 +1,30 @@
+name: Pennsylvania study validation
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/pa-rht-study-validation.yml'
+      - 'analysis/matlab/**'
+      - 'data/pa-rht/**'
+      - 'downloads/pa-rht-payment-comparison-matlab.zip'
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate payment-comparison data and archive
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      - name: Verify frozen decisions and January starter
+        run: |
+          python3 data/pa-rht/snapshots/build_december_scores.py --check
+          python3 data/pa-rht/snapshots/build_january_starter.py --check
+          python3 data/pa-rht/issuer/check_review.py
+      - name: Verify the native-tested package and recompute study counts
+        run: python3 analysis/matlab/verify_payment_comparison_download.py

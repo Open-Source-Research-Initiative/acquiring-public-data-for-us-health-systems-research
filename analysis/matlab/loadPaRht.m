@@ -6,7 +6,7 @@ function data = loadPaRht()
     matlabFolder = fileparts(mfilename('fullpath'));
     repositoryRoot = fileparts(fileparts(matlabFolder));
     inputFolder = fullfile(repositoryRoot, 'data', 'pa-rht');
-    manifest = readCsv(fullfile(matlabFolder, 'inputs.csv'));
+    manifest = readPaRhtCsv(fullfile(matlabFolder, 'inputs.csv'));
     data = struct();
     importedRows = zeros(height(manifest), 1);
     for i = 1:height(manifest)
@@ -14,7 +14,7 @@ function data = loadPaRht()
         relativePath = char(manifest.relative_csv(i));
         parts = split(string(relativePath), '/');
         csvFile = fullfile(inputFolder, strjoin(parts, filesep));
-        rows = readCsv(csvFile);
+        rows = readPaRhtCsv(csvFile);
         expected = split(manifest.expected_columns(i), '|');
         assert(isequal(string(rows.Properties.VariableNames(:)), expected(:)), ...
             'PA_RHT:Schema', 'Column names or order differ in %s.', relativePath);
@@ -64,38 +64,6 @@ function data = loadPaRht()
     validatePayeeCandidates(data.payeeCandidates, data.categoryPayees, projects);
     data.inventory = manifest(:, {'matlab_table', 'relative_csv'});
     data.inventory.imported_rows = importedRows;
-end
-
-function rows = readCsv(path)
-    [fid, errorMessage] = fopen(path, 'rt', 'n', 'UTF-8');
-    assert(fid >= 0, 'PA_RHT:InputFile', 'Cannot open %s (%s).', path, errorMessage);
-    closeFile = onCleanup(@() fclose(fid));
-    firstLine = fgetl(fid);
-    assert(ischar(firstLine), 'PA_RHT:Header', 'Missing header in %s.', path);
-    % Package headers are unquoted ASCII identifiers. The body follows CSV quoting.
-    firstLine = erase(firstLine, char(65279));
-    fields = strsplit(firstLine, ',', 'CollapseDelimiters', false);
-    assert(all(cellfun(@isvarname, fields)) && numel(unique(fields)) == numel(fields), ...
-        'PA_RHT:Header', 'Invalid or repeated header in %s.', path);
-    types = repmat({'string'}, 1, numel(fields));
-    if isempty(fread(fid, 1, '*uint8'))
-        rows = table('Size', [0 numel(fields)], 'VariableTypes', types, 'VariableNames', fields);
-        return
-    end
-    clear closeFile
-    opts = delimitedTextImportOptions('NumVariables', numel(fields));
-    opts.Encoding = 'UTF-8';
-    opts.Delimiter = ',';
-    opts.VariableNames = fields;
-    opts.VariableTypes = types;
-    opts.DataLines = [2 Inf];
-    opts.ExtraColumnsRule = 'error';
-    opts.ConsecutiveDelimitersRule = 'split';
-    opts.LeadingDelimitersRule = 'keep';
-    opts.ImportErrorRule = 'error';
-    opts = setvaropts(opts, fields, 'WhitespaceRule', 'preserve', ...
-        'TreatAsMissing', {}, 'EmptyFieldRule', 'missing', 'QuoteRule', 'remove');
-    rows = readtable(path, opts);
 end
 
 function cents = integerCents(raw, path, field)

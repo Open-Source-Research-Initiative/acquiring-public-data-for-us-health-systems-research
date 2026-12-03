@@ -85,6 +85,7 @@ def main():
     if required_tables - names:
         raise ValueError("Missing tables required by loadPaRht: " + ", ".join(sorted(required_tables - names)))
     selected = SUPPORT | DOCUMENTS | {"data/pa-rht/" + str(path) for path in tables}
+    selected |= paths & {"analysis/matlab/readPaRhtCsv.m"}
     if selected - paths:
         raise SystemExit("Missing committed package inputs: " + ", ".join(sorted(selected - paths)))
     guidance = f"""# Pennsylvania Rural Health Transformation data for MATLAB

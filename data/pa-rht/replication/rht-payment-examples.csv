@@ -1,0 +1,13 @@
+state,transaction,payment_date,amount_cents,in_rht_scope,named_within_payment,project,source_url
+DE,0000767898,2026-08-10,655000000,1,1,FY26 RHTP IT Infrastructure,https://data.delaware.gov/resource/7bip-nb4g.json?check_number=0000767898
+DE,0000802130,2026-10-08,893500,0,0,,https://data.delaware.gov/resource/7bip-nb4g.json?check_number=0000802130
+DE,0000802130,2026-10-08,15857387,1,1,FY26 RHTP Value Based Care,https://data.delaware.gov/resource/7bip-nb4g.json?check_number=0000802130
+DE,0000808223,2026-10-16,3320173,1,1,FY26 RHTP Community Hubs,https://data.delaware.gov/resource/7bip-nb4g.json?check_number=0000808223
+DE,0000812266,2026-10-23,2276516,1,1,FY26 RHTP Diabetes,https://data.delaware.gov/resource/7bip-nb4g.json?check_number=0000812266
+DE,0000815303,2026-10-29,800000000,1,1,FY26 RHTP IT Infrastructure,https://data.delaware.gov/resource/7bip-nb4g.json?check_number=0000815303
+OK,00546151,2026-08-24,209277,1,1,Telestroke Expansion,https://data.ok.gov/dataset/e3105034-9869-4f02-bc3a-a13b6748cc63/resource/c497c296-0bb7-4888-b2f7-f55e8bfbf633/download/vendors_public_202608.csv
+OK,00546265,2026-08-24,2033717,1,1,MFM Telehealth Expansion,https://data.ok.gov/dataset/e3105034-9869-4f02-bc3a-a13b6748cc63/resource/c497c296-0bb7-4888-b2f7-f55e8bfbf633/download/vendors_public_202608.csv
+OK,00546581,2026-09-03,6946645,1,0,,https://data.ok.gov/dataset/e3105034-9869-4f02-bc3a-a13b6748cc63/resource/69a9c0bb-d362-4662-9dee-013db485dedb/download/vendors_public_202609.csv
+OK,00548093,2026-10-01,2098541,1,1,Rural Residency Programs,https://data.ok.gov/dataset/e3105034-9869-4f02-bc3a-a13b6748cc63/resource/eddb6015-8f88-4afd-91a6-73e776e78a27/download/vendor_public_202610_without-rowid.csv
+OK,00549214,2026-10-21,38336456,1,0,,https://data.ok.gov/dataset/e3105034-9869-4f02-bc3a-a13b6748cc63/resource/eddb6015-8f88-4afd-91a6-73e776e78a27/download/vendor_public_202610_without-rowid.csv
+OK,00548779,2026-10-14,23640552,1,0,,https://data.ok.gov/dataset/e3105034-9869-4f02-bc3a-a13b6748cc63/resource/eddb6015-8f88-4afd-91a6-73e776e78a27/download/vendor_public_202610_without-rowid.csv
