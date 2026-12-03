@@ -20,6 +20,11 @@ EASTERN = ZoneInfo("America/New_York")
 CUTOFF = datetime(2027, 1, 29, 17, tzinfo=EASTERN)
 DHS = "https://www.pa.gov/agencies/dhs/programs-services/healthcare/rural-health"
 CMS = "https://www.medicaid.gov/resources-for-states/rural-health/rhtp-resources"
+CMS_FACT_SHEET = "https://www.cms.gov/newsroom/fact-sheets/rural-health-transformation-program-year-2-awards"
+CMS_FILES = (
+    ("https://www.medicaid.gov/resources-for-states/downloads/state-scorecard.pdf", "State Scorecards"),
+    (CMS + "/RHTP-Obligated-Funds-20261014.pdf", "RHTP Obligated Funds Report"),
+)
 IUP = "https://www.iup.edu/trustees/"
 KFF = "https://kffhealthnews.org/rural-health/tracking-state-rural-health-transformation-plans/"
 PENNWATCH = "https://www.pennwatch.pa.gov/Spending/PaymentAgencyAppropriation"
@@ -234,9 +239,13 @@ def collect_sources():
     pattern = r"quarterly (?:report|filing)|quarterly.report|obligated.funds|spent.funds|scorecard|rht[^ ]*\.xlsx"
     dhs_docs = watch.page("quarterly.dhs", DHS, pattern, r"rural health")
     cms_docs = watch.page("quarterly.cms", CMS, pattern, r"rural health transformation")
+    cms_docs += watch.page("quarterly.cms-fact-sheet", CMS_FACT_SHEET, pattern, r"rural health transformation")
+    dhs_docs += watch.page("quarterly.dhs-news", "https://www.pa.gov/agencies/dhs/newsroom",
+                           r"rural.health.transformation|rhtp|obligated.funds|spent.funds",
+                           r"newsroom|news")
     watch.page("quarterly.kff-news", KFF, pattern, r"rural health transformation")
     report_links = watch.record("quarterly.kff-pa", CHART, pennsylvania_reports)
-    watch.documents("quarterly", dhs_docs + cms_docs + report_links,
+    watch.documents("quarterly", dhs_docs + cms_docs + report_links + list(CMS_FILES),
                     {"www.pa.gov", "www.medicaid.gov", "www.cms.gov", "kffhealthnews.org"})
     return watch.observations
 
