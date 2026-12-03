@@ -4,6 +4,8 @@ Each row of the Pennsylvania Department of Human Services register identifies an
 
 The [public-record search guide](../../research/pa-rht/records-to-search.md) identifies additional sources for project-specific receipts, legal payment authority and delivery, including municipal finance packets, audit schedules, bond disclosures and facility records.
 
+For January and April use the [reconciled public project frame](frame/reconciled-projects-2026-12-03.csv) with its [inclusion and overlap decisions](../../research/pa-rht/announcement-reconciliation-2026-12-03.md). The December MATLAB archive represents the original 179-selection edition.
+
 ## Import in MATLAB
 
 Start in the extracted repository directory containing `analysis` and `data`. Run these commands in the MATLAB Command Window. The importer uses the location of its own file to find the CSVs. No network connection, add-on toolbox or path to BuilderBob is needed.

@@ -4,6 +4,8 @@
 
 The starting point is **179 DHS-listed projects and $120,106,760.67 in listed awards**. Each project counts once, including projects for which payment remains unresolved. The study checks which announcements this list covers, traces cash to named work, and identifies the record needed to resolve each open case. December collection is exploratory. The January and April 2027 follow-ups have separate financial and public-evidence cutoffs. [Current protocol](protocol.md) · [Project data and collection status](../../data/pa-rht/README.md) · [Literature and methods](literature-and-methods.md) · [Frozen register source record](../../data/pa-rht/frame/register-source.json)
 
+The December 3 reconciliation identified 197 distinct projects for the planned observations. The 179 frozen DHS selections remain a comparison. Project-level evidence will be adjudicated for each snapshot. [Announcement reconciliation](announcement-reconciliation-2026-12-03.md) · [January and April procedure](snapshot-runbook.md)
+
 ## What we can track
 
 | Question | What the study will report |
