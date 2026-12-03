@@ -1,5 +1,15 @@
 # Research delegation and review boundaries
 
+## January scoring rules on December 3, 2026
+
+Cole Lyons approved all three decisions identified by the independent Astra methods review.
+
+1. A later public agreement may clarify a named in-window announcement when the records establish the same party, work, program funding and applicable authorization. The earlier public disclosure governs project entry. Keep PA21 in the 197-project frame, keep PA29 unresolved as a separate project, and retain all 179 original selections for comparison.
+2. Use the latest fully supported report period ending by the financial cutoff for each documented scope. Prefer cumulative inception-to-date coverage when intervals end together and apply explicit revisions. Hold the project IDs and dates fixed within each paired comparison. The full-period verification count retains its own financial cutoff.
+3. Require two independently recorded judgments for proposed verified payment, affirmative nonpayment and material conflict. Cole or a designated human adjudicator resolves disagreement. Pending or unsettled cases remain unresolved in reported counts.
+
+This sign-off records the study lead’s policy decisions. The independent agent reviews and human disposition retain their own attribution. [Protocol](../research/pa-rht/protocol.md) · [Snapshot procedure](../research/pa-rht/snapshot-runbook.md) · [Human review packet](../research/pa-rht/january-human-review-packet.md)
+
 ## Public access on December 3, 2026
 
 Cole Lyons clarified that a record available only by request falls outside the public evidence used to verify payments. An openly posted copy can enter a later observation if it meets that observation’s evidence cutoff. The financial timing of the payment follows the dated evidence. [Current protocol](../research/pa-rht/protocol.md#observation-dates-and-sources)

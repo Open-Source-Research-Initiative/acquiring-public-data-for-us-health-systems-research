@@ -1,0 +1,109 @@
+{
+  "scored_source_commit": "819e03c1e525162871e47d3ab056a1dfe769f291",
+  "scored_evidence_frozen_at": "2026-12-03T16:24:12+00:00",
+  "full_frame": {
+    "project_count": 197,
+    "decisions": {
+      "verified_positive": 0,
+      "affirmatively_absent": 0,
+      "unresolved": 197
+    },
+    "identifiable_state_issue_positive_count": 0,
+    "unresolved_reasons": {
+      "payee_issue_with_project_allocation_unresolved": 56,
+      "lead_without_qualified_project_cash": 65,
+      "no_qualifying_record_in_searched_sources": 74,
+      "candidate_cash_unresolved_after_independent_review": 2
+    },
+    "search_status_counts": {
+      "lead_only": 121,
+      "no_qualifying_record_located": 74,
+      "documentary_candidate": 2
+    },
+    "by_funding_route": {
+      "988 operator grant": {
+        "projects": 13,
+        "linked_july_scope": 13,
+        "pennwatch_candidate_projects": 0
+      },
+      "DHS evaluation contract": {
+        "projects": 1,
+        "linked_july_scope": 1,
+        "pennwatch_candidate_projects": 0
+      },
+      "Department of Aging directive": {
+        "projects": 1,
+        "linked_july_scope": 1,
+        "pennwatch_candidate_projects": 0
+      },
+      "EHR & HIO - Modernizing Healthcare Technology and Enabling Interoperability": {
+        "projects": 22,
+        "linked_july_scope": 0,
+        "pennwatch_candidate_projects": 6
+      },
+      "FQHC & FQH Look-Alikes - Modernizing Healthcare Technology and Enabling Interoperability": {
+        "projects": 4,
+        "linked_july_scope": 0,
+        "pennwatch_candidate_projects": 1
+      },
+      "Rapid Response Stablization - Round 1": {
+        "projects": 66,
+        "linked_july_scope": 66,
+        "pennwatch_candidate_projects": 46
+      },
+      "Rapid Response Stablization - Round 2": {
+        "projects": 71,
+        "linked_july_scope": 0,
+        "pennwatch_candidate_projects": 3
+      },
+      "State-reported obligation": {
+        "projects": 4,
+        "linked_july_scope": 4,
+        "pennwatch_candidate_projects": 0
+      },
+      "Year One Non-Solicitation": {
+        "projects": 15,
+        "linked_july_scope": 15,
+        "pennwatch_candidate_projects": 1
+      }
+    }
+  },
+  "frozen_dhs_selection_comparison": {
+    "selection_count": 179,
+    "decisions": {
+      "verified_positive": 0,
+      "affirmatively_absent": 0,
+      "unresolved": 179
+    }
+  },
+  "matched_comparison": {
+    "financial_start": "2025-12-29",
+    "financial_end": "2026-07-31",
+    "linked_project_count": 100,
+    "outside_linked_scope_count": 97,
+    "linked_workbook_rows": 127,
+    "report_only": {
+      "verified_positive": 0,
+      "affirmatively_absent": 0,
+      "unresolved": 100
+    },
+    "expanded_public": {
+      "verified_positive": 0,
+      "affirmatively_absent": 0,
+      "unresolved": 100
+    }
+  },
+  "issuer_view": {
+    "payment_row_count": 46,
+    "first_payment_date": "2026-09-23",
+    "last_payment_date": "2026-10-30",
+    "distinct_payee_display_names": 44,
+    "display_total_whole_usd": 25250186,
+    "candidate_project_count": 57
+  },
+  "dollar_findings": {
+    "verified_quantified_project_payments": 0,
+    "admissible_complete_statewide_cash_control": false,
+    "statewide_cash_without_quantified_project_allocation_usd_cents": null
+  }
+}
