@@ -6,6 +6,8 @@ The [public-record search guide](../../research/pa-rht/records-to-search.md) ide
 
 For January and April use the [reconciled public project frame](frame/reconciled-projects-2026-12-03.csv) with its [inclusion and overlap decisions](../../research/pa-rht/announcement-reconciliation-2026-12-03.md). The December MATLAB archive represents the original 179-selection edition.
 
+The [January 1 handoff](handoff/README.md) compares the later DHS register and PennWATCH observations with the frozen files. It includes pending links, controls and separate MATLAB import instructions. The January follow-up remains unscored.
+
 ## Import in MATLAB
 
 Start in the extracted repository directory containing `analysis` and `data`. Run these commands in the MATLAB Command Window. The importer uses the location of its own file to find the CSVs. No network connection, add-on toolbox or path to BuilderBob is needed.
