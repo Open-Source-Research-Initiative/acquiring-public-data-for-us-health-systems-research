@@ -26,5 +26,6 @@ jobs:
           python3 data/pa-rht/snapshots/build_december_scores.py --check
           python3 data/pa-rht/snapshots/build_january_starter.py --check
           python3 data/pa-rht/issuer/check_review.py
+          python3 data/pa-rht/handoff/test_handoff.py
       - name: Verify the native-tested package and recompute study counts
         run: python3 analysis/matlab/verify_payment_comparison_download.py

@@ -1,0 +1,22 @@
+event_id,candidate_project_id,reason_to_check
+PW-20270101-6,PA:e7cda273c5cc0e10718c,Miners fluoroscopy vs nursing supplies at the same hospital
+PW-20270101-6,PA:2831b0f92e23892fd5d2,Separate Miners nursing selection. Check service site and round
+PW-20270101-11,PA:a84c86bc6ff4e34f955b,Rogersville PA64 and PA65 total $1000 above the issue
+PW-20270101-11,PA:b49881bf651b5de2b96c,Compare Mt Morris with issue row 12
+PW-20270101-11,PA:9fa8935cf5b35f080cb4,Greensboro mailing location. Compare row 13
+PW-20270101-11,PA:7b69215ebb7c190fbe92,Separate technology selection
+PW-20270101-16,PA:9c98aba3c5b5cdc49650,Duncansville address and July PA70 plus PA71. Check Inc versus LLC and reversed award amounts at DHS 54 and 58
+PW-20270101-19,PA:e3574c8ba5e63ac45080,Johnstown telecommunications. Confirm Memorial rather than Miners equipment
+PW-20270101-21,PA:a29f7a00d70a3bd0bac0,Lewisburg transfer switches. Confirm WellSpan supplier alias
+PW-20270101-23,PA:bbc9019bccb3c1080890,Orwigsburg fourth operating room. Verify the GSL site
+PW-20270101-28,PA:4386432a5964b99a34ce,Jersey Shore portable CT. Verify the Geisinger entity
+PW-20270101-30,PA:488faad06f4c4d01b87f,Pocono unit and equipment. Need a campus code beyond the postal box
+PW-20270101-31,PA:f2f5fe1f795721316f88,Schuylkill equipment. Distinguish Pocono and other campuses
+PW-20270101-38,PA:6e67bdc97e1538736c0c,Mercer sprinkler extension. Confirm assisted living portion
+PW-20270101-40,PA:989a4d60051ce1e9bd10,Bethlehem legal name covers the Lehighton roof lead. Separate Carbon and Monroe campus issues
+PW-20270101-42,PA:9dc0536a12a75aa39ecf,Carbon sterile storage. Compare Lehighton roof and Miners fluoroscopy
+PW-20270101-43,PA:c5de68f64403363a93ce,Monroe operating room. Distinguish the GSL operating room
+PW-20270101-48,PA:25babfc7c6d6b306e47c,Clarion PA91 amount but Shippensburg address. UHS also trades as Roxbury
+PW-20270101-52,PA:d72157fe371eed8638a1,Pitt dental work PA12 and PA13
+PW-20270101-52,PA-RHT:program-evaluation,Pitt evaluation PA15. Check against PA11 administration and rows 50 and 51
+PW-20270101-52,PA-RHT:collaborative-care-model,PA14 names Pitt. Resolve UPMC agreement before any link
