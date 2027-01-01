@@ -74,10 +74,18 @@ ADDITIONS = {
 }
 
 
+def component_keys(value):
+    # A blank field means no link. A blank within a list is a missing identifier.
+    keys = [] if value == "" else value.split("|")
+    if any(not key.strip() for key in keys) or len(keys) != len(set(keys)):
+        raise ValueError(f"Repeated or missing component in {value!r}")
+    return keys
+
+
 def project_index(scores, field):
     owners = {}
     for row in scores:
-        for key in filter(None, row[field].split("|")):
+        for key in component_keys(row[field]):
             if key in owners:
                 raise ValueError(f"Repeated {field} entry: {key}")
             owners[key] = row["project_id"]
@@ -87,7 +95,7 @@ def project_index(scores, field):
 def comparison_project(key, lines, by_key, by_line):
     # A single row can cover several July lines, but only one comparison project.
     targets = {by_key[key]} if key else set()
-    for line in filter(None, lines.split("|")):
+    for line in component_keys(lines):
         if line not in by_line:
             raise ValueError(f"Unrecognized July line: {line}")
         targets.add(by_line[line])

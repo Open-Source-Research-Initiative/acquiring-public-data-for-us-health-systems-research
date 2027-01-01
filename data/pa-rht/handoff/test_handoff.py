@@ -31,7 +31,8 @@ class SourceChecks(unittest.TestCase):
             cents = Decimal(row["amount_as_published"].strip("$").replace(",", "")) * 100
             self.assertEqual(cents, int(row["listed_cents"]))
             target = row["comparison_project_id"]
-            for line in filter(None, row["july_scope_ids"].split("|")):
+            lines = row["july_scope_ids"].split("|") if row["july_scope_ids"] else []
+            for line in lines:
                 self.assertIn(line, july)
                 if target:
                     self.assertIn(line, scores[target]["july_obligation_ids"].split("|"))
@@ -72,7 +73,13 @@ class SourceChecks(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Conflicting"):
             comparison_project("selection", "PA36", {"selection": "other"}, lines)
         with self.assertRaisesRegex(ValueError, "Repeated"):
-            project_index([{"project_id": "LIFE", "lines": "PA36|PA36"}], "lines")
+            project_index([{"project_id": "LIFE", "lines": "PA36|PA37"},
+                           {"project_id": "other", "lines": "PA37"}], "lines")
+        for invalid in ("PA36|PA36", "PA36||PA37"):
+            with self.subTest(lines=invalid), self.assertRaises(ValueError):
+                comparison_project("", invalid, {}, lines)
+            with self.subTest(score=invalid), self.assertRaises(ValueError):
+                project_index([{"project_id": "LIFE", "lines": invalid}], "lines")
 
     def test_replay_issuer_matching(self):
         # Replay the public fields without a session or the private source HTML.
@@ -165,13 +172,18 @@ class SourceChecks(unittest.TestCase):
 def worked_example(events, shares, stage):
     """One invented cohort and period. Evidence copies refer to one movement ID."""
     awards = {"A": 10000, "B": 8000, "C": 5000}
+    stages = {"state", "onward"}
+    if stage not in stages:
+        raise ValueError("Unknown reporting stage")
     movements = {}
     for key, leg, amount, refund_of in events:
+        if not isinstance(key, str) or not key.strip() or leg not in stages:
+            raise ValueError("Each movement needs an identifier and a known stage")
+        if type(amount) is not int or not amount or (amount < 0) != bool(refund_of):
+            raise ValueError("Expected signed nonzero cents and a parent for every refund")
         if movements.setdefault(key, (leg, amount, refund_of)) != (leg, amount, refund_of):
             raise ValueError("Conflicting evidence for one movement")
-    for leg, amount, parent in movements.values():
-        if type(amount) is not int or not amount or (amount < 0) != bool(parent):
-            raise ValueError("Expected signed nonzero cents and a parent for every refund")
+    for leg, _, parent in movements.values():
         if parent and (parent not in movements or movements[parent][0] != leg or movements[parent][1] <= 0):
             raise ValueError("Refund must reference a positive transfer at this stage")
     used = Counter()
@@ -246,6 +258,19 @@ class WorkedChecks(unittest.TestCase):
         with self.assertRaises(ValueError):
             worked_example(events + [("R", "state", -3001, "E1")],
                            [share, ("R", "A", -3001)], "state")
+
+    def test_validate_before_combining_evidence(self):
+        issue = ("E1", "state", 500, "")
+        for key in ("", " "):
+            unnamed = (key, "state", 500, "")
+            with self.subTest(key=key), self.assertRaises(ValueError):
+                worked_example([unnamed, unnamed], [(key, "A", 500)], "state")
+        with self.assertRaises(ValueError):
+            worked_example([issue, ("E1", "state", 500.0, "")], [], "state")
+        with self.assertRaises(ValueError):
+            worked_example([("E1", "", 500, "")], [], "state")
+        with self.assertRaises(ValueError):
+            worked_example([issue], [], "unknown")
 
     def test_unknown_shares_and_refund_history(self):
         issue = ("E", "state", 500, "")
